@@ -454,7 +454,9 @@ function buildVillage(host) {
 function initHero() {
   const stage = $('.santa-stage'), btn = $('#santa-btn'), bubble = $('#bubble'), btxt = $('#bubble-text');
   if (!stage || !btn || !bubble) return;
-  const lines = ['Ho ho ho! Merry Christmas Eve!', 'Every light in the workshop is on, just for you.', 'Rudolph says hello. His nose has been glowing since lunchtime.', 'Thank you for stopping by. The cocoa is warm.'];
+  const today = new Date(), dec = today.getMonth() === 11 ? today.getDate() : 0;
+  const greet = dec === 24 ? 'Merry Christmas Eve!' : dec > 24 ? 'Merry Christmas!' : 'Welcome to the workshop!';
+  const lines = [`Ho ho ho! ${greet}`, 'Every light in the workshop is on, just for you.', 'Rudolph says hello. His nose has been glowing since lunchtime.', 'Thank you for stopping by. The cocoa is warm.'];
   let li = 0, bt = 0;
   const say = (i, hold = 4500) => { btxt.textContent = lines[i]; bubble.classList.add('show'); clearTimeout(bt); bt = setTimeout(() => bubble.classList.remove('show'), hold); };
   const wave = () => { stage.classList.add('waving', 'hop'); setTimeout(() => stage.classList.remove('waving'), 2900); setTimeout(() => stage.classList.remove('hop'), 750); };
