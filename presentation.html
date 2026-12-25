@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071035">
+  <title>Presentation | Santa Claus Industries</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="story.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="site-pages.js"></script>
+</head>
+<body data-page="presentation" class="deck-page">
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a> <a href="story.html">Story</a> <a href="videos.html">Videos</a></header>
+<main id="main"><div class="deck" id="deck"></div><div id="deck-fallback" class="wrap page-hero"></div></main>
+<div class="deck-ui" role="group" aria-label="Presentation controls">
+  <button id="deck-prev" class="deck-btn" type="button" aria-label="Previous slide"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="deck-count" id="deck-count" aria-live="polite">1 / 1</span>
+  <button id="deck-next" class="deck-btn" type="button" aria-label="Next slide"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="sp"></span>
+  <span class="deck-keys">Arrow keys or space to move · F fullscreen · N notes · M mute</span>
+  <button id="deck-notes" class="deck-btn" type="button" aria-pressed="false" aria-label="Speaker notes (N)"><span>Notes</span></button>
+  <button id="deck-mute" class="deck-btn" type="button" aria-pressed="false" aria-label="Mute the music (M)"><span>Mute</span></button>
+  <button id="deck-fs" class="deck-btn" type="button" aria-label="Fullscreen (F)"><span class="lbl-long">Fullscreen</span><span class="lbl-short" aria-hidden="true">Full</span></button>
+</div>
+<div class="deck-prog" id="deck-bar" aria-hidden="true"></div>
+<div class="deck-toast" id="deck-toast" role="status"></div>
+</body>
+</html>

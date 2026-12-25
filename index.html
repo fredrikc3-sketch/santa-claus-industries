@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071035">
+  <meta name="description" content="Santa Claus Industries is one worldwide business, told chapter by chapter, to show how Dynamics 365 Finance and Operations supports manufacturing, supply, warehousing, sales, projects and finance.">
+  <title>Santa Claus Industries | A worldwide business on Dynamics 365 Finance and Operations</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="story.js"></script>
+  <script src="art/web/village-data.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="site-pages.js"></script>
+</head>
+<body data-page="home" class="is-loading">
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a> <a href="story.html">Story</a> <a href="videos.html">Videos</a></header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="scene" aria-hidden="true">
+    <div class="moon" data-depth="3"><span class="moon-halo"></span><span class="moon-disc"></span></div>
+    <div class="mountains" data-depth="6" aria-hidden="true"><img src="art/web/village-mountains.webp" alt="" decoding="async"><img class="flip" src="art/web/village-mountains.webp" alt="" decoding="async"><img src="art/web/village-mountains.webp" alt="" decoding="async"></div>
+    <div class="village-wrap" id="village" data-village="home"></div>
+  </div>
+
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">Santa Claus Industries</p>
+      <h1 id="hero-title" data-xmas="Merry Christmas from <em>all of us</em> at Santa Claus Industries.">One worldwide business, with <em>Dynamics 365 Finance and Operations</em> at its heart.</h1>
+      <p class="lead">Toys, sweets and supermarket supply for customers around the world. Follow the story chapter by chapter and see how the full breadth of Finance and Operations supports it.</p>
+      <div class="actions">
+        <a class="btn btn-red" href="story.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h13m-5-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Explore the story</span></a>
+        <a class="btn btn-ghost" href="videos.html"><span>Watch the videos</span></a>
+      </div>
+      <p class="countdown" id="countdown" role="timer" aria-atomic="true"><span class="cd-label" id="cd-label">Tonight's big delivery starts in</span><span class="cd-time" id="cd-time">&nbsp;</span></p>
+    </div>
+
+    <div class="santa-stage" data-depth="14">
+      <div class="santa-halo" aria-hidden="true"></div>
+      <div class="bubble" id="bubble" aria-hidden="true"><span id="bubble-text">Ho ho ho! Merry Christmas Eve!</span></div>
+      <button id="santa-btn" class="santa-btn" type="button" aria-label="Say hello to Santa. He waves and speaks a few words.">
+        <span class="santa-fig">
+          <img class="santa-body" src="art/web/santa-wave-body.webp" width="800" height="1200" alt="" decoding="async" fetchpriority="high">
+          <img class="santa-hand" id="santa-hand" src="art/web/santa-wave-hand.webp" width="180" height="195" alt="" decoding="async">
+        </span>
+      </button>
+    </div>
+  </div>
+
+</section>
+<p class="hint-swipe" id="swipe-hint" aria-hidden="true">&larr; Swipe the village to look around &rarr;</p>
+
+<ul class="stats" id="home-stats" aria-label="The story at a glance"></ul>
+
+<section class="sec"><div class="wrap" id="home-world"></div></section>
+
+<section class="sec journey-sec" id="workshop" aria-labelledby="journey-title"><div class="wrap" id="home-journey"></div></section>
+
+<section class="sec"><div class="wrap" id="home-story"></div></section>
+
+<section class="sec tight" id="theme">
+  <div class="wrap">
+    <div class="panel theme reveal">
+      <button class="theme-play" type="button" data-music-play="song" data-label="Play our theme" aria-pressed="false" aria-label="Play our theme, Santa’s Supply Chain">
+        <svg class="ico-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg>
+      </button>
+      <div>
+        <p class="eyebrow">Our theme</p>
+        <h2>Santa’s Supply Chain</h2>
+        <p>The song behind the story. Press play to hear the full song, or keep the instrumental going quietly while you read.</p>
+        <div class="actions">
+          <button class="btn btn-gold" type="button" data-music-play="song" data-label="Play the song" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span class="mp-lbl">Play the song</span></button>
+          <button class="btn btn-ghost" type="button" data-music-play="instrumental" data-label="Play the instrumental" aria-pressed="false"><span class="mp-lbl">Play the instrumental</span></button>
+        </div>
+        <div class="bar" aria-hidden="true"><i data-music-progress></i></div>
+        <small>Music created with Suno. It stays off until you press play and pauses whenever a video plays.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec"><div class="wrap" id="home-videos"></div></section>
+
+<section class="sec crew" aria-labelledby="crew-title">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">The crew</p><h2 id="crew-title">The people behind the lights</h2><p class="lead">Friendly faces guide you through the story. Hover over them or tap them to hear what each one has to say.</p></div>
+  </div>
+  <div class="crew-stage">
+    <ul class="crew-row" id="home-crew"></ul>
+    <svg class="swags" data-swag="crew" aria-hidden="true" focusable="false"></svg>
+    <div class="crew-snow" aria-hidden="true"></div>
+  </div>
+  <div class="wrap"><p class="reveal" style="margin-top:30px"><a class="btn btn-ghost" href="character.html"><span>Meet Santa and the whole crew</span></a></p></div>
+</section>
+
+<section class="sec cta-band">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-inline:auto"><p class="eyebrow">Present it</p><h2>See the whole picture in one sitting</h2><p class="lead" style="margin-inline:auto">Walk through the business and the breadth of Finance and Operations in a full-screen presentation, or browse the capability map at your own pace.</p></div>
+    <div class="actions reveal"><a class="btn btn-gold" href="presentation.html"><span>Start the presentation</span></a><a class="btn btn-ghost" href="capabilities.html"><span>Open the capability map</span></a></div>
+  </div>
+</section>
+</main>
+</body>
+</html>

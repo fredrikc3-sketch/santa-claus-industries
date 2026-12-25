@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071035">
+  <meta name="description" content="Meet Santa and the crew of Santa Claus Industries. Change Santa's pose, hear what each member of the crew has to say and find out who hosts which chapter.">
+  <title>Meet Santa and the crew | Santa Claus Industries</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="story.js"></script>
+  <script src="art/web/village-data.js"></script>
+  <script defer src="site.js"></script>
+  <script defer src="site-pages.js"></script>
+</head>
+<body data-page="crew" class="is-loading">
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a> <a href="story.html">Story</a> <a href="videos.html">Videos</a></header>
+<main id="main">
+<section class="hero crew-hero" id="top" aria-labelledby="crew-h1">
+  <div class="scene" aria-hidden="true">
+    <div class="moon" data-depth="3"><span class="moon-halo"></span><span class="moon-disc"></span></div>
+    <div class="mountains" data-depth="6" aria-hidden="true"><img src="art/web/village-mountains.webp" alt="" decoding="async"><img class="flip" src="art/web/village-mountains.webp" alt="" decoding="async"><img src="art/web/village-mountains.webp" alt="" decoding="async"></div>
+    <div class="village-wrap" id="village" data-village="crew"></div>
+  </div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow">The crew</p>
+      <h1 id="crew-h1">Meet Santa and <em>the crew</em></h1>
+      <p class="lead">Santa has a pose for every mood, and each member of the crew has a story to tell. Click Santa or pick a pose to say hello.</p>
+      <div class="pose-picker" role="group" aria-label="Choose Santa's pose">
+        <button class="pose-btn" type="button" data-pose="wave" aria-pressed="true">Wave</button>
+        <button class="pose-btn" type="button" data-pose="present" aria-pressed="false">Show the way</button>
+        <button class="pose-btn" type="button" data-pose="walk" aria-pressed="false">Off we go</button>
+        <button class="pose-btn" type="button" data-pose="read" aria-pressed="false">Check the list</button>
+        <button class="pose-btn" type="button" data-pose="laugh" aria-pressed="false">Have a laugh</button>
+      </div>
+      <p class="pose-tip">Santa speaks a few words each time you click him. The music pauses while he talks.</p>
+    </div>
+    <div class="santa-stage" id="santa-main" data-depth="14" data-pose="wave">
+      <div class="santa-halo" aria-hidden="true"></div>
+      <div class="bubble" id="bubble" aria-hidden="true"><span id="bubble-text">Hello, and welcome! Come in, the cocoa is warm.</span></div>
+      <button id="santa-btn" class="santa-btn" type="button" aria-label="Change Santa's pose. He speaks a few words each time.">
+        <span class="poses">
+          <span class="pose active" data-pose="wave" aria-hidden="false"><span class="pose-fig">
+            <img class="santa-body" src="art/web/santa-wave-body.webp" width="800" height="1200" alt="Santa in his red suit and round spectacles, waving hello" decoding="async" fetchpriority="high">
+            <img class="santa-hand" id="santa-hand" src="art/web/santa-wave-hand.webp" width="180" height="195" alt="" decoding="async">
+          </span></span>
+          <span class="pose" data-pose="present" aria-hidden="true"><span class="pose-fig"><img class="pimg" data-src="art/web/santa-presenting.webp" width="768" height="1152" alt="Santa showing the way with an open hand" decoding="async"></span></span>
+          <span class="pose" data-pose="walk" aria-hidden="true"><span class="pose-fig"><img class="pimg" data-src="art/web/santa-walking.webp" width="768" height="1152" alt="Santa setting off with his sack of presents and a winking teddy" decoding="async"></span></span>
+          <span class="pose" data-pose="read" aria-hidden="true"><span class="pose-fig"><img class="pimg" data-src="art/web/santa-reading.webp" width="768" height="1152" alt="Santa reading a long list with a quill in hand" decoding="async"></span></span>
+          <span class="pose" data-pose="laugh" aria-hidden="true"><span class="pose-fig"><img class="pimg" data-src="art/web/santa-laughing.webp" width="768" height="1152" alt="Santa laughing with his hands on his belly" decoding="async"></span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+
+</section>
+<p class="hint-swipe" id="swipe-hint" aria-hidden="true">&larr; Swipe the village to look around &rarr;</p>
+
+<section class="sec" aria-labelledby="look-title">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">A closer look at Santa</p><h2 id="look-title">Round spectacles, a gold buckle and a warm heart</h2></div>
+    <div class="look">
+      <div class="reveal"><div class="lens" style="background-image:url(art/web/santa-presenting.webp);background-position:32.8% 13.9%" role="img" aria-label="Close-up of Santa's round spectacles"></div><h3>His look</h3><p>A round face, a fluffy white beard and small round spectacles.</p></div>
+      <div class="reveal"><div class="lens" style="background-image:url(art/web/santa-presenting.webp);background-position:66% 50%" role="img" aria-label="Close-up of Santa's belt and gold buckle"></div><h3>His outfit</h3><p>A classic red suit with a wide belt, a gold buckle and sturdy black boots.</p></div>
+      <div class="reveal"><div class="lens" style="background-image:url(art/web/santa-laughing.webp);background-position:42% 12.5%" role="img" aria-label="Close-up of Santa laughing"></div><h3>His spirit</h3><p>Generous, welcoming and full of good cheer, even on the busiest night of the year.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">The people</p><h2 id="who-title">Who keeps the workshop glowing</h2><p class="lead">Each of them hosts or joins chapters of the story. Click one to hear a favourite line.</p></div>
+    <div id="crew-big"></div>
+  </div>
+</section>
+
+<section class="sec cta-band">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-inline:auto"><h2>Ready to follow the story?</h2></div>
+    <div class="actions reveal"><a class="btn btn-red" href="story.html"><span>Explore the story</span></a><a class="btn btn-ghost" href="videos.html"><span>Watch the videos</span></a></div>
+  </div>
+</section>
+</main>
+</body>
+</html>
