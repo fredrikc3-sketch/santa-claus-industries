@@ -14,10 +14,12 @@ const NS = 'http://www.w3.org/2000/svg';
 const svgEl = (tag, attrs = {}, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-const mqReduce = matchMedia('(prefers-reduced-motion: reduce)');
 const mqNarrow = matchMedia('(max-width: 900px)');
 const page = document.body.dataset.page || 'legacy';
-const S = { motion: !mqReduce.matches, sound: false, w: innerWidth, h: innerHeight, dpr: 1, px: 0, py: 0, tx: 0, ty: 0, mx: -999, my: -999, q: 1, scrollY: 0, heroVisible: true, hdr: 64 };
+/* animation plays unless the visitor has pressed pause */
+const MOTION_KEY = 'sci-motion';
+const motionPaused = (() => { try { return localStorage.getItem(MOTION_KEY) === 'off'; } catch (e) { return false; } })();
+const S = { motion: !motionPaused, sound: false, w: innerWidth, h: innerHeight, dpr: 1, px: 0, py: 0, tx: 0, ty: 0, mx: -999, my: -999, q: 1, scrollY: 0, heroVisible: true, hdr: 64 };
 const hooks = [], resizeHooks = [], motionOffHooks = [];
 
 let live = $('#announce');
@@ -58,7 +60,7 @@ function buildShell() {
     : link(n)).join('');
   hdr.innerHTML = `<div class="hdr-in"><a class="brand" href="index.html" aria-label="Santa Claus Industries, home"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="#ffe08a" stroke-width="2.6" stroke-linecap="round"><path d="M20 4v32M6.1 12l27.8 16M6.1 28l27.8-16"/><path d="M15 7l5 4 5-4M15 33l5-4 5 4M4 17.5l6.4 1.6-1.6 6.4M36 22.5l-6.4-1.6 1.6-6.4M4 22.5l6.4-1.6-1.6-6.4M36 17.5l-6.4 1.6 1.6 6.4"/></g></svg><span>Santa Claus Industries</span></a>
     <nav id="nav" class="nav" aria-label="Main navigation">${navHtml}</nav>
-    <div class="tools"><div class="music" id="music"><button id="btn-music" class="tool snd" type="button" aria-pressed="false" aria-label="Play music" title="Play music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.6" fill="currentColor"/><circle cx="16.5" cy="16" r="2.6" fill="currentColor"/></svg></button><button id="btn-music-more" class="tool more" type="button" aria-expanded="false" aria-controls="music-pop" aria-label="Music options" title="Music options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div id="music-pop" class="music-pop" hidden><p class="mp-title">Santa’s Supply Chain, instrumental</p><div class="mp-tracks" role="radiogroup" aria-label="Track"><label><input type="radio" name="mtrack" value="instrumental"> Instrumental</label><label><input type="radio" name="mtrack" value="song"> The song</label></div><label class="mp-vol">Volume<input type="range" id="mp-vol" min="0" max="1" step=".01" value=".35" aria-label="Music volume"></label><button class="mp-mute" type="button" aria-pressed="false">Mute</button><p class="mp-note">Music stays off until you press play. It pauses while a video or Santa speaks.</p></div></div><button id="btn-motion" class="tool mot" type="button" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-pause" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path class="ico-play" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button></div>
+    <div class="tools"><div class="music" id="music"><button id="btn-music" class="tool snd" type="button" aria-pressed="false" aria-label="Play music" title="Play music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="2.6" fill="currentColor"/><circle cx="16.5" cy="16" r="2.6" fill="currentColor"/></svg></button><button id="btn-music-more" class="tool more" type="button" aria-expanded="false" aria-controls="music-pop" aria-label="Music options" title="Music options"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div id="music-pop" class="music-pop" hidden><p class="mp-title">Santa’s Supply Chain, instrumental</p><div class="mp-tracks" role="radiogroup" aria-label="Track"><label><input type="radio" name="mtrack" value="instrumental"> Instrumental</label><label><input type="radio" name="mtrack" value="song"> The song</label></div><label class="mp-vol">Volume<input type="range" id="mp-vol" min="0" max="1" step=".01" value=".5" aria-label="Music volume"></label><button class="mp-mute" type="button" aria-pressed="false">Mute</button><p class="mp-note">Music plays while you explore. It pauses while a video or Santa speaks.</p></div></div><button id="btn-motion" class="tool mot" type="button" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-pause" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path class="ico-play" d="M8 5l11 7-11 7z" fill="currentColor"/></svg></button></div>
     <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span class="menu-ico" aria-hidden="true"></span></button></div>`;
 
   const nav = $('#nav'), mb = $('#menu-btn');
@@ -205,10 +207,10 @@ const TRACKS = {
   song: { title: 'Santa’s Supply Chain', short: 'The song', src: 'audio/santas-supply-chain.mp3' }
 };
 const SPOKEN = ['welcome', 'gifts', 'day'];
-const MUSIC_KEY = 'sci-music-v1';
+const MUSIC_KEY = 'sci-music-v2';
 const M = {
-  el: null, st: { on: false, track: 'instrumental', t: 0, vol: .35, muted: false }, others: new Set(), ducked: false, wasPlaying: false, pending: false, fade: 0, lastSave: 0,
-  load() { try { const v = JSON.parse(localStorage.getItem(MUSIC_KEY) || '{}'); if (v && typeof v === 'object') { if (TRACKS[v.track]) this.st.track = v.track; this.st.on = !!v.on; this.st.t = +v.t || 0; this.st.vol = clamp(v.vol == null ? .35 : +v.vol, 0, 1); this.st.muted = !!v.muted; } } catch (e) { /* storage unavailable */ } },
+  el: null, st: { on: true, track: 'instrumental', t: 0, vol: .5, muted: false }, others: new Set(), ducked: false, wasPlaying: false, pending: false, fade: 0, lastSave: 0,
+  load() { try { const v = JSON.parse(localStorage.getItem(MUSIC_KEY) || '{}'); if (v && typeof v === 'object') { if (TRACKS[v.track]) this.st.track = v.track; this.st.on = v.on !== false; this.st.t = +v.t || 0; this.st.vol = clamp(v.vol == null ? .5 : +v.vol, 0, 1); this.st.muted = !!v.muted; } } catch (e) { /* storage unavailable */ } },
   save() { try { localStorage.setItem(MUSIC_KEY, JSON.stringify(this.st)); } catch (e) { /* storage unavailable */ } },
   ensure() {
     if (this.el) return this.el;
@@ -240,12 +242,13 @@ const M = {
   toggleMute() { this.st.muted = !this.st.muted; this.applyVol(); this.save(); this.ui(); announce(this.st.muted ? 'Music muted' : 'Music unmuted'); return this.st.muted; },
   armResume() {
     if (this._armed) return; this._armed = true;
-    const evs = ['pointerdown', 'keydown', 'touchstart'];
+    /* browsers only allow sound after a gesture, and touch screens count the release rather than the press */
+    const evs = ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'];
     const go = e => {
-      /* taps on the music controls do their own thing; any other first gesture brings the music back */
-      if (e && e.target && e.target.closest && e.target.closest('[data-music-play],#music')) { this._armed = false; evs.forEach(t => removeEventListener(t, go, true)); return; }
-      this._armed = false; evs.forEach(t => removeEventListener(t, go, true));
-      if (this.st.on && !this.playing() && !this.others.size) this.play();
+      /* taps on the music controls do their own thing */
+      if (e.target && e.target.closest && e.target.closest('[data-music-play],#music')) return;
+      if (!this.st.on || this.others.size) return;
+      this.ensure().play().then(() => { this._armed = false; this.pending = false; evs.forEach(t => removeEventListener(t, go, true)); this.ui(); this.meta(); }).catch(() => { /* wait for the next gesture */ });
     };
     evs.forEach(t => addEventListener(t, go, { capture: true }));
   },
@@ -273,7 +276,7 @@ const M = {
     const playing = this.playing(), on = this.st.on, b = $('#btn-music'); if (!b) return;
     const active = on && (playing || this.others.size > 0);
     b.setAttribute('aria-pressed', String(active)); b.classList.toggle('pending', on && this.pending && !playing);
-    const label = active ? 'Pause music' : (on && this.pending ? 'Resume music' : 'Play music'); b.setAttribute('aria-label', label); b.title = label;
+    const label = active ? 'Pause music' : 'Play music'; b.setAttribute('aria-label', label); b.title = label;
     $$('.mp-tracks input').forEach(r => { r.checked = r.value === this.st.track; });
     const v = $('#mp-vol'); if (v && +v.value !== this.st.vol) v.value = this.st.vol;
     const mu = $('.mp-mute'); if (mu) { mu.textContent = this.st.muted ? 'Unmute' : 'Mute'; mu.setAttribute('aria-pressed', String(this.st.muted)); }
@@ -344,8 +347,7 @@ function frame(t) {
 function startEngine() {
   cvS = $('#sky'); cvF = $('#fore'); cvA = $('#aurora'); ctxS = cvS.getContext('2d'); ctxF = cvF.getContext('2d'); ctxA = cvA.getContext('2d');
   buildSprites(); resize();
-  btnMotion = $('#btn-motion'); btnMotion.addEventListener('click', () => setMotion(!S.motion));
-  mqReduce.addEventListener && mqReduce.addEventListener('change', e => setMotion(!e.matches));
+  btnMotion = $('#btn-motion'); btnMotion.addEventListener('click', () => { setMotion(!S.motion); try { localStorage.setItem(MOTION_KEY, S.motion ? 'on' : 'off'); } catch (e) { /* storage unavailable */ } });
   addEventListener('pointermove', e => { S.mx = e.clientX; S.my = e.clientY; S.tx = (e.clientX / S.w - .5) * 2; S.ty = (e.clientY / S.h - .5) * 2; }, { passive: true });
   addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') setTimeout(() => { S.mx = -999; }, 500); });
   document.addEventListener('mouseleave', () => { S.mx = -999; });
