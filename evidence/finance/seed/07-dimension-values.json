@@ -1,0 +1,109 @@
+{
+  "entitySet": "FinancialDimensionValues",
+  "company": "SCI",
+  "note": "Custom-list values are shared across companies; SCR opens 2026-08-01 when the story adds supermarket supply.",
+  "count": 20,
+  "records": [
+    {
+      "FinancialDimension": "BusinessUnit",
+      "DimensionValue": "SCI",
+      "Description": "Corporate and shared services"
+    },
+    {
+      "FinancialDimension": "BusinessUnit",
+      "DimensionValue": "SCT",
+      "Description": "Toy manufacturing"
+    },
+    {
+      "FinancialDimension": "BusinessUnit",
+      "DimensionValue": "SCC",
+      "Description": "Confectionery"
+    },
+    {
+      "FinancialDimension": "BusinessUnit",
+      "DimensionValue": "SCL",
+      "Description": "Logistics and flight operations"
+    },
+    {
+      "FinancialDimension": "BusinessUnit",
+      "DimensionValue": "SCS",
+      "Description": "Consulting services"
+    },
+    {
+      "FinancialDimension": "BusinessUnit",
+      "DimensionValue": "SCR",
+      "Description": "Supermarket supply",
+      "ActiveFrom": "2026-08-01T12:00:00Z"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "100",
+      "Description": "Santa's office and the list"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "110",
+      "Description": "Finance and administration"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "120",
+      "Description": "People and training"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "130",
+      "Description": "Little Helpers consulting"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "200",
+      "Description": "Toy workshop"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "210",
+      "Description": "Confectionery hall"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "220",
+      "Description": "Wrapping depot"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "300",
+      "Description": "Warehouses and post office"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "310",
+      "Description": "Reindeer flight operations"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "320",
+      "Description": "Transport and freight"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "400",
+      "Description": "Procurement and sourcing"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "500",
+      "Description": "Sales and customer care"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "510",
+      "Description": "Maintenance and facilities"
+    },
+    {
+      "FinancialDimension": "CostCenter",
+      "DimensionValue": "600",
+      "Description": "Project Christmas office"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "why": "Routes, calendar, resources, cost category and posting settings that estimating, releasing, starting and ending production need.",
+  "records": [],
+  "routeApproval": {"entity": "RouteTables action RouteApprove", "routes": ["630001", "630002"], "approver": "000104 Pip Woodruff"},
+  "routeVersions": {"entity": "RouteVersionsV2", "note": "Recreated as approved and active because approval fields cannot be updated on an existing version.",
+    "versions": [
+      {"ItemNumber": "NORTHSTAR-HORSE", "RouteId": "630001", "ProductionSiteId": "NORTH", "name": "Season 2026"},
+      {"ItemNumber": "MIDNIGHT-TRUFFLE", "RouteId": "630002", "ProductionSiteId": "SWEET", "name": "Season 2026"}
+    ]},
+  "costCategory": {"sharedCategory": "RUNTIME", "name": "Workshop and kitchen run time", "costGroupPriceUsd": 18.0,
+    "costingVersion": "STD2026", "sites": ["NORTH", "SWEET"], "absorbedAccount": "501100", "wipAccount": "145200",
+    "operationProperties": "ProcessCostCategoryId = RUNTIME on all five RouteOperationsProperties", "routeGroup": "WORKSHOP: run time calculation Yes, automatic run time consumption Yes"},
+  "calendar": {"WorkTimeTable": "VILLAGEDAY 08:00-17:00 Monday to Friday", "WorkCalendar": "VILLAGE Village workshop and kitchen week", "composed": "2026-12-01 to 2027-02-28"},
+  "resourceGroups": [
+    {"group": "VILLAGEWS", "name": "Village toy workshop", "site": "NORTH", "resources": ["WOODBENCH", "PAINTBOOTH", "TOYBENCH"], "calendar": "VILLAGE"},
+    {"group": "VILLAGEKT", "name": "Village sweet kitchen", "site": "SWEET", "resources": ["KETTLE1", "TEMPERER"], "calendar": "VILLAGE"}
+  ],
+  "resourceLedgerAccounts": {"EstimatedCostAbsorbed": "501100", "EstimatedCostConsumedWip": "145200", "CostAbsorbed": "501100", "CostConsumedWip": "145200"},
+  "batchAttributeValues": [
+    {"entity": "ItemBatchAttributeValuesV2", "batch": "RV-260918", "COCOASOLIDS": 68.4},
+    {"entity": "ItemBatchAttributeValuesV2", "batch": "AC-261102", "COCOASOLIDS": 72.1}
+  ],
+  "byProduct": {"item": "COCOA-SHELLS", "productionType": "By_Product", "formula": "620001", "quantityPer100": 3, "unit": "kg", "warehouse": "INGRED"},
+  "costing": {"CostCalculationGroups": "SCICALC Village standard cost calculation", "InventParameters": "cost calculation group SCICALC", "SalesParameters": "Post packing slip in ledger = Yes"},
+  "productionParameters": {"Post picking list in ledger": "Yes", "Post report as finished in ledger": "Yes",
+    "defaultPickingListJournal": "PICK", "defaultRouteCardJournal": "ROUTECARD", "defaultReportAsFinishedJournal": "RAF"},
+  "journalNames": [
+    {"name": "PICK", "type": "Picking list", "voucherSeries": "S-PRJV"},
+    {"name": "ROUTECARD", "type": "Route card", "voucherSeries": "S-PRJV"},
+    {"name": "RAF", "type": "Report as finished", "voucherSeries": "S-PRJV"}
+  ]
+}

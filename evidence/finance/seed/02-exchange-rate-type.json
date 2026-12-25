@@ -1,0 +1,12 @@
+{
+  "entitySet": "ExchangeRateTypes",
+  "company": "SCI",
+  "note": "Separate from the Zava 'Default' type.",
+  "count": 1,
+  "records": [
+    {
+      "Name": "SCI",
+      "Description": "Santa Claus Industries company rates"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "entity": "form InventModelGroup",
+  "why": "Item model groups decide how stock is valued and reserved. Purchased materials use FIFO, food uses first-expired-first-out picking, and made toys use standard cost so production variances show up in the ledger.",
+  "records": [
+    {
+      "ModelGroupId": "FIFO",
+      "Name": "Purchased materials and packaging, FIFO",
+      "InventoryModel": "FIFO"
+    },
+    {
+      "ModelGroupId": "FEFO",
+      "Name": "Food ingredients and sweets, FIFO with FEFO dates",
+      "InventoryModel": "FIFO",
+      "FEFODateControlled": true,
+      "PickCriteria": "Expiration date"
+    },
+    {
+      "ModelGroupId": "STD",
+      "Name": "Finished toys and sub-assemblies, standard cost",
+      "InventoryModel": "Standard cost"
+    }
+  ],
+  "notes": "FEFO date-controlled and FIFO date-controlled are mutually exclusive on the form; FEFO was kept."
+}

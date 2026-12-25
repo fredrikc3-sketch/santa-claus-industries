@@ -1,0 +1,110 @@
+{
+  "entity": "movement, transfer and counting journals",
+  "why": "Three months of ordinary life: breakage, a tasting sample, display damage, wrapping supplies moved to the post office line and a mid-December count.",
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750003",
+      "ItemNumber": "MAPLE-PANEL",
+      "InventorySiteId": "NORTH",
+      "InventoryWarehouseId": "WOODROOM",
+      "InventoryQuantity": -4,
+      "TransactionDate": "2026-10-20T12:00:00Z",
+      "OffsetMainAccountIdDisplayValue": "510200",
+      "DefaultLedgerDimensionDisplayValue": "SCT--"
+    },
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750003",
+      "ItemNumber": "GIFT-BOX",
+      "InventorySiteId": "NORTH",
+      "InventoryWarehouseId": "WOODROOM",
+      "InventoryQuantity": -6,
+      "TransactionDate": "2026-11-18T12:00:00Z",
+      "OffsetMainAccountIdDisplayValue": "510200",
+      "DefaultLedgerDimensionDisplayValue": "SCT--"
+    },
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750003",
+      "ItemNumber": "MIDNIGHT-TRUFFLE",
+      "InventorySiteId": "SWEET",
+      "InventoryWarehouseId": "FINSWEETS",
+      "InventoryQuantity": -3,
+      "TransactionDate": "2026-11-26T12:00:00Z",
+      "OffsetMainAccountIdDisplayValue": "510200",
+      "DefaultLedgerDimensionDisplayValue": "SCC--",
+      "ItemBatchNumber": "TR-260925"
+    },
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750003",
+      "ItemNumber": "CONSTELLATION-PUZZLE",
+      "InventorySiteId": "NORTH",
+      "InventoryWarehouseId": "FINTOYS",
+      "InventoryQuantity": -1,
+      "TransactionDate": "2026-12-05T12:00:00Z",
+      "OffsetMainAccountIdDisplayValue": "510200",
+      "DefaultLedgerDimensionDisplayValue": "SCT--"
+    }
+  ],
+  "transfers": [
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750004",
+      "ItemNumber": "WRAP-PAPER",
+      "SourceInventorySiteId": "DEPOT",
+      "SourceWarehouseId": "WRAPPING",
+      "DestinationInventorySiteId": "DEPOT",
+      "DestinationWarehouseId": "POSTOFFICE",
+      "InventoryQuantity": 200,
+      "TransactionDate": "2026-12-10T12:00:00Z",
+      "DefaultLedgerDimensionDisplayValue": "SCT--"
+    },
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750004",
+      "ItemNumber": "RIBBON",
+      "SourceInventorySiteId": "DEPOT",
+      "SourceWarehouseId": "WRAPPING",
+      "DestinationInventorySiteId": "DEPOT",
+      "DestinationWarehouseId": "POSTOFFICE",
+      "InventoryQuantity": 200,
+      "TransactionDate": "2026-12-10T12:00:00Z",
+      "DefaultLedgerDimensionDisplayValue": "SCT--"
+    }
+  ],
+  "counting": [
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750005",
+      "ItemNumber": "COCOA-LIQUOR",
+      "InventorySiteId": "SWEET",
+      "WarehouseId": "INGRED",
+      "CountedQuantity": 119,
+      "CountingDate": "2026-12-15T12:00:00Z",
+      "DefaultLedgerDimensionDisplayValue": "SCC--",
+      "ItemBatchNumber": "RV-260918"
+    },
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750005",
+      "ItemNumber": "BRASS-BELL",
+      "InventorySiteId": "NORTH",
+      "WarehouseId": "WOODROOM",
+      "CountedQuantity": 198,
+      "CountingDate": "2026-12-15T12:00:00Z",
+      "DefaultLedgerDimensionDisplayValue": "SCT--"
+    },
+    {
+      "dataAreaId": "SCI",
+      "JournalNumber": "750005",
+      "ItemNumber": "RIBBON",
+      "InventorySiteId": "DEPOT",
+      "WarehouseId": "WRAPPING",
+      "CountedQuantity": 995,
+      "CountingDate": "2026-12-15T12:00:00Z",
+      "DefaultLedgerDimensionDisplayValue": "SCT--"
+    }
+  ]
+}

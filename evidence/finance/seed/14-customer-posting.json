@@ -1,0 +1,25 @@
+{
+  "entitySet": "CustomerPostingProfiles + CustomerPostingProfileLines",
+  "company": "SCI",
+  "note": "One profile for all customers; chain-specific profiles can follow with customer groups.",
+  "count": 2,
+  "records": [
+    {
+      "header": {
+        "dataAreaId": "SCI",
+        "PostingProfile": "GEN",
+        "Description": "Customer receivables"
+      }
+    },
+    {
+      "line": {
+        "dataAreaId": "SCI",
+        "PostingProfile": "GEN",
+        "AccountCode": "All",
+        "SummaryMainAccountIdDisplayValue": "130100",
+        "WriteOffMainAccountIdDisplayValue": "130200",
+        "SettleAccountDisplayValue": "110100"
+      }
+    }
+  ]
+}

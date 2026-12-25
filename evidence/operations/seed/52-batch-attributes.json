@@ -1,0 +1,24 @@
+{
+  "entity": "ItemBatchAttributes and Product specific form",
+  "why": "Cocoa solids, cocoa butter fat and moisture with targets and ranges; cocoa solids assigned to the cocoa liquor.",
+  "records": [
+    {
+      "AttributeId": "COCOASOLIDS",
+      "Target": 70,
+      "Min": 65,
+      "Max": 75
+    },
+    {
+      "AttributeId": "COCOAFAT",
+      "Target": 54,
+      "Min": 50,
+      "Max": 58
+    },
+    {
+      "AttributeId": "MOISTURE",
+      "Target": 1.2,
+      "Min": 0,
+      "Max": 2.5
+    }
+  ]
+}

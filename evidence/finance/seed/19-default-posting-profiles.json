@@ -1,0 +1,16 @@
+{
+  "entitySet": "CustomerParameters + VendorParameters (update)",
+  "company": "SCI",
+  "note": "Default posting profiles for receivables and payables.",
+  "count": 2,
+  "records": [
+    {
+      "ODataPath": "CustomerParameters(dataAreaId='SCI')",
+      "GeneralLedgerPostingProfile": "GEN"
+    },
+    {
+      "ODataPath": "VendorParameters(dataAreaId='SCI')",
+      "PostingProfile": "GEN"
+    }
+  ]
+}

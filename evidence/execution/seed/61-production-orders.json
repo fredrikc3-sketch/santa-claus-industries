@@ -1,0 +1,24 @@
+{
+  "why": "One discrete toy order and one process batch order, both delivering to customers who then buy the goods.",
+  "records": [
+    {"entity": "ProductionOrderHeaders", "ProductionOrderNumber": "900002", "ItemNumber": "NORTHSTAR-HORSE", "ProductColorId": "Red", "ScheduledQuantity": 12, "unit": "ea",
+      "ProductionSiteId": "NORTH", "ProductionWarehouseId": "FINTOYS", "DeliveryDate": "2026-12-23", "ProductionOrderName": "Christmas rocking horses for Winter Market Group"},
+    {"entity": "BatchOrderHeaders", "BatchOrderNumber": "910001", "ItemNumber": "MIDNIGHT-TRUFFLE", "ScheduledQuantity": 100, "unit": "kg",
+      "ProductionSiteId": "SWEET", "PlannedReceiptWarehouseId": "FINSWEETS", "DeliveryDate": "2026-12-24", "BatchOrderName": "Winter truffle batch for the lantern markets"}
+  ],
+  "formulaFix": {"entity": "Formulas page", "formula": "620001", "perSeries": 100, "note": "Lines had per series 1, so 100 kg proposed 2,000 kg sugar. Order lines were corrected while the order was in Created status."},
+  "batchOrderLines": {"RV-260918": "cocoa liquor 55 kg", "CH-260910": "cane sugar 20 kg", "MC-260922": "cream powder 25 kg"},
+  "finishedBatch": {"entity": "ItemBatches", "ItemNumber": "MIDNIGHT-TRUFFLE", "BatchNumber": "TR-261225", "ManufacturingDate": "2026-12-25", "BatchDescription": "Midnight truffle kettle batch, 25 December", "expiry": "2027-03-25 (set from shelf life)"},
+  "sequences": [
+    {"entity": "SequenceV2Tables", "NumberSequenceCode": "S-SETTLE", "Name": "Inventory settlement transactions", "Format": "##########", "reference": "InventSettleTransId"},
+    {"entity": "SequenceV2Tables", "NumberSequenceCode": "S-ITAV", "Name": "Inventory archive vouchers", "Format": "ITA-######", "reference": "InventTransArchiveVoucherId"}
+  ],
+  "lifecycle": [
+    {"step": "Estimate", "orders": "900002, 910001"},
+    {"step": "Schedule forward, release", "orders": "900002, 910001"},
+    {"step": "Start", "journals": "900002: picking list 920008, route card 920009. 910001: picking list 920013, route card 920014."},
+    {"step": "Report as finished", "journals": "910001: picking list 920018 (cocoa), report as finished 920019 (batch TR-261225). 900002: picking list 920022, route card 920023, report as finished 920024."},
+    {"step": "End", "orders": "both ended 2026-12-25"}
+  ],
+  "result": {"NORTHSTAR-HORSE red": "+12", "MIDNIGHT-TRUFFLE": "+100 kg", "COCOA-SHELLS": "+3 kg"}
+}

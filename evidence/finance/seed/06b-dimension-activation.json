@@ -1,0 +1,12 @@
+{
+  "entitySet": "DimensionAttributeActivations",
+  "company": "SCI",
+  "note": "Run after 06. The Activate button needs maintenance mode; this entity works in sandbox environments.",
+  "count": 1,
+  "records": [
+    {
+      "DoActivate": "Yes",
+      "DoCopyValues": "No"
+    }
+  ]
+}

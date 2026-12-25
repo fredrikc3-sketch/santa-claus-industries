@@ -1,0 +1,101 @@
+{
+  "entity": "OperatingUnits",
+  "why": "Business units mirror the BusinessUnit dimension values; departments mirror the cost centres, so people, costs and reporting line up on the same numbers. Project Christmas (cost centre 600) is a project cost centre, not a department, so it gets no operating unit.",
+  "records": [
+    {
+      "OperatingUnitNumber": "SCI",
+      "Name": "Corporate and shared services",
+      "OperatingUnitType": "OMBusinessUnit"
+    },
+    {
+      "OperatingUnitNumber": "SCT",
+      "Name": "Toy manufacturing",
+      "OperatingUnitType": "OMBusinessUnit"
+    },
+    {
+      "OperatingUnitNumber": "SCC",
+      "Name": "Confectionery",
+      "OperatingUnitType": "OMBusinessUnit"
+    },
+    {
+      "OperatingUnitNumber": "SCL",
+      "Name": "Logistics",
+      "OperatingUnitType": "OMBusinessUnit"
+    },
+    {
+      "OperatingUnitNumber": "SCS",
+      "Name": "Little Helpers consulting",
+      "OperatingUnitType": "OMBusinessUnit"
+    },
+    {
+      "OperatingUnitNumber": "SCR",
+      "Name": "Supermarket supply",
+      "OperatingUnitType": "OMBusinessUnit"
+    },
+    {
+      "OperatingUnitNumber": "100",
+      "Name": "Santa's office and the list",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "110",
+      "Name": "Finance and administration",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "120",
+      "Name": "People and training",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "130",
+      "Name": "Little Helpers consulting",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "200",
+      "Name": "Toy workshop",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "210",
+      "Name": "Confectionery hall",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "220",
+      "Name": "Wrapping depot",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "300",
+      "Name": "Warehouses and post office",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "310",
+      "Name": "Reindeer flight operations",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "320",
+      "Name": "Transport and freight",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "400",
+      "Name": "Procurement and sourcing",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "500",
+      "Name": "Sales and customer care",
+      "OperatingUnitType": "OMDepartment"
+    },
+    {
+      "OperatingUnitNumber": "510",
+      "Name": "Maintenance and facilities",
+      "OperatingUnitType": "OMDepartment"
+    }
+  ]
+}

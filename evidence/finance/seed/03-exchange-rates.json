@@ -1,0 +1,800 @@
+{
+  "entitySet": "ExchangeRates",
+  "company": "SCI",
+  "note": "Quarterly company planning rates to USD, 2025-Q1 to 2027-Q1. JPY quoted per 100.",
+  "count": 99,
+  "records": [
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 1.08,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 1.0757,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 1.0897,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 1.094,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 1.0865,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 1.0994,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 1.0919,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 1.1038,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "EUR",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 1.0973,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 1.26,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 1.256,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 1.2691,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 1.2731,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 1.266,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 1.2781,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 1.2711,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 1.2822,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "GBP",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 1.2761,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.094,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.0935,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.0951,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.0956,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.0947,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.0962,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.0953,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.0967,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SEK",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.096,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.092,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.0916,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.093,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.0934,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.0927,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.094,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.0932,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.0944,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NOK",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.0938,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.72,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.7186,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.7232,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.7247,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.7222,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.7265,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.724,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.7279,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "CAD",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.7258,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.65,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.6471,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.6564,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.6593,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.6543,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.6629,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.6579,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.6657,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "AUD",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.6614,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.59,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.5876,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.5953,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.5977,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.5935,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.6006,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.5965,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.603,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "NZD",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.5994,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.18,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.1788,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.1826,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.1837,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.1817,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.1852,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.1832,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.1863,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "BRL",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.1846,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.055,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.0547,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.0557,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.0561,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.0555,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.0565,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.0559,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.0568,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "ZAR",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.0563,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.66,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.6624,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.6547,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.6523,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.6564,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.6493,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.6535,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.6469,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "JPY",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.6505,
+      "ConversionFactor": "Hundred"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-01-01T12:00:00Z",
+      "Rate": 0.75,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-04-01T12:00:00Z",
+      "Rate": 0.7488,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-07-01T12:00:00Z",
+      "Rate": 0.7527,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2025-10-01T12:00:00Z",
+      "Rate": 0.7539,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-01-01T12:00:00Z",
+      "Rate": 0.7518,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-04-01T12:00:00Z",
+      "Rate": 0.7554,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-07-01T12:00:00Z",
+      "Rate": 0.7533,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2026-10-01T12:00:00Z",
+      "Rate": 0.7566,
+      "ConversionFactor": "One"
+    },
+    {
+      "RateTypeName": "SCI",
+      "FromCurrency": "SGD",
+      "ToCurrency": "USD",
+      "StartDate": "2027-01-01T12:00:00Z",
+      "Rate": 0.7548,
+      "ConversionFactor": "One"
+    }
+  ]
+}

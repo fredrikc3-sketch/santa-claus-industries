@@ -1,0 +1,25 @@
+{
+  "entitySet": "Ledgers",
+  "company": "SCI",
+  "note": "Created after the chart, calendar and active account structure exist. SCI already had an empty ledger row from legal entity creation, so replay with an update of Ledgers(LegalEntityId='SCI').",
+  "count": 1,
+  "records": [
+    {
+      "LegalEntityId": "SCI",
+      "Description": "Santa Claus Industries ledger",
+      "ChartOfAccounts": "SCI-COA",
+      "FiscalCalendar": "SCI-FISCAL",
+      "AccountingCurrency": "USD",
+      "ReportingCurrency": "USD",
+      "ExchangeRateType": "SCI",
+      "BudgetExchangeRateType": "SCI",
+      "AccountStructureName1": "SCI Operating",
+      "MainAccountIdRealizedGain": "710100",
+      "MainAccountIdRealizedLoss": "710200",
+      "MainAccountIdUnrealizedGain": "710300",
+      "MainAccountIdUnrealizedLoss": "710400",
+      "MainAccountIdFinancialGain": "710300",
+      "MainAccountIdFinancialLoss": "710400"
+    }
+  ]
+}

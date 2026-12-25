@@ -1,0 +1,53 @@
+{
+  "entitySet": "JournalNames",
+  "company": "SCI",
+  "note": "General, accrual, supplier invoice, supplier payment and customer payment journals.",
+  "count": 5,
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "Name": "GJ",
+      "Description": "General journal",
+      "Type": "Daily",
+      "OffsetAccountType": "Ledger",
+      "NewVoucher": "BalanceSheet",
+      "VoucherSeriesCode": "S-GJV"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "ACCR",
+      "Description": "Accruals and adjustments",
+      "Type": "Daily",
+      "OffsetAccountType": "Ledger",
+      "NewVoucher": "BalanceSheet",
+      "VoucherSeriesCode": "S-ACCRV"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "APINV",
+      "Description": "Supplier invoice journal",
+      "Type": "VendInvoiceRegister",
+      "OffsetAccountType": "Ledger",
+      "NewVoucher": "BalanceSheet",
+      "VoucherSeriesCode": "S-APJV"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "APPAY",
+      "Description": "Supplier payment journal",
+      "Type": "Payment",
+      "OffsetAccountType": "Bank",
+      "NewVoucher": "BalanceSheet",
+      "VoucherSeriesCode": "S-APPJ"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "ARPAY",
+      "Description": "Customer payment journal",
+      "Type": "CustPayment",
+      "OffsetAccountType": "Bank",
+      "NewVoucher": "BalanceSheet",
+      "VoucherSeriesCode": "S-ARPJ"
+    }
+  ]
+}

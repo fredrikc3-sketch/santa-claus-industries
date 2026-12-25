@@ -1,0 +1,54 @@
+{
+  "entity": "ProductColors + ProductMasterColors + ProductVariantsV2 + ReleasedProductVariantsV2",
+  "why": "Two colourways from the two paints in the workshop.",
+  "records": [
+    {
+      "ProductMasterNumber": "NORTHSTAR-HORSE",
+      "ProductColorId": "Red",
+      "ProductVariantNumber": "NORTHSTAR-HORSE-RED",
+      "ProductVariantName": "Northstar rocking horse, red"
+    },
+    {
+      "ProductMasterNumber": "NORTHSTAR-HORSE",
+      "ProductColorId": "Blue",
+      "ProductVariantNumber": "NORTHSTAR-HORSE-BLUE",
+      "ProductVariantName": "Northstar rocking horse, blue"
+    }
+  ],
+  "colors": [
+    {
+      "ColorId": "Red"
+    },
+    {
+      "ColorId": "Blue"
+    }
+  ],
+  "prerequisite": {
+    "sequence": {
+      "NumberSequenceCode": "S-VAR",
+      "ScopeValue": "SCI",
+      "Format": "######",
+      "Next": 100001
+    },
+    "reference": {
+      "DataTypeName": "RetailVariantId",
+      "NumberSequenceCode": "S-VAR",
+      "ScopeValue": "SCI"
+    }
+  },
+  "releasedVariants": [
+    {
+      "dataAreaId": "SCI",
+      "ProductMasterNumber": "NORTHSTAR-HORSE",
+      "ProductColorId": "Red",
+      "ItemNumber": "NORTHSTAR-HORSE"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ProductMasterNumber": "NORTHSTAR-HORSE",
+      "ProductColorId": "Blue",
+      "ItemNumber": "NORTHSTAR-HORSE"
+    }
+  ],
+  "notes": "Releasing a variant needed the Variant number sequence (RetailVariantId) for SCI."
+}

@@ -1,0 +1,25 @@
+{
+  "entitySet": "PostingProfileHeaders + PostingProfileLines",
+  "company": "SCI",
+  "note": "One profile for all suppliers.",
+  "count": 2,
+  "records": [
+    {
+      "header": {
+        "dataAreaId": "SCI",
+        "PostingProfile": "GEN",
+        "Description": "Supplier payables"
+      }
+    },
+    {
+      "line": {
+        "dataAreaId": "SCI",
+        "PostingProfile": "GEN",
+        "AccountCode": "All",
+        "SummaryAccountDisplayValue": "200100",
+        "ArrivalAccountDisplayValue": "200300",
+        "SettleAccountDisplayValue": "110100"
+      }
+    }
+  ]
+}

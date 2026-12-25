@@ -1,0 +1,15 @@
+{
+  "why": "Two customer receipts and two supplier payments through the USD operating bank; invoices not yet due stay open.",
+  "records": [
+    {"journal": "500001", "name": "ARPAY", "entity": "CustomerPaymentJournalHeaders and Lines", "lines": [
+      {"account": "100001", "invoice": "36000001", "CreditAmount": 1068.0},
+      {"account": "100010", "invoice": "36000003", "CreditAmount": 300.3}
+    ], "vouchers": ["44000003", "44000004"]},
+    {"journal": "500002", "name": "APPAY", "entity": "VendorPaymentJournalHeaders and Lines", "lines": [
+      {"account": "200003", "invoice": "CR-INV-2291", "DebitAmount": 1240.0},
+      {"account": "200004", "invoice": "AL-INV-0715", "DebitAmount": 1032.5}
+    ], "vouchers": ["43000003", "43000004"]}
+  ],
+  "lineDefaults": {"TransactionDate": "2026-12-25", "CurrencyCode": "USD", "OffsetAccountType": "Bank", "OffsetAccountDisplayValue": "USD\\-OPER", "SettleVoucher": "OpenTransact"},
+  "stillOpen": {"customers": ["100003 1,470.00 USD due 2027-01-24", "100004 950.00 AUD due 2027-02-08"], "vendors": ["200010 NCP-INV-4418 600.00 USD"]}
+}

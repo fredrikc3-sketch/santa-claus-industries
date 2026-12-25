@@ -1,0 +1,32 @@
+{
+  "entitySet": "Fiscal calendars form (menu item LedgerFiscalCalendar)",
+  "company": "SCI",
+  "note": "Form route: the FiscalCalendars entity would need one record per calendar day.",
+  "count": 3,
+  "records": [
+    {
+      "Calendar": "SCI-FISCAL",
+      "Description": "Santa Claus Industries January to December",
+      "FiscalYear": "FY2025",
+      "StartDate": "2025-01-01",
+      "EndDate": "2025-12-31",
+      "PeriodLength": "1 month"
+    },
+    {
+      "Calendar": "SCI-FISCAL",
+      "Description": "Santa Claus Industries January to December",
+      "FiscalYear": "FY2026",
+      "StartDate": "2026-01-01",
+      "EndDate": "2026-12-31",
+      "PeriodLength": "1 month"
+    },
+    {
+      "Calendar": "SCI-FISCAL",
+      "Description": "Santa Claus Industries January to December",
+      "FiscalYear": "FY2027",
+      "StartDate": "2027-01-01",
+      "EndDate": "2027-12-31",
+      "PeriodLength": "1 month"
+    }
+  ]
+}

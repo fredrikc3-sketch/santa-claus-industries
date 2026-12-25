@@ -1,0 +1,1154 @@
+{
+  "schema_version": "1.0.0",
+  "document_status": "offline_design_proposal",
+  "project": "Santa Claus Industries",
+  "as_of_date": "2026-12-24",
+  "environment": {
+    "id": "santa-sandbox",
+    "reference_url": "santa-sandbox",
+    "readiness": "first_synthetic_legal_entity_created; ledger_and_dimensions_pending",
+    "authentication": "D365 principal Admin observed; human account holder not independently verified",
+    "identity_verified": true,
+    "baseline_completed": true,
+    "accessed": true,
+    "writes_performed": true,
+    "human_account_identity_verified": false
+  },
+  "truth_boundary": {
+    "verified_erp_facts": [
+      "Registered santa-sandbox MCP tools returned the santa-sandbox host and current company ZVUS.",
+      "Get current user returned enabled D365 principal Admin, default company ZVUS, and System administrator role; the SystemUsers entity matched Admin in ZVUS.",
+      "LegalEntities returned ZVUS (Zava USA) and dat (Company accounts data).",
+      "The ZVUS ledger uses USD, chart ZAVA-COA, and fiscal calendar ZAVA-FISCA.",
+      "The initial ZVUS entity counts are recorded in company-configuration-overview.json.",
+      "After the Day Zero snapshot, the LegalEntities entity was created through the registered santa-sandbox MCP tool: SCI / Santa Claus Industries; United States localization, country USA, language en-us. A narrow LegalEntities query verified the record. No ledger, chart, fiscal calendar, dimensions, address, tax registrations, or other Santa data were configured."
+    ],
+    "user_reported_facts": [
+      "The dedicated ERP reference is the URL recorded above.",
+      "The environment was reported ready before this read-only access was confirmed."
+    ],
+    "assumptions": [
+      "SCI is modelled as one fictional US statutory company with USD books and a January-December fiscal year; these are working synthetic assumptions, not existing ERP facts.",
+      "SCT, SCC, SCL and SCS are management units represented by BusinessUnit dimension values; no independent legal entities are proposed.",
+      "Product quantities, unit values, parties, orders and formulas are authored synthetic design data, not ERP records or extracts.",
+      "Material rates and opening balances are planning inputs; they are not source-supported stock values."
+    ],
+    "approval_boundary": "The organization model is an autonomous synthetic working design, not represented as user-approved. Its first additive LegalEntities record, SCI, has been created and verified; this is not a review or approval gate. Remaining configuration is not yet complete.",
+    "not_performed": [
+      "No data-management import, opening-balance load, business transaction, update, deletion or further Santa master-data creation has been performed.",
+      "No Playwright screenshot was captured because the target-specific local sign-in state and profile are absent; no credentials were read or printed.",
+      "No actual data generator or Santa ERP import has been run. The JSON package remains an offline synthetic source plan."
+    ]
+  },
+  "date_basis": {
+    "reference_date": "2026-12-24",
+    "date_offsets_are_calendar_days": true,
+    "proposed_opening_date_offset_days": 8,
+    "proposed_opening_date": "2027-01-01",
+    "date_timezone": "unknown; dates are date-only",
+    "rule": "Recalculate every offset from the agreed cutover reference date before generating any import package."
+  },
+  "enterprise_model": {
+    "decision_id": "ADR-001",
+    "decision_status": "selected_synthetic_working_model; SCI_legal_entity_created",
+    "decision_date": "2026-12-24",
+    "model": "One US statutory legal entity SCI, with a BusinessUnit financial dimension for SCI corporate/shared services, SCT toy manufacturing, SCC confectionery, SCL logistics, and SCS consulting. Add CostCenter as a separate management dimension.",
+    "rationale": "The source instructs avoiding unnecessary legal entities. The synthetic scenario supplies no separate owners, legal registrations, tax identities, or statutory ledgers for the four lines. One company supports shared USD books; the BusinessUnit dimension preserves the management P&L and cost ownership needed for each line.",
+    "assumptions": [
+      "Fictional US-domiciled company",
+      "USD accounting currency",
+      "January through December fiscal year",
+      "No separate statutory books or external owners for SCT, SCC, SCL, or SCS",
+      "Santa-specific chart of accounts and fiscal calendar; do not copy ZVUS setup"
+    ],
+    "alternatives_considered": [
+      {
+        "model": "Separate legal entities for toy and confectionery",
+        "decision": "Not selected",
+        "reason": "No distinct legal owner, tax registration, or statutory reporting requirement appears in the source; separate entities add intercompany, consolidation, and close work."
+      },
+      {
+        "model": "Operating-unit hierarchy for all four lines",
+        "decision": "Not selected",
+        "reason": "The current scenario needs segment reporting and cost assignment, not separate operational hierarchies or ownership permissions."
+      },
+      {
+        "model": "Names only",
+        "decision": "Not selected",
+        "reason": "Labels cannot reliably support financial filtering, budget ownership, and segment P&L."
+      }
+    ],
+    "organizations": [
+      {
+        "code": "SCI",
+        "name": "Santa Claus Industries",
+        "proposed_role": "Single statutory legal entity and corporate/shared-service BusinessUnit value."
+      },
+      {
+        "code": "SCT",
+        "name": "Santa Claus Toy Manufacturing",
+        "proposed_role": "BusinessUnit financial-dimension value within SCI."
+      },
+      {
+        "code": "SCC",
+        "name": "Santa Claus Confectionery",
+        "proposed_role": "BusinessUnit financial-dimension value within SCI."
+      },
+      {
+        "code": "SCL",
+        "name": "Santa Claus Logistics",
+        "proposed_role": "BusinessUnit financial-dimension value within SCI."
+      },
+      {
+        "code": "SCS",
+        "name": "Santa Claus Consulting Services",
+        "proposed_role": "BusinessUnit financial-dimension value within SCI."
+      }
+    ],
+    "proposed_legal_entities": [
+      {
+        "code": "SCI",
+        "name": "Santa Claus Industries",
+        "jurisdiction_assumption": "US",
+        "home_currency_assumption": "USD",
+        "fiscal_year_assumption": "January-December",
+        "status": "Created in ERP through LegalEntities; ledger and full statutory setup remain incomplete."
+      }
+    ],
+    "business_unit_dimension_values": [
+      {
+        "code": "SCI",
+        "name": "Corporate and shared services"
+      },
+      {
+        "code": "SCT",
+        "name": "Toy Manufacturing"
+      },
+      {
+        "code": "SCC",
+        "name": "Confectionery"
+      },
+      {
+        "code": "SCL",
+        "name": "Logistics"
+      },
+      {
+        "code": "SCS",
+        "name": "Consulting Services"
+      }
+    ],
+    "future_change_conditions": [
+      "Add a legal entity only if the fictional scenario introduces a separate legal owner, tax identity, or statutory book.",
+      "Add operating-unit hierarchies only if role ownership, accountability, or operational reporting requires them."
+    ]
+  },
+  "common_reference_design": {
+    "currency_assumption": "USD",
+    "calendar_assumption": "January-December planning year",
+    "financial_dimensions_proposed": [
+      "BusinessUnit",
+      "CostCenter"
+    ],
+    "units": [
+      {
+        "code": "ea",
+        "description": "each"
+      },
+      {
+        "code": "kg",
+        "description": "kilogram"
+      },
+      {
+        "code": "L",
+        "description": "liter"
+      }
+    ],
+    "proposed_cost_centers": [
+      "TOY-MFG",
+      "SWEET-MFG",
+      "LOGISTICS",
+      "CONSULTING",
+      "CORPORATE"
+    ],
+    "unresolved": [
+      "Detailed Santa chart-of-accounts structure and posting profiles",
+      "Creation of a Santa-specific calendar-year fiscal calendar",
+      "Ledger creation using the USD synthetic assumption",
+      "US tax configuration and registrations",
+      "Number-sequence setup",
+      "Costing method and production posting profiles",
+      "Inventory dimensions",
+      "Product and vendor groups"
+    ]
+  },
+  "sites_and_warehouses": [
+    {
+      "site": "NORTH",
+      "site_name": "Northern Toy Workshop",
+      "warehouse": "WOODROOM",
+      "warehouse_name": "Toy Materials",
+      "intended_stock": [
+        "BIRCH-BLOCK",
+        "MAPLE-PANEL",
+        "RED-PAINT",
+        "COTTON-FILL",
+        "GIFT-BOX"
+      ],
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "NORTH",
+      "site_name": "Northern Toy Workshop",
+      "warehouse": "TOY-FINISHED",
+      "warehouse_name": "Finished Toys",
+      "intended_stock": [
+        "NORTHSTAR-HORSE",
+        "CONSTELLATION-PUZZLE"
+      ],
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "SWEET",
+      "site_name": "Confectionery Hall",
+      "warehouse": "INGREDIENTS",
+      "warehouse_name": "Food Ingredients",
+      "intended_stock": [
+        "COCOA-LIQUOR",
+        "CANE-SUGAR",
+        "CREAM-POWDER"
+      ],
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "SWEET",
+      "site_name": "Confectionery Hall",
+      "warehouse": "SWEET-FINISHED",
+      "warehouse_name": "Finished Confectionery",
+      "intended_stock": [
+        "MIDNIGHT-TRUFFLE"
+      ],
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    }
+  ],
+  "products": [
+    {
+      "item": "BIRCH-BLOCK",
+      "description": "Turned birch body blank",
+      "category": "Toy component",
+      "unit": "ea",
+      "supply_type": "purchased",
+      "tracking": "none proposed",
+      "planning_unit_value": "4.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "MAPLE-PANEL",
+      "description": "Maple puzzle panel",
+      "category": "Toy component",
+      "unit": "ea",
+      "supply_type": "purchased",
+      "tracking": "none proposed",
+      "planning_unit_value": "5.50",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "RED-PAINT",
+      "description": "Water-based red finish",
+      "category": "Toy material",
+      "unit": "L",
+      "supply_type": "purchased",
+      "tracking": "none proposed",
+      "planning_unit_value": "12.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "COTTON-FILL",
+      "description": "Natural cotton fill",
+      "category": "Toy material",
+      "unit": "kg",
+      "supply_type": "purchased",
+      "tracking": "none proposed",
+      "planning_unit_value": "9.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "GIFT-BOX",
+      "description": "Retail gift carton",
+      "category": "Toy packaging",
+      "unit": "ea",
+      "supply_type": "purchased",
+      "tracking": "none proposed",
+      "planning_unit_value": "2.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "NORTHSTAR-HORSE",
+      "description": "Hand-finished wooden rocking horse",
+      "category": "Finished toy",
+      "unit": "ea",
+      "supply_type": "manufactured",
+      "tracking": "none proposed",
+      "planning_unit_value": "6.78",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "CONSTELLATION-PUZZLE",
+      "description": "Maple constellation puzzle",
+      "category": "Finished toy",
+      "unit": "ea",
+      "supply_type": "manufactured",
+      "tracking": "none proposed",
+      "planning_unit_value": "7.86",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "COCOA-LIQUOR",
+      "description": "Cocoa liquor",
+      "category": "Food ingredient",
+      "unit": "kg",
+      "supply_type": "purchased",
+      "tracking": "batch proposed",
+      "planning_unit_value": "8.00",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "CANE-SUGAR",
+      "description": "Cane sugar",
+      "category": "Food ingredient",
+      "unit": "kg",
+      "supply_type": "purchased",
+      "tracking": "batch proposed",
+      "planning_unit_value": "1.50",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "CREAM-POWDER",
+      "description": "Cream powder",
+      "category": "Food ingredient",
+      "unit": "kg",
+      "supply_type": "purchased",
+      "tracking": "batch proposed",
+      "planning_unit_value": "4.00",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "item": "MIDNIGHT-TRUFFLE",
+      "description": "Dark cocoa truffle assortment",
+      "category": "Finished confectionery",
+      "unit": "kg",
+      "supply_type": "manufactured",
+      "tracking": "batch proposed",
+      "planning_unit_value": "5.70",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    }
+  ],
+  "suppliers": [
+    {
+      "account": "CEDAR-RIDGE",
+      "name": "Cedar Ridge Timber Cooperative",
+      "country_region_assumption": "US",
+      "proposed_legal_entity_scope": [
+        "SCI"
+      ],
+      "proposed_business_unit_scope": [
+        "SCT"
+      ]
+    },
+    {
+      "account": "AURORA-COLOUR",
+      "name": "Aurora Colourworks",
+      "country_region_assumption": "US",
+      "proposed_legal_entity_scope": [
+        "SCI"
+      ],
+      "proposed_business_unit_scope": [
+        "SCT"
+      ]
+    },
+    {
+      "account": "NORDIC-FIBER",
+      "name": "Nordic Fiber Supply",
+      "country_region_assumption": "US",
+      "proposed_legal_entity_scope": [
+        "SCI"
+      ],
+      "proposed_business_unit_scope": [
+        "SCT"
+      ]
+    },
+    {
+      "account": "ALPINE-INGREDIENTS",
+      "name": "Alpine Cocoa and Sugar",
+      "country_region_assumption": "US",
+      "proposed_legal_entity_scope": [
+        "SCI"
+      ],
+      "proposed_business_unit_scope": [
+        "SCC"
+      ]
+    },
+    {
+      "account": "MEADOW-CREAMERY",
+      "name": "Meadow Creamery Ingredients",
+      "country_region_assumption": "US",
+      "proposed_legal_entity_scope": [
+        "SCI"
+      ],
+      "proposed_business_unit_scope": [
+        "SCC"
+      ]
+    },
+    {
+      "account": "NORTH-COAST-PACK",
+      "name": "North Coast Packaging",
+      "country_region_assumption": "US",
+      "proposed_legal_entity_scope": [
+        "SCI"
+      ],
+      "proposed_business_unit_scope": [
+        "SCT"
+      ]
+    }
+  ],
+  "supplier_item_relationships": [
+    {
+      "supplier": "CEDAR-RIDGE",
+      "item": "BIRCH-BLOCK",
+      "unit": "ea",
+      "planning_price": "4.00",
+      "currency": "USD",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "supplier": "CEDAR-RIDGE",
+      "item": "MAPLE-PANEL",
+      "unit": "ea",
+      "planning_price": "5.50",
+      "currency": "USD",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "supplier": "AURORA-COLOUR",
+      "item": "RED-PAINT",
+      "unit": "L",
+      "planning_price": "12.00",
+      "currency": "USD",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "supplier": "NORDIC-FIBER",
+      "item": "COTTON-FILL",
+      "unit": "kg",
+      "planning_price": "9.00",
+      "currency": "USD",
+      "note": "Candidate source only; confirm supplier qualification and commercial terms.",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "supplier": "NORTH-COAST-PACK",
+      "item": "GIFT-BOX",
+      "unit": "ea",
+      "planning_price": "2.00",
+      "currency": "USD",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "supplier": "ALPINE-INGREDIENTS",
+      "item": "COCOA-LIQUOR",
+      "unit": "kg",
+      "planning_price": "8.00",
+      "currency": "USD",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "supplier": "ALPINE-INGREDIENTS",
+      "item": "CANE-SUGAR",
+      "unit": "kg",
+      "planning_price": "1.50",
+      "currency": "USD",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "supplier": "MEADOW-CREAMERY",
+      "item": "CREAM-POWDER",
+      "unit": "kg",
+      "planning_price": "4.00",
+      "currency": "USD",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    }
+  ],
+  "customers": [
+    {
+      "account": "WINTER-MARKET",
+      "name": "Winter Market Group",
+      "country_region_assumption": "US",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "account": "NORTHSTAR-COOP",
+      "name": "North Star Toy Cooperative",
+      "country_region_assumption": "US",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "account": "HARBOR-HEARTH",
+      "name": "Harbor Hearth Grocers",
+      "country_region_assumption": "US",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    }
+  ],
+  "customer_item_relationships": [
+    {
+      "customer": "WINTER-MARKET",
+      "items": [
+        "NORTHSTAR-HORSE",
+        "CONSTELLATION-PUZZLE"
+      ],
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "customer": "NORTHSTAR-COOP",
+      "items": [
+        "NORTHSTAR-HORSE",
+        "CONSTELLATION-PUZZLE"
+      ],
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "customer": "HARBOR-HEARTH",
+      "items": [
+        "MIDNIGHT-TRUFFLE"
+      ],
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    }
+  ],
+  "production_structures": [
+    {
+      "structure": "HORSE-BOM",
+      "output_item": "NORTHSTAR-HORSE",
+      "output_quantity": "1",
+      "unit": "ea",
+      "lines": [
+        {
+          "item": "BIRCH-BLOCK",
+          "quantity": "1",
+          "unit": "ea"
+        },
+        {
+          "item": "RED-PAINT",
+          "quantity": "0.05",
+          "unit": "L"
+        },
+        {
+          "item": "COTTON-FILL",
+          "quantity": "0.02",
+          "unit": "kg"
+        },
+        {
+          "item": "GIFT-BOX",
+          "quantity": "1",
+          "unit": "ea"
+        }
+      ],
+      "calculated_material_value_per_output": "6.78",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "structure": "PUZZLE-BOM",
+      "output_item": "CONSTELLATION-PUZZLE",
+      "output_quantity": "1",
+      "unit": "ea",
+      "lines": [
+        {
+          "item": "MAPLE-PANEL",
+          "quantity": "1",
+          "unit": "ea"
+        },
+        {
+          "item": "RED-PAINT",
+          "quantity": "0.03",
+          "unit": "L"
+        },
+        {
+          "item": "GIFT-BOX",
+          "quantity": "1",
+          "unit": "ea"
+        }
+      ],
+      "calculated_material_value_per_output": "7.86",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "structure": "TRUFFLE-FORMULA",
+      "output_item": "MIDNIGHT-TRUFFLE",
+      "output_quantity": "100",
+      "unit": "kg",
+      "lines": [
+        {
+          "item": "COCOA-LIQUOR",
+          "quantity": "55",
+          "unit": "kg"
+        },
+        {
+          "item": "CANE-SUGAR",
+          "quantity": "20",
+          "unit": "kg"
+        },
+        {
+          "item": "CREAM-POWDER",
+          "quantity": "25",
+          "unit": "kg"
+        }
+      ],
+      "calculated_material_value_per_output_unit": "5.70",
+      "scope_note": "Material-only arithmetic; yield, labor, overhead, costing policy, food safety controls, and formula-version behavior require separate design and verification.",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    }
+  ],
+  "opening_inventory_proposal": [
+    {
+      "site": "NORTH",
+      "warehouse": "WOODROOM",
+      "item": "BIRCH-BLOCK",
+      "quantity": "300",
+      "unit": "ea",
+      "planning_unit_value": "4.00",
+      "planning_extended_value": "1200.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "NORTH",
+      "warehouse": "WOODROOM",
+      "item": "MAPLE-PANEL",
+      "quantity": "160",
+      "unit": "ea",
+      "planning_unit_value": "5.50",
+      "planning_extended_value": "880.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "NORTH",
+      "warehouse": "WOODROOM",
+      "item": "RED-PAINT",
+      "quantity": "45",
+      "unit": "L",
+      "planning_unit_value": "12.00",
+      "planning_extended_value": "540.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "NORTH",
+      "warehouse": "WOODROOM",
+      "item": "COTTON-FILL",
+      "quantity": "60",
+      "unit": "kg",
+      "planning_unit_value": "9.00",
+      "planning_extended_value": "540.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "NORTH",
+      "warehouse": "WOODROOM",
+      "item": "GIFT-BOX",
+      "quantity": "240",
+      "unit": "ea",
+      "planning_unit_value": "2.00",
+      "planning_extended_value": "480.00",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "NORTH",
+      "warehouse": "TOY-FINISHED",
+      "item": "NORTHSTAR-HORSE",
+      "quantity": "35",
+      "unit": "ea",
+      "planning_unit_value": "6.78",
+      "planning_extended_value": "237.30",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "NORTH",
+      "warehouse": "TOY-FINISHED",
+      "item": "CONSTELLATION-PUZZLE",
+      "quantity": "20",
+      "unit": "ea",
+      "planning_unit_value": "7.86",
+      "planning_extended_value": "157.20",
+      "business_unit": "SCT",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "SWEET",
+      "warehouse": "INGREDIENTS",
+      "item": "COCOA-LIQUOR",
+      "quantity": "120",
+      "unit": "kg",
+      "planning_unit_value": "8.00",
+      "planning_extended_value": "960.00",
+      "proposed_lot": "COCOA-CUTOVER-A",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "SWEET",
+      "warehouse": "INGREDIENTS",
+      "item": "CANE-SUGAR",
+      "quantity": "180",
+      "unit": "kg",
+      "planning_unit_value": "1.50",
+      "planning_extended_value": "270.00",
+      "proposed_lot": "SUGAR-CUTOVER-A",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "SWEET",
+      "warehouse": "INGREDIENTS",
+      "item": "CREAM-POWDER",
+      "quantity": "70",
+      "unit": "kg",
+      "planning_unit_value": "4.00",
+      "planning_extended_value": "280.00",
+      "proposed_lot": "CREAM-CUTOVER-A",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    },
+    {
+      "site": "SWEET",
+      "warehouse": "SWEET-FINISHED",
+      "item": "MIDNIGHT-TRUFFLE",
+      "quantity": "45",
+      "unit": "kg",
+      "planning_unit_value": "5.70",
+      "planning_extended_value": "256.50",
+      "proposed_lot": "TRUFFLE-OPENING-A",
+      "business_unit": "SCC",
+      "legal_entity": "SCI"
+    }
+  ],
+  "opening_inventory_control_totals": [
+    {
+      "legal_entity": "SCI",
+      "business_unit": "SCT",
+      "currency": "USD",
+      "planning_total": "4034.50"
+    },
+    {
+      "legal_entity": "SCI",
+      "business_unit": "SCC",
+      "currency": "USD",
+      "planning_total": "1766.50"
+    },
+    {
+      "legal_entity": "SCI",
+      "currency": "USD",
+      "planning_total": "5801.00",
+      "scope": "company_total"
+    }
+  ],
+  "post_foundation_process_plan": {
+    "status": "proposed_operational_scenario_not_opening_import",
+    "scope_boundary": "No purchase orders, requisitions, invoices, payments, supplier agreements, or Source to Pay artifacts are included. These are only demand and production relationships for offline planning.",
+    "customer_orders": [
+      {
+        "design_key": "ORDER-WINTER-01",
+        "customer": "WINTER-MARKET",
+        "requested_ship_offset_days": 17,
+        "lines": [
+          {
+            "item": "NORTHSTAR-HORSE",
+            "quantity": "60",
+            "unit": "ea"
+          }
+        ],
+        "business_unit": "SCT",
+        "legal_entity": "SCI"
+      },
+      {
+        "design_key": "ORDER-NORTHSTAR-01",
+        "customer": "NORTHSTAR-COOP",
+        "requested_ship_offset_days": 18,
+        "lines": [
+          {
+            "item": "NORTHSTAR-HORSE",
+            "quantity": "20",
+            "unit": "ea"
+          },
+          {
+            "item": "CONSTELLATION-PUZZLE",
+            "quantity": "15",
+            "unit": "ea"
+          }
+        ],
+        "business_unit": "SCT",
+        "legal_entity": "SCI"
+      },
+      {
+        "design_key": "ORDER-WINTER-02",
+        "customer": "WINTER-MARKET",
+        "requested_ship_offset_days": 19,
+        "lines": [
+          {
+            "item": "CONSTELLATION-PUZZLE",
+            "quantity": "20",
+            "unit": "ea"
+          }
+        ],
+        "business_unit": "SCT",
+        "legal_entity": "SCI"
+      },
+      {
+        "design_key": "ORDER-HARBOR-01",
+        "customer": "HARBOR-HEARTH",
+        "requested_ship_offset_days": 20,
+        "lines": [
+          {
+            "item": "MIDNIGHT-TRUFFLE",
+            "quantity": "80",
+            "unit": "kg"
+          }
+        ],
+        "business_unit": "SCC",
+        "legal_entity": "SCI"
+      }
+    ],
+    "planned_production": [
+      {
+        "design_key": "MAKE-HORSE-01",
+        "structure": "HORSE-BOM",
+        "item": "NORTHSTAR-HORSE",
+        "quantity": "60",
+        "unit": "ea",
+        "start_offset_days": 8,
+        "finish_offset_days": 15,
+        "business_unit": "SCT",
+        "legal_entity": "SCI"
+      },
+      {
+        "design_key": "MAKE-PUZZLE-01",
+        "structure": "PUZZLE-BOM",
+        "item": "CONSTELLATION-PUZZLE",
+        "quantity": "30",
+        "unit": "ea",
+        "start_offset_days": 8,
+        "finish_offset_days": 16,
+        "business_unit": "SCT",
+        "legal_entity": "SCI"
+      },
+      {
+        "design_key": "MAKE-TRUFFLE-01",
+        "structure": "TRUFFLE-FORMULA",
+        "item": "MIDNIGHT-TRUFFLE",
+        "quantity": "50",
+        "unit": "kg",
+        "start_offset_days": 8,
+        "finish_offset_days": 14,
+        "proposed_output_lot": "TRUFFLE-NEXT-A",
+        "business_unit": "SCC",
+        "legal_entity": "SCI"
+      }
+    ],
+    "expected_closing_finished_inventory": [
+      {
+        "item": "NORTHSTAR-HORSE",
+        "opening": "35",
+        "planned_production": "60",
+        "planned_demand": "80",
+        "expected_balance": "15",
+        "unit": "ea",
+        "business_unit": "SCT",
+        "legal_entity": "SCI"
+      },
+      {
+        "item": "CONSTELLATION-PUZZLE",
+        "opening": "20",
+        "planned_production": "30",
+        "planned_demand": "35",
+        "expected_balance": "15",
+        "unit": "ea",
+        "business_unit": "SCT",
+        "legal_entity": "SCI"
+      },
+      {
+        "item": "MIDNIGHT-TRUFFLE",
+        "opening": "45",
+        "planned_production": "50",
+        "planned_demand": "80",
+        "expected_balance": "15",
+        "unit": "kg",
+        "business_unit": "SCC",
+        "legal_entity": "SCI"
+      }
+    ],
+    "expected_material_issue_value": {
+      "currency": "USD",
+      "toy_horse": "406.80",
+      "puzzle": "235.80",
+      "truffle": "285.00",
+      "total": "927.60",
+      "basis": "Assumed material rates only; excludes labor, overhead, production variances, tax, and ledger posting behavior."
+    }
+  },
+  "supported_import_plan": [
+    {
+      "sequence": 0,
+      "package": "Baseline and capability check",
+      "depends_on": [],
+      "method": "The Day Zero assessment is documented. Version and browser screenshots are explicitly unavailable through the current API/UI route; preserve this evidence and continue through the available data entities.",
+      "write_allowed": false
+    },
+    {
+      "sequence": 1,
+      "package": "SCI legal entity and reporting dimensions",
+      "depends_on": [
+        0
+      ],
+      "method": "SCI legal entity created. Next build BusinessUnit and CostCenter dimensions and SCI/SCT/SCC/SCL/SCS values. Keep existing ZVUS and dat records unchanged. This dimension and seed work is not yet configured.",
+      "write_allowed": false
+    },
+    {
+      "sequence": 2,
+      "package": "Common references and finance foundation",
+      "depends_on": [
+        1
+      ],
+      "method": "Use supported Data Management Framework entities in staged data packages once the companies exist and ledger, currencies, fiscal periods, accounts, dimensions, units, and number sequences are designed and confirmed.",
+      "entity_names": "Resolve from the authenticated environment's entity list and metadata; names and field requirements are not asserted here."
+    },
+    {
+      "sequence": 3,
+      "package": "Sites and warehouses",
+      "depends_on": [
+        1,
+        2
+      ],
+      "method": "Import locations after company scope, site, warehouse, storage/tracking dimensions, and warehouse policy are verified."
+    },
+    {
+      "sequence": 4,
+      "package": "Parties and commercial accounts",
+      "depends_on": [
+        1,
+        2
+      ],
+      "method": "Load global parties before customer/vendor accounts and entity-specific relations; terms, addresses, tax, and payment profiles require verified source facts."
+    },
+    {
+      "sequence": 5,
+      "package": "Products and released products",
+      "depends_on": [
+        1,
+        2,
+        3
+      ],
+      "method": "Load units and product masters before released products, item groups, storage/tracking dimensions, and entity-specific defaults; validate each entity dependency from metadata."
+    },
+    {
+      "sequence": 6,
+      "package": "Supplier-item and customer-item relationships",
+      "depends_on": [
+        4,
+        5
+      ],
+      "method": "Only after sourcing, commercial terms, qualification, and sales policies are established; this file defines candidate relationships only and does not create procurement transactions."
+    },
+    {
+      "sequence": 7,
+      "package": "Production structures",
+      "depends_on": [
+        3,
+        5
+      ],
+      "method": "Create resources, calendars, routes, BOM/formula versions, and active dates only after manufacturing configuration is validated; structure import entity names must be confirmed."
+    },
+    {
+      "sequence": 8,
+      "package": "Opening inventory and ledger balances",
+      "depends_on": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "Reconcile source inventory by entity/item/dimensions and source valuation to control accounts; use the supported inventory journal/opening mechanism identified in the target, post once, and verify subledger-to-ledger. Do not write tables directly."
+    },
+    {
+      "sequence": 9,
+      "package": "Operational opening orders",
+      "depends_on": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "method": "Generate transaction references from verified number sequences and execute through supported order processes only after authentication, configuration, and opening reconciliation."
+    }
+  ],
+  "import_controls": [
+    "Prefer Data Management Framework data packages and supported data entities for sequenced bulk import; stage, validate, and review job errors before posting or activation.",
+    "Use Excel add-in or OData only for entities explicitly published and supported for the required operation; verify entity metadata and authorization first.",
+    "Use application journals and posting routines for inventory and ledger opening balances when that is the supported path; never write directly to database tables.",
+    "Keep source keys in a crosswalk, enforce unique natural keys, and make re-runs idempotent where the entity supports it.",
+    "Export/checkpoint the existing baseline before any write; correction and rollback steps must be documented for the actual import job and posting method.",
+    "Verify Microsoft guidance and target-version applicability at discovery time; the linked data-package documentation is a starting reference, not evidence of target availability."
+  ],
+  "reconciliation_checks": [
+    {
+      "check": "Entity and reference integrity",
+      "rule": "Every site, warehouse, supplier, customer, product, BOM line, formula line, and planned order reference resolves to exactly one parent record in this file.",
+      "expected": "pass"
+    },
+    {
+      "check": "Entity ownership",
+      "rule": "All records belong to SCI; toy, confectionery, logistics, consulting, and shared-service activity is separated by its BusinessUnit value. Never net distinct unit inventory without an explicit business reason.",
+      "expected": "pass"
+    },
+    {
+      "check": "Opening inventory arithmetic",
+      "rule": "Each quantity multiplied by its planning unit value equals the stated extended value; sum by legal entity and BusinessUnit equals the control totals.",
+      "expected": {
+        "by_business_unit": {
+          "SCT": "4034.50",
+          "SCC": "1766.50"
+        },
+        "SCI": "5801.00"
+      }
+    },
+    {
+      "check": "Opening ledger bridge",
+      "rule": "If these synthetic planning balances were later used, inventory-control debit must equal the offsetting opening-clearing credit by BusinessUnit within SCI; source ledger balances and account mappings must be confirmed before posting.",
+      "expected": {
+        "by_business_unit": {
+          "SCT": {
+            "debit": "4034.50",
+            "credit": "4034.50"
+          },
+          "SCC": {
+            "debit": "1766.50",
+            "credit": "1766.50"
+          }
+        },
+        "company_total": {
+          "debit": "5801.00",
+          "credit": "5801.00",
+          "currency": "USD"
+        },
+        "status": "planning_arithmetic_only"
+      }
+    },
+    {
+      "check": "Toy BOM material rates",
+      "rule": "Horse: 1*4.00 + 0.05*12.00 + 0.02*9.00 + 1*2.00; puzzle: 1*5.50 + 0.03*12.00 + 1*2.00.",
+      "expected": {
+        "horse_per_ea": "6.78",
+        "puzzle_per_ea": "7.86"
+      }
+    },
+    {
+      "check": "Formula mass balance",
+      "rule": "55 kg cocoa + 20 kg sugar + 25 kg cream equals 100 kg planned truffle output.",
+      "expected": {
+        "input_kg": "100",
+        "output_kg": "100"
+      }
+    },
+    {
+      "check": "Planned material availability",
+      "rule": "Opening component/ingredient quantities cover the planned 60 horses, 30 puzzles, and 50 kg formula batch; verify all BOM/formula components against inventory.",
+      "expected": "no_negative_component_balance"
+    },
+    {
+      "check": "Demand and production balance",
+      "rule": "For each finished item, opening quantity + planned production - planned customer demand equals the stated balance.",
+      "expected": {
+        "NORTHSTAR-HORSE": "15 ea",
+        "CONSTELLATION-PUZZLE": "15 ea",
+        "MIDNIGHT-TRUFFLE": "15 kg"
+      }
+    },
+    {
+      "check": "Material issue value",
+      "rule": "Sum planned BOM/formula component value using listed assumed rates.",
+      "expected": "927.60 USD"
+    },
+    {
+      "check": "Date ordering",
+      "rule": "Opening date is reference date +8 days; production starts on opening date; production finishes before the matching requested ship date.",
+      "expected": "pass"
+    },
+    {
+      "check": "Cutover evidence",
+      "rule": "These are planning quantities only. Obtain synthetic opening quantities from the scenario design, compare to the SCI inventory subledger and ledger before posting, and retain the source-to-target crosswalk.",
+      "expected": "required_before_import"
+    }
+  ],
+  "documentation_references": [
+    {
+      "title": "Dynamics 365 OData and data entities",
+      "url": "https://learn.microsoft.com/dynamics365/fin-ops-core/dev-itpro/data-entities/odata",
+      "use": "Published entities support OData CRUD subject to metadata, app logic and authorization."
+    },
+    {
+      "title": "Data Management package REST API",
+      "url": "https://learn.microsoft.com/dynamics365/fin-ops-core/dev-itpro/data-entities/data-management-api",
+      "use": "Supported package import/export methods and recurring integration comparison; target use is untested."
+    },
+    {
+      "title": "View and update entity data with Excel",
+      "url": "https://learn.microsoft.com/dynamics365/fin-ops-core/fin-ops/mobile-apps/use-excel-add-in",
+      "use": "Excel add-in publish is available for supported entity fields and keys."
+    }
+  ],
+  "data_provenance": {
+    "source_scope": "Original Santa assignment supplies organization codes and desired business areas.",
+    "erp_facts": "Current environment facts are cited separately in company-configuration-overview.json and the Day Zero report. The SCI legal-entity record was created after the initial read-only baseline; no ZVUS data was reused as Santa master data.",
+    "synthetic_seed": "Opening data values, rates, quantities, names, dates, BOMs, formula and scenarios are authored offline in this file from a coherent Christmas manufacturing scenario.",
+    "generation_method": "Stable readable design keys; all company-scoped records normalized to SCI; BusinessUnit identifies the responsible line; monetary fields use decimal strings and aggregate to USD totals.",
+    "generated_or_imported": false,
+    "next_validation": "Run the project validator before any import; replace planning balances with the scenario's synthetic source values and verify each target entity's metadata and enabled state."
+  },
+  "implementation_state": "SCI legal entity created and verified; ledger, chart, fiscal calendar, dimensions and import remain unperformed."
+}

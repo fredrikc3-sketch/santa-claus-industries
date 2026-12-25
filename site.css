@@ -49,6 +49,7 @@ button{font:inherit;color:inherit}
 .grp>button::after{content:"";display:inline-block;width:6px;height:6px;margin:0 0 3px 8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
 .sub{position:absolute;right:0;top:calc(100% + 8px);min-width:250px;padding:8px;border-radius:16px;background:rgba(9,15,66,.98);border:1px solid var(--line2);box-shadow:0 22px 50px rgba(0,0,0,.5);display:none}
 .grp.open .sub{display:block}
+@media (min-width:1081px){.grp.open .sub{display:grid;grid-template-columns:repeat(2,250px);gap:0 4px;max-height:calc(100vh - var(--hdr) - 16px);overflow-y:auto}}
 .sub a{display:block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;font-size:.94rem}
 .sub a small{display:block;font-weight:400;color:var(--muted);font-size:.8rem;line-height:1.35}
 .sub a:hover,.sub a[aria-current="page"]{background:rgba(255,255,255,.1)}

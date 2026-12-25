@@ -1,0 +1,309 @@
+{
+  "entity": "Workers + EmploymentsV2",
+  "why": "The five named characters from the story plus permanent elves hired in February and March and four seasonal elves for September to December. Names are invented.",
+  "records": [
+    {
+      "PersonnelNumber": "000101",
+      "FirstName": "Santa",
+      "LastName": "Claus"
+    },
+    {
+      "PersonnelNumber": "000102",
+      "FirstName": "Agnes",
+      "LastName": "Frost"
+    },
+    {
+      "PersonnelNumber": "000103",
+      "FirstName": "Tomas",
+      "LastName": "Lind"
+    },
+    {
+      "PersonnelNumber": "000104",
+      "FirstName": "Pip",
+      "LastName": "Woodruff"
+    },
+    {
+      "PersonnelNumber": "000105",
+      "FirstName": "Nia",
+      "LastName": "Snowdon"
+    },
+    {
+      "PersonnelNumber": "000106",
+      "FirstName": "Bramble",
+      "LastName": "Oakes"
+    },
+    {
+      "PersonnelNumber": "000107",
+      "FirstName": "Juniper",
+      "LastName": "Reed"
+    },
+    {
+      "PersonnelNumber": "000108",
+      "FirstName": "Rowan",
+      "LastName": "Pine"
+    },
+    {
+      "PersonnelNumber": "000109",
+      "FirstName": "Holly",
+      "LastName": "Birch"
+    },
+    {
+      "PersonnelNumber": "000110",
+      "FirstName": "Saffron",
+      "LastName": "Hale"
+    },
+    {
+      "PersonnelNumber": "000111",
+      "FirstName": "Ivy",
+      "LastName": "Marsh"
+    },
+    {
+      "PersonnelNumber": "000112",
+      "FirstName": "Noel",
+      "LastName": "Baker"
+    },
+    {
+      "PersonnelNumber": "000113",
+      "FirstName": "Tilly",
+      "LastName": "Garland"
+    },
+    {
+      "PersonnelNumber": "000114",
+      "FirstName": "Jasper",
+      "LastName": "Quill"
+    },
+    {
+      "PersonnelNumber": "000115",
+      "FirstName": "Elin",
+      "LastName": "Moss"
+    },
+    {
+      "PersonnelNumber": "000116",
+      "FirstName": "Aksel",
+      "LastName": "Nordby"
+    },
+    {
+      "PersonnelNumber": "000117",
+      "FirstName": "Frida",
+      "LastName": "Vale"
+    },
+    {
+      "PersonnelNumber": "000118",
+      "FirstName": "Nils",
+      "LastName": "Holm"
+    },
+    {
+      "PersonnelNumber": "000119",
+      "FirstName": "Clara",
+      "LastName": "Winther"
+    },
+    {
+      "PersonnelNumber": "000120",
+      "FirstName": "Otto",
+      "LastName": "Kjeld"
+    },
+    {
+      "PersonnelNumber": "000121",
+      "FirstName": "Mira",
+      "LastName": "Solberg"
+    },
+    {
+      "PersonnelNumber": "000122",
+      "FirstName": "Linnea",
+      "LastName": "Dahl"
+    },
+    {
+      "PersonnelNumber": "000123",
+      "FirstName": "Sander",
+      "LastName": "Rook"
+    },
+    {
+      "PersonnelNumber": "000124",
+      "FirstName": "Poppy",
+      "LastName": "Lane"
+    },
+    {
+      "PersonnelNumber": "000125",
+      "FirstName": "Felix",
+      "LastName": "Thorn"
+    },
+    {
+      "PersonnelNumber": "000126",
+      "FirstName": "Maja",
+      "LastName": "Strand"
+    },
+    {
+      "PersonnelNumber": "000127",
+      "FirstName": "Theo",
+      "LastName": "Glenn"
+    }
+  ],
+  "employments": [
+    {
+      "PersonnelNumber": "000101",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-01-05",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000102",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-01-05",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000103",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-01-05",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000104",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-01-05",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000105",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-01-05",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000106",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000107",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000108",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000109",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-03-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000110",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000111",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000112",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-03-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000113",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-03-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000114",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000115",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-03-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000116",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-03-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000117",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000118",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000119",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-03-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000120",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-02-02",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000121",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-01-19",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000122",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-01-19",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000123",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-05-04",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000124",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-09-01",
+      "EmploymentEndDate": "2026-12-31",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000125",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-09-01",
+      "EmploymentEndDate": "2026-12-31",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000126",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-09-01",
+      "EmploymentEndDate": "2026-12-31",
+      "WorkerType": "Employee"
+    },
+    {
+      "PersonnelNumber": "000127",
+      "LegalEntityId": "SCI",
+      "EmploymentStartDate": "2026-09-01",
+      "EmploymentEndDate": "2026-12-31",
+      "WorkerType": "Employee"
+    }
+  ]
+}

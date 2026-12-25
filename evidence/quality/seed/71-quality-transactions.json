@@ -1,0 +1,13 @@
+{
+  "entity": "ItemBatches, PurchaseOrderHeadersV2, PurchaseOrderLinesV2, QualityOrderHeadersV2, QualityOrderLineResults, InventoryTransferJournalHeaders and Entries",
+  "why": "A new cream powder lot arrives with too much moisture, is held and moved to quarantine, while the truffle batch and a red rocking horse pass their tests.",
+  "batch": { "dataAreaId": "SCI", "ItemNumber": "CREAM-POWDER", "BatchNumber": "MC-261221", "ManufacturingDate": "2026-12-21T12:00:00Z", "BatchExpirationDate": "2027-09-21T12:00:00Z", "VendorBatchNumber": "MCI-5521" },
+  "purchaseOrder": { "order": "410006", "vendor": "200009", "vendorName": "Meadow Creamery Ingredients", "productReceipt": "MCI-20981", "receiptDate": "2026-12-25", "site": "SWEET", "warehouse": "INGRED", "lines": [ { "ItemNumber": "CREAM-POWDER", "Quantity": 30, "Unit": "kg", "PurchasePrice": 4, "ItemBatchNumber": "MC-261221" } ] },
+  "qualityOrders": [
+    { "number": "830001", "testGroup": "CREAM-IN", "item": "CREAM-POWDER", "batch": "MC-261221", "reference": "Purchase order 410006, created automatically at product receipt", "results": { "MOISTURE": 6.2, "FLAVOUR": "On profile" }, "status": "Fail", "validatedBy": "000102 Agnes Frost" },
+    { "number": "830002", "testGroup": "TRUFFLE-FG", "item": "MIDNIGHT-TRUFFLE", "batch": "TR-261225", "reference": "Batch order 910001, created by entity", "results": { "COCOASOLID": 63.5, "FLAVOUR": "On profile" }, "status": "Pass", "validatedBy": "000102 Agnes Frost" },
+    { "number": "830003", "testGroup": "TOY-FIN", "item": "NORTHSTAR-HORSE (Red)", "reference": "Production order 900002, created by entity", "results": { "FINISH": "Smooth", "SMALLPART": "Secure" }, "status": "Pass", "validatedBy": "000102 Agnes Frost" }
+  ],
+  "nonConformance": { "number": "840001", "type": "Vendor", "problemType": "MOISTURE", "item": "CREAM-POWDER", "batch": "MC-261221", "defectiveQuantity": 30, "date": "2026-12-25", "status": "New" },
+  "quarantineTransfer": { "journal": "750006", "JournalNameId": "Transfer", "item": "CREAM-POWDER", "batch": "MC-261221", "quantity": 30, "from": "SWEET / INGRED", "to": "SWEET / SWEET-QUAR", "date": "2026-12-25", "status": "Posted" }
+}

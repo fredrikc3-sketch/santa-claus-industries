@@ -1,0 +1,97 @@
+{
+  "entity": "Jobs",
+  "why": "One job for each corner of the village, as Agnes draws them in chapter 3.",
+  "records": [
+    {
+      "JobId": "Founder",
+      "Description": "Founder",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Operations manager",
+      "Description": "Operations manager",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Master elf maker",
+      "Description": "Master elf maker",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Elf maker",
+      "Description": "Elf maker",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Confectionery lead",
+      "Description": "Confectionery lead",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Confectioner",
+      "Description": "Confectioner",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Wrapping specialist",
+      "Description": "Wrapping specialist",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Warehouse elf",
+      "Description": "Warehouse elf",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Flight operations lead",
+      "Description": "Flight operations lead",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Sleigh team handler",
+      "Description": "Sleigh team handler",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Transport planner",
+      "Description": "Transport planner",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Buyer",
+      "Description": "Buyer",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Customer care specialist",
+      "Description": "Customer care specialist",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Maintenance technician",
+      "Description": "Maintenance technician",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Accountant",
+      "Description": "Accountant",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "People partner",
+      "Description": "People partner",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Consultant",
+      "Description": "Consultant",
+      "AllowUnlimitedPositions": "Yes"
+    },
+    {
+      "JobId": "Seasonal elf",
+      "Description": "Seasonal elf",
+      "AllowUnlimitedPositions": "Yes"
+    }
+  ],
+  "notes": "Jobs default to zero open positions; positions could only be created after allowing unlimited positions."
+}

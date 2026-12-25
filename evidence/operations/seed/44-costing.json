@@ -1,0 +1,126 @@
+{
+  "entity": "CostingVersions + InventItemPendingPrices (activated on the form)",
+  "why": "Made toys need an active standard cost before any stock moves. Each standard is bought material plus route time at 16 USD per labor hour and 5 USD per machine hour. Bought items carry their planned purchase cost in a planned costing version.",
+  "records": [],
+  "versions": [
+    {
+      "dataAreaId": "SCI",
+      "VersionId": "STD2026",
+      "VersionName": "Standard cost 2026",
+      "CostingType": "Standard",
+      "AreCostPricesAllowed": "Yes",
+      "DefaultFromDate": "2026-01-01",
+      "IsActivationBlocked": "No"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VersionId": "PLAN2026",
+      "VersionName": "Planned purchase cost 2026",
+      "CostingType": "Normal",
+      "AreCostPricesAllowed": "Yes",
+      "ArePurchasePricesAllowed": "Yes",
+      "DefaultFromDate": "2026-01-01",
+      "IsActivationBlocked": "No"
+    }
+  ],
+  "standardPrices": [
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "ROCKER",
+      "CostingVersionId": "STD2026",
+      "PriceType": "Cost",
+      "PriceSiteId": "NORTH",
+      "FromDate": "2026-01-01",
+      "Price": 3.04,
+      "PriceQuantity": 1
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "NORTHSTAR-HORSE",
+      "CostingVersionId": "STD2026",
+      "PriceType": "Cost",
+      "PriceSiteId": "NORTH",
+      "FromDate": "2026-01-01",
+      "Price": 15.52,
+      "PriceQuantity": 1
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CONSTELLATION-PUZZLE",
+      "CostingVersionId": "STD2026",
+      "PriceType": "Cost",
+      "PriceSiteId": "NORTH",
+      "FromDate": "2026-01-01",
+      "Price": 10.66,
+      "PriceQuantity": 1
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "CostingVersionId": "STD2026",
+      "PriceType": "Cost",
+      "PriceSiteId": "NORTH",
+      "FromDate": "2026-01-01",
+      "Price": 17.69,
+      "PriceQuantity": 1
+    }
+  ],
+  "derivation": {
+    "ROCKER": {
+      "material": 2.12,
+      "conversion": 0.925,
+      "standard": 3.04
+    },
+    "NORTHSTAR-HORSE": {
+      "material": 11.02,
+      "conversion": 4.5,
+      "standard": 15.52
+    },
+    "CONSTELLATION-PUZZLE": {
+      "material": 7.86,
+      "conversion": 2.8,
+      "standard": 10.66
+    },
+    "CAROL-MUSIC-BOX": {
+      "material": 14.24,
+      "conversion": 3.45,
+      "standard": 17.69
+    }
+  },
+  "plannedCosts": {
+    "BIRCH-BLOCK": 4.0,
+    "MAPLE-PANEL": 5.5,
+    "BRASS-BELL": 1.2,
+    "MUSIC-MOVEMENT": 6.5,
+    "RED-PAINT": 12.0,
+    "BLUE-PAINT": 12.0,
+    "COTTON-FILL": 9.0,
+    "GIFT-BOX": 2.0,
+    "WRAP-PAPER": 0.4,
+    "RIBBON": 0.25,
+    "SLEIGH-RUNNER": 85.0,
+    "COCOA-LIQUOR": 8.0,
+    "CANE-SUGAR": 1.5,
+    "CREAM-POWDER": 4.0,
+    "COCOA-SHELLS": 0.1,
+    "MIDNIGHT-TRUFFLE": 6.4
+  },
+  "plannedSites": {
+    "BIRCH-BLOCK": "NORTH",
+    "MAPLE-PANEL": "NORTH",
+    "BRASS-BELL": "NORTH",
+    "MUSIC-MOVEMENT": "NORTH",
+    "RED-PAINT": "NORTH",
+    "BLUE-PAINT": "NORTH",
+    "COTTON-FILL": "NORTH",
+    "GIFT-BOX": "NORTH",
+    "WRAP-PAPER": "DEPOT",
+    "RIBBON": "DEPOT",
+    "SLEIGH-RUNNER": "STABLE",
+    "COCOA-LIQUOR": "SWEET",
+    "CANE-SUGAR": "SWEET",
+    "CREAM-POWDER": "SWEET",
+    "COCOA-SHELLS": "SWEET",
+    "MIDNIGHT-TRUFFLE": "SWEET"
+  }
+}

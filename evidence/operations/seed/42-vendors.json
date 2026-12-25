@@ -1,0 +1,197 @@
+{
+  "entity": "VendorsV2",
+  "why": "Suppliers for every bought item, with a second source for cocoa (Rio Verde) and sugar (Cape Harvest) because chapter 5 will not let one ship decide the truffle line. All names and addresses are invented.",
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Cedar Ridge Timber Cooperative",
+      "VendorGroupId": "MATERIALS",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net30",
+      "DefaultDeliveryTermsCode": "DAP",
+      "DefaultDeliveryModeId": "ROAD",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Bend",
+      "AddressZipCode": "97701",
+      "AddressStreet": "410 Sawmill Loop",
+      "AddressStateId": "OR"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Aurora Colourworks",
+      "VendorGroupId": "MATERIALS",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net30",
+      "DefaultDeliveryTermsCode": "DAP",
+      "DefaultDeliveryModeId": "ROAD",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Duluth",
+      "AddressZipCode": "55802",
+      "AddressStreet": "22 Pigment Wharf",
+      "AddressStateId": "MN"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Nordic Fiber Supply",
+      "VendorGroupId": "MATERIALS",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net30",
+      "DefaultDeliveryTermsCode": "DAP",
+      "DefaultDeliveryModeId": "ROAD",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Minneapolis",
+      "AddressZipCode": "55401",
+      "AddressStreet": "88 Loom Street",
+      "AddressStateId": "MN"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Frost Hollow Smithy",
+      "VendorGroupId": "MATERIALS",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net10",
+      "DefaultDeliveryTermsCode": "DAP",
+      "DefaultDeliveryModeId": "SLEIGH",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "North Pole",
+      "AddressZipCode": "99705",
+      "AddressStreet": "3 Anvil Lane",
+      "AddressStateId": "AK"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Tinker Tock Movements",
+      "VendorGroupId": "MATERIALS",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net45",
+      "DefaultDeliveryTermsCode": "FCA",
+      "DefaultDeliveryModeId": "AIR",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Waltham",
+      "AddressZipCode": "02453",
+      "AddressStreet": "17 Escapement Court",
+      "AddressStateId": "MA"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Alpine Cocoa and Sugar",
+      "VendorGroupId": "FOOD",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net30",
+      "DefaultDeliveryTermsCode": "CIF",
+      "DefaultDeliveryModeId": "SEA",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Seattle",
+      "AddressZipCode": "98134",
+      "AddressStreet": "300 Harbor Dock",
+      "AddressStateId": "WA"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Meadow Creamery Ingredients",
+      "VendorGroupId": "FOOD",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net30",
+      "DefaultDeliveryTermsCode": "DAP",
+      "DefaultDeliveryModeId": "ROAD",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Tillamook",
+      "AddressZipCode": "97141",
+      "AddressStreet": "5 Creamery Road",
+      "AddressStateId": "OR"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Rio Verde Cocoa",
+      "VendorGroupId": "FOOD",
+      "CurrencyCode": "BRL",
+      "DefaultPaymentTermsName": "Net45",
+      "DefaultDeliveryTermsCode": "CIF",
+      "DefaultDeliveryModeId": "SEA",
+      "AddressCountryRegionId": "BRA",
+      "AddressCity": "Ilheus",
+      "AddressZipCode": "45653-000",
+      "AddressStreet": "Rua do Cacau 120"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Cape Harvest Ingredients",
+      "VendorGroupId": "FOOD",
+      "CurrencyCode": "ZAR",
+      "DefaultPaymentTermsName": "Net45",
+      "DefaultDeliveryTermsCode": "CIF",
+      "DefaultDeliveryModeId": "SEA",
+      "AddressCountryRegionId": "ZAF",
+      "AddressCity": "Durban",
+      "AddressZipCode": "4001",
+      "AddressStreet": "14 Sugar Terminal Road"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "North Coast Packaging",
+      "VendorGroupId": "PACKAGING",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net30",
+      "DefaultDeliveryTermsCode": "DAP",
+      "DefaultDeliveryModeId": "ROAD",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Bellingham",
+      "AddressZipCode": "98225",
+      "AddressStreet": "61 Carton Way",
+      "AddressStateId": "WA"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorOrganizationName": "Northern Sea Lines",
+      "VendorGroupId": "SERVICES",
+      "CurrencyCode": "USD",
+      "DefaultPaymentTermsName": "Net10",
+      "DefaultDeliveryTermsCode": "FCA",
+      "DefaultDeliveryModeId": "SEA",
+      "AddressCountryRegionId": "USA",
+      "AddressCity": "Anchorage",
+      "AddressZipCode": "99501",
+      "AddressStreet": "900 Port Avenue",
+      "AddressStateId": "AK"
+    }
+  ],
+  "suppliedItems": {
+    "Cedar Ridge Timber Cooperative": [
+      "BIRCH-BLOCK",
+      "MAPLE-PANEL"
+    ],
+    "Aurora Colourworks": [
+      "RED-PAINT",
+      "BLUE-PAINT"
+    ],
+    "Nordic Fiber Supply": [
+      "COTTON-FILL"
+    ],
+    "Frost Hollow Smithy": [
+      "BRASS-BELL",
+      "SLEIGH-RUNNER"
+    ],
+    "Tinker Tock Movements": [
+      "MUSIC-MOVEMENT"
+    ],
+    "Alpine Cocoa and Sugar": [
+      "COCOA-LIQUOR",
+      "CANE-SUGAR"
+    ],
+    "Meadow Creamery Ingredients": [
+      "CREAM-POWDER"
+    ],
+    "Rio Verde Cocoa": [
+      "COCOA-LIQUOR"
+    ],
+    "Cape Harvest Ingredients": [
+      "CANE-SUGAR"
+    ],
+    "North Coast Packaging": [
+      "GIFT-BOX",
+      "WRAP-PAPER",
+      "RIBBON"
+    ],
+    "Northern Sea Lines": []
+  }
+}

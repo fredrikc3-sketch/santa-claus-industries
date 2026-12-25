@@ -1,0 +1,44 @@
+{
+  "entity": "form InventItemGroup + TrackingDimensionGroups",
+  "why": "One item group per inventory account in the chart (140100 raw materials to 140600 spares), so inventory posting can be set by group. A new BATCH tracking group keeps every food lot traceable; the shared NONE, SERIAL and SITEWH groups are used as they are.",
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "GroupId": "RAWMAT",
+      "GroupName": "Raw materials and ingredients"
+    },
+    {
+      "dataAreaId": "SCI",
+      "GroupId": "COMPONENT",
+      "GroupName": "Components and sub-assemblies"
+    },
+    {
+      "dataAreaId": "SCI",
+      "GroupId": "PACKAGING",
+      "GroupName": "Packaging and wrapping"
+    },
+    {
+      "dataAreaId": "SCI",
+      "GroupId": "SPARES",
+      "GroupName": "Sleigh and workshop spares"
+    },
+    {
+      "dataAreaId": "SCI",
+      "GroupId": "FINTOY",
+      "GroupName": "Finished toys"
+    },
+    {
+      "dataAreaId": "SCI",
+      "GroupId": "SWEETS",
+      "GroupName": "Finished confectionery"
+    }
+  ],
+  "notes": "The ProductGroups data entity failed on create with 'The field with ID 0 does not exist in table InventProductGroupEntity', so the groups were created on the Item groups form.",
+  "trackingGroup": {
+    "GroupName": "BATCH",
+    "GroupDescription": "Batch number tracked",
+    "IsBatchNumberActive": "Yes",
+    "IsPhysicalInventoryEnabledForBatchNumber": "Yes",
+    "IsPrimaryStockingEnabledForBatchNumber": "Yes"
+  }
+}

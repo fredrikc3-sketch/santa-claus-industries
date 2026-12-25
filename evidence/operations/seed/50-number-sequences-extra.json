@@ -1,0 +1,26 @@
+{
+  "entity": "SequenceV2Tables, NumberSequencesV2References",
+  "why": "Posting needed a System ID sequence; purchase posting needed receipt and invoice voucher sequences.",
+  "records": [
+    {
+      "NumberSequenceCode": "S-PARM",
+      "Name": "Posting parameter IDs",
+      "Reference": "ParmId"
+    },
+    {
+      "NumberSequenceCode": "S-PRV",
+      "Name": "Purchase receipt vouchers",
+      "Reference": "InventPurchReceiptVoucher"
+    },
+    {
+      "NumberSequenceCode": "S-PINV",
+      "Name": "Purchase invoice vouchers",
+      "Reference": "InventPurchInvoiceVoucher"
+    },
+    {
+      "NumberSequenceCode": "S-PREC",
+      "Name": "Product receipt numbers",
+      "Reference": "ProductReceiptId"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "entitySet": "Currencies",
+  "company": "SCI",
+  "note": "Global entity, additive only. CAD, EUR, GBP, SEK and USD already existed.",
+  "count": 7,
+  "records": [
+    {
+      "CurrencyCode": "AUD",
+      "Name": "Australian Dollar",
+      "Symbol": "A$",
+      "GeneralRoundingRule": 0.01
+    },
+    {
+      "CurrencyCode": "NZD",
+      "Name": "New Zealand Dollar",
+      "Symbol": "NZ$",
+      "GeneralRoundingRule": 0.01
+    },
+    {
+      "CurrencyCode": "NOK",
+      "Name": "Norwegian Krone",
+      "Symbol": "kr",
+      "GeneralRoundingRule": 0.01
+    },
+    {
+      "CurrencyCode": "BRL",
+      "Name": "Brazilian Real",
+      "Symbol": "R$",
+      "GeneralRoundingRule": 0.01
+    },
+    {
+      "CurrencyCode": "ZAR",
+      "Name": "South African Rand",
+      "Symbol": "R",
+      "GeneralRoundingRule": 0.01
+    },
+    {
+      "CurrencyCode": "JPY",
+      "Name": "Japanese Yen",
+      "Symbol": "JPY",
+      "GeneralRoundingRule": 1
+    },
+    {
+      "CurrencyCode": "SGD",
+      "Name": "Singapore Dollar",
+      "Symbol": "S$",
+      "GeneralRoundingRule": 0.01
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "entity": "ItemBatches, ItemSerialNumbers",
+  "why": "Food lots carry manufacturing and expiry dates for FEFO; each carol music box carries its own serial number.",
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "COCOA-LIQUOR",
+      "BatchNumber": "RV-260918",
+      "ManufacturingDate": "2026-09-18T12:00:00Z",
+      "BatchExpirationDate": "2027-09-18T12:00:00Z"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CANE-SUGAR",
+      "BatchNumber": "CH-260910",
+      "ManufacturingDate": "2026-09-10T12:00:00Z",
+      "BatchExpirationDate": "2028-09-10T12:00:00Z"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CREAM-POWDER",
+      "BatchNumber": "MC-260922",
+      "ManufacturingDate": "2026-09-22T12:00:00Z",
+      "BatchExpirationDate": "2027-06-22T12:00:00Z"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "MIDNIGHT-TRUFFLE",
+      "BatchNumber": "TR-260925",
+      "ManufacturingDate": "2026-09-25T12:00:00Z",
+      "BatchExpirationDate": "2027-01-25T12:00:00Z"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "COCOA-LIQUOR",
+      "BatchNumber": "AC-261102",
+      "ManufacturingDate": "2026-11-02T12:00:00Z",
+      "BatchExpirationDate": "2027-11-02T12:00:00Z"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CANE-SUGAR",
+      "BatchNumber": "AC-261103",
+      "ManufacturingDate": "2026-11-03T12:00:00Z",
+      "BatchExpirationDate": "2028-11-03T12:00:00Z"
+    }
+  ],
+  "serialNumbers": [
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0101"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0102"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0103"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0104"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0105"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0106"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0107"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ItemNumber": "CAROL-MUSIC-BOX",
+      "SerialNumber": "CMB-26-0108"
+    }
+  ]
+}

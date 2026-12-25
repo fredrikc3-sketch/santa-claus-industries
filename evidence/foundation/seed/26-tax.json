@@ -1,0 +1,426 @@
+{
+  "entity": "TaxAuthorities, TaxPeriods, TaxPostingGroupsV2, TaxCodes, TaxCodeValuesV2, TaxGroups, TaxGroupDatas, TaxItemGroups",
+  "why": "Synthetic village tax, not a statement of real Alaska tax law. A customer's tax group meets an item's tax group; the one code they share is the rate applied: village goods 5%, village sweets 2%, export and resale 0%.",
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "TaxCode": "VILLAGE5",
+      "TaxName": "Village sales tax on goods",
+      "TaxCurrencyCodeId": "USD",
+      "TaxPeriodId": "VIL-MTH",
+      "TaxPostingGroupId": "VILLAGE"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxCode": "SWEET2",
+      "TaxName": "Village food tax on sweets",
+      "TaxCurrencyCodeId": "USD",
+      "TaxPeriodId": "VIL-MTH",
+      "TaxPostingGroupId": "VILLAGE"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxCode": "EXPORT0",
+      "TaxName": "Export outside the village",
+      "TaxCurrencyCodeId": "USD",
+      "TaxPeriodId": "VIL-MTH",
+      "TaxPostingGroupId": "VILLAGE"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxCode": "RESALE0",
+      "TaxName": "Goods bought for resale",
+      "TaxCurrencyCodeId": "USD",
+      "TaxPeriodId": "VIL-MTH",
+      "TaxPostingGroupId": "VILLAGE"
+    }
+  ],
+  "mainAccountPostingType": {
+    "210100": "Tax",
+    "210200": "Tax",
+    "210300": "Tax"
+  },
+  "notes": "The ledger posting group only accepts accounts with posting type Sales tax, so the three SCI tax accounts were given that posting type first.",
+  "authority": {
+    "dataAreaId": "SCI",
+    "TaxAuthorityCode": "VILLAGE",
+    "Description": "North Pole Village Tax Office",
+    "City": "North Pole",
+    "State": "AK",
+    "ZipCode": "99705",
+    "Country": "USA"
+  },
+  "periods": [
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-01-01",
+      "ToDate": "2026-01-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-02-01",
+      "ToDate": "2026-02-28",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-03-01",
+      "ToDate": "2026-03-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-04-01",
+      "ToDate": "2026-04-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-05-01",
+      "ToDate": "2026-05-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-06-01",
+      "ToDate": "2026-06-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-07-01",
+      "ToDate": "2026-07-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-08-01",
+      "ToDate": "2026-08-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-09-01",
+      "ToDate": "2026-09-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-10-01",
+      "ToDate": "2026-10-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-11-01",
+      "ToDate": "2026-11-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2026-12-01",
+      "ToDate": "2026-12-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-01-01",
+      "ToDate": "2027-01-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-02-01",
+      "ToDate": "2027-02-28",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-03-01",
+      "ToDate": "2027-03-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-04-01",
+      "ToDate": "2027-04-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-05-01",
+      "ToDate": "2027-05-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-06-01",
+      "ToDate": "2027-06-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-07-01",
+      "ToDate": "2027-07-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-08-01",
+      "ToDate": "2027-08-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-09-01",
+      "ToDate": "2027-09-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-10-01",
+      "ToDate": "2027-10-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-11-01",
+      "ToDate": "2027-11-30",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxPeriodId": "VIL-MTH",
+      "FromDate": "2027-12-01",
+      "ToDate": "2027-12-31",
+      "TaxAuthorityId": "VILLAGE",
+      "PeriodInterval": "Month",
+      "NumberOfUnit": 1,
+      "Description": "Village sales tax, monthly",
+      "PaymentTermId": "Net30"
+    }
+  ],
+  "postingGroup": {
+    "dataAreaId": "SCI",
+    "TaxPostingGroupCode": "VILLAGE",
+    "Description": "Village sales tax posting",
+    "TaxPayableMainAccountIdDisplayValue": "210100",
+    "UseTaxPayableMainAccountIdDisplayValue": "210200",
+    "TaxSettlementMainAccountIdDisplayValue": "210300"
+  },
+  "values": [
+    {
+      "dataAreaId": "SCI",
+      "TaxCodeId": "VILLAGE5",
+      "Value": 5.0
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxCodeId": "SWEET2",
+      "Value": 2.0
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxCodeId": "EXPORT0",
+      "Value": 0.0
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxCodeId": "RESALE0",
+      "Value": 0.0
+    }
+  ],
+  "groups": [
+    {
+      "dataAreaId": "SCI",
+      "TaxGroupCode": "VILLAGE",
+      "Description": "Customers in the village"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxGroupCode": "EXPORT",
+      "Description": "Customers outside the village"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxGroupCode": "RESALE",
+      "Description": "Retailers buying for resale"
+    }
+  ],
+  "groupData": [
+    {
+      "dataAreaId": "SCI",
+      "TaxGroupId": "VILLAGE",
+      "TaxCodeId": "VILLAGE5"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxGroupId": "VILLAGE",
+      "TaxCodeId": "SWEET2"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxGroupId": "EXPORT",
+      "TaxCodeId": "EXPORT0"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxGroupId": "RESALE",
+      "TaxCodeId": "RESALE0"
+    }
+  ],
+  "itemGroups": [
+    {
+      "dataAreaId": "SCI",
+      "TaxItemGroupCode": "GOODS",
+      "TaxCodeId": "VILLAGE5",
+      "Description": "Toys and merchandise"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxItemGroupCode": "GOODS",
+      "TaxCodeId": "EXPORT0",
+      "Description": "Toys and merchandise"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxItemGroupCode": "GOODS",
+      "TaxCodeId": "RESALE0",
+      "Description": "Toys and merchandise"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxItemGroupCode": "FOOD",
+      "TaxCodeId": "SWEET2",
+      "Description": "Sweets and food"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxItemGroupCode": "FOOD",
+      "TaxCodeId": "EXPORT0",
+      "Description": "Sweets and food"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TaxItemGroupCode": "FOOD",
+      "TaxCodeId": "RESALE0",
+      "Description": "Sweets and food"
+    }
+  ]
+}

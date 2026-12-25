@@ -1,0 +1,12 @@
+{
+  "entitySet": "ChartOfAccounts",
+  "company": "SCI",
+  "note": "Separate chart; ZAVA-COA is untouched.",
+  "count": 1,
+  "records": [
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "Description": "Santa Claus Industries chart of accounts"
+    }
+  ]
+}

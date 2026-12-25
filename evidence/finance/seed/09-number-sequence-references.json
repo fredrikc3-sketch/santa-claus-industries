@@ -1,0 +1,698 @@
+{
+  "entitySet": "NumberSequencesV2References",
+  "company": "SCI",
+  "note": "Assigns each reference in scope SCI to its sequence.",
+  "count": 115,
+  "records": [
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "CustAccount",
+      "NumberSequenceCode": "S-CUST"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ContactPersonId",
+      "NumberSequenceCode": "S-CONTACT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "VendAccount",
+      "NumberSequenceCode": "S-VEND"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ItemId",
+      "NumberSequenceCode": "S-ITEM"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "SalesId",
+      "NumberSequenceCode": "S-SO"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "QuotationId",
+      "NumberSequenceCode": "S-SQ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "QuotationIdBase",
+      "NumberSequenceCode": "S-SQBASE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "QuotationConfirmId",
+      "NumberSequenceCode": "S-SQCONF"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "SalesAgreementId",
+      "NumberSequenceCode": "S-SAGR"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ReturnItemNum",
+      "NumberSequenceCode": "S-RMA"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ConfirmId",
+      "NumberSequenceCode": "S-SOCONF"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PackingSlipId",
+      "NumberSequenceCode": "S-PACK"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InvoiceId",
+      "NumberSequenceCode": "S-SINV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "SalesCreditNoteId",
+      "NumberSequenceCode": "S-SCRN"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchReqId",
+      "NumberSequenceCode": "S-PREQ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchId",
+      "NumberSequenceCode": "S-PO"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchAgreementId",
+      "NumberSequenceCode": "S-PAGR"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchRFQCaseId",
+      "NumberSequenceCode": "S-RFQCASE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchRFQId",
+      "NumberSequenceCode": "S-RFQ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ReceiptsListId",
+      "NumberSequenceCode": "S-RLIST"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "LedgerJournalId",
+      "NumberSequenceCode": "S-LJ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "GeneralJournalEntryJournalNumber",
+      "NumberSequenceCode": "S-GJENTRY"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "LedgerJournalizeNum",
+      "NumberSequenceCode": "S-JRNLZ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "SubledgerJournalNum",
+      "NumberSequenceCode": "S-SUBL"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "LedgerTempVoucher",
+      "NumberSequenceCode": "S-TMPV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "TransactionReversalVoucher",
+      "NumberSequenceCode": "S-REVV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "LedgerExchAdjVoucher",
+      "NumberSequenceCode": "S-FXADJ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "CustInvoiceVoucher",
+      "NumberSequenceCode": "S-ARINVV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "CustCreditNoteVoucher",
+      "NumberSequenceCode": "S-ARCRNV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "CustPaymVoucher",
+      "NumberSequenceCode": "S-ARPAYV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "CustPaymId",
+      "NumberSequenceCode": "S-ARPAYID"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "CustCloseVoucher",
+      "NumberSequenceCode": "S-ARCLSV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "CustExchAdjVoucher",
+      "NumberSequenceCode": "S-ARFXV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "SalesInvoiceVoucher",
+      "NumberSequenceCode": "S-SINVV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "SalesPackingSlipVoucher",
+      "NumberSequenceCode": "S-SPSV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "SalesCreditNoteVoucher",
+      "NumberSequenceCode": "S-SCRNV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchInvoiceVoucher",
+      "NumberSequenceCode": "S-APINVV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchPackingSlipVoucher",
+      "NumberSequenceCode": "S-PPSV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchCreditNoteVoucher",
+      "NumberSequenceCode": "S-APCRNV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchInternalInvoiceId",
+      "NumberSequenceCode": "S-APINV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PurchInternalPackingSlipId",
+      "NumberSequenceCode": "S-PPSINT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "VendPaymVoucher",
+      "NumberSequenceCode": "S-APPAYV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "VendCloseVoucher",
+      "NumberSequenceCode": "S-APCLSV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "VendExchAdjVoucher",
+      "NumberSequenceCode": "S-APFXV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "BankReconcileVoucher",
+      "NumberSequenceCode": "S-BANKV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "BankReconciliationId",
+      "NumberSequenceCode": "S-BANKREC"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventJournalId",
+      "NumberSequenceCode": "S-IJ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventJournalVoucherId",
+      "NumberSequenceCode": "S-IJV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventClosingVoucherId",
+      "NumberSequenceCode": "S-ICLV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventTransferId",
+      "NumberSequenceCode": "S-TO"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventTransferVoucherId",
+      "NumberSequenceCode": "S-TOV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventTransId",
+      "NumberSequenceCode": "S-LOT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventDimId",
+      "NumberSequenceCode": "S-DIM"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventBatchSerialId",
+      "NumberSequenceCode": "S-BATCH"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventQualityOrderId",
+      "NumberSequenceCode": "S-QO"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventNonConformanceID",
+      "NumberSequenceCode": "S-NC"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventQuarantineId",
+      "NumberSequenceCode": "S-QUAR"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "InventCertificateOfAnalysisId",
+      "NumberSequenceCode": "S-COA"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "QMSSampleId",
+      "NumberSequenceCode": "S-QMSSMP"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "BOMId",
+      "NumberSequenceCode": "S-BOM"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PmfFormulaId",
+      "NumberSequenceCode": "S-FORMULA"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "RouteId",
+      "NumberSequenceCode": "S-ROUTE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "EcoResItemConfigurationName",
+      "NumberSequenceCode": "S-CONFIG"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PriceCalcId",
+      "NumberSequenceCode": "S-CALC"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProdId",
+      "NumberSequenceCode": "S-PROD"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PmfProcessBatchId",
+      "NumberSequenceCode": "S-PBATCH"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProdJournalId",
+      "NumberSequenceCode": "S-PRJRN"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProdJournalVoucherId",
+      "NumberSequenceCode": "S-PRJV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProdCalcVoucherId",
+      "NumberSequenceCode": "S-PRCV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProdJobId",
+      "NumberSequenceCode": "S-PRJOB"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProductionAndShopFloorJobId",
+      "NumberSequenceCode": "S-FLOORJOB"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "JmgJobId",
+      "NumberSequenceCode": "S-JMGJOB"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "JmgTransId",
+      "NumberSequenceCode": "S-JMGTRN"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "JmgPayCountId",
+      "NumberSequenceCode": "S-JMGPAY"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ReqPOId",
+      "NumberSequenceCode": "S-PLANNED"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ReqLogId",
+      "NumberSequenceCode": "S-MPLOG"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ReqItemJournalId",
+      "NumberSequenceCode": "S-REQJ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ForecastDemandForecastNumSeq",
+      "NumberSequenceCode": "S-FCST"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSWorkId",
+      "NumberSequenceCode": "S-WORK"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSWorkTransId",
+      "NumberSequenceCode": "S-WORKTR"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSWorkCreateId",
+      "NumberSequenceCode": "S-WORKCR"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSWaveId",
+      "NumberSequenceCode": "S-WAVE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSWaveExecutionID",
+      "NumberSequenceCode": "S-WAVEEX"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSShipmentId",
+      "NumberSequenceCode": "S-SHIP"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSLoadId",
+      "NumberSequenceCode": "S-LOAD"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSLicensePlateId",
+      "NumberSequenceCode": "S-LP"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSContainerId",
+      "NumberSequenceCode": "S-CONT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSBillOfLadingId",
+      "NumberSequenceCode": "S-BOL"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "WHSReceiptId",
+      "NumberSequenceCode": "S-WHREC"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "TMSRouteCode",
+      "NumberSequenceCode": "S-TMSRT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "TMSTransportationOrderNum",
+      "NumberSequenceCode": "S-TMSTO"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "TMSFreightBillId",
+      "NumberSequenceCode": "S-FRTBILL"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "TMSApptId",
+      "NumberSequenceCode": "S-APPT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProjId",
+      "NumberSequenceCode": "S-PROJ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProjInvoiceProjId",
+      "NumberSequenceCode": "S-PRJCON"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProjProposalId",
+      "NumberSequenceCode": "S-PRJPROP"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProjNormalInvoiceId",
+      "NumberSequenceCode": "S-PRJINV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProjNormalInvoiceVoucher",
+      "NumberSequenceCode": "S-PRJINVV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProjJournalId",
+      "NumberSequenceCode": "S-PRJJ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ProjTransIdBase",
+      "NumberSequenceCode": "S-PRJTR"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "TSTimesheetNbr",
+      "NumberSequenceCode": "S-TS"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "TSTimesheetVoucher",
+      "NumberSequenceCode": "S-TSV"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "PSAActivityId",
+      "NumberSequenceCode": "S-ACTIVITY"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "ResRequestId",
+      "NumberSequenceCode": "S-RESREQ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "AssetId",
+      "NumberSequenceCode": "S-FASSET"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "EntAssetObjectID",
+      "NumberSequenceCode": "S-MAINT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "EntAssetRequestID",
+      "NumberSequenceCode": "S-MREQ"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "EntAssetWorkOrderID",
+      "NumberSequenceCode": "S-MWO"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "HrmAbsenceTableId",
+      "NumberSequenceCode": "S-ABSENCE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "HrmCourseId",
+      "NumberSequenceCode": "S-COURSE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "LeaveRequestId",
+      "NumberSequenceCode": "S-LEAVE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "AssetLeaseLeaseId",
+      "NumberSequenceCode": "S-LEASE"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "smmActivityNumber",
+      "NumberSequenceCode": "S-ACTNO"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "smmBusRelAccount",
+      "NumberSequenceCode": "S-PROSPECT"
+    },
+    {
+      "ScopeType": "DataArea",
+      "ScopeValue": "SCI",
+      "DataTypeName": "DocumentFileSequenceNumber",
+      "NumberSequenceCode": "S-DOCFILE"
+    }
+  ]
+}

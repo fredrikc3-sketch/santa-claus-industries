@@ -1,0 +1,60 @@
+{
+  "entity": "BankGroups + BankAccounts",
+  "why": "One operating account per collection currency in the story, each on its own ledger account so bank balances reconcile per currency. The bank is fictional and carries no routing numbers.",
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "BankAccountId": "USD-OPER",
+      "Name": "Village operating account, US dollar",
+      "BankGroupId": "NLB",
+      "CurrencyCode": "USD",
+      "BankMainAccountIdDisplayValue": "110100",
+      "AccountNumber": "4400100001"
+    },
+    {
+      "dataAreaId": "SCI",
+      "BankAccountId": "EUR-OPER",
+      "Name": "Operating account, euro",
+      "BankGroupId": "NLB",
+      "CurrencyCode": "EUR",
+      "BankMainAccountIdDisplayValue": "110110",
+      "AccountNumber": "4400100002"
+    },
+    {
+      "dataAreaId": "SCI",
+      "BankAccountId": "GBP-OPER",
+      "Name": "Operating account, pound sterling",
+      "BankGroupId": "NLB",
+      "CurrencyCode": "GBP",
+      "BankMainAccountIdDisplayValue": "110120",
+      "AccountNumber": "4400100003"
+    },
+    {
+      "dataAreaId": "SCI",
+      "BankAccountId": "AUD-OPER",
+      "Name": "Operating account, Australian dollar",
+      "BankGroupId": "NLB",
+      "CurrencyCode": "AUD",
+      "BankMainAccountIdDisplayValue": "110130",
+      "AccountNumber": "4400100004"
+    },
+    {
+      "dataAreaId": "SCI",
+      "BankAccountId": "NOK-OPER",
+      "Name": "Operating account, Norwegian krone",
+      "BankGroupId": "NLB",
+      "CurrencyCode": "NOK",
+      "BankMainAccountIdDisplayValue": "110140",
+      "AccountNumber": "4400100005"
+    }
+  ],
+  "bankGroup": {
+    "dataAreaId": "SCI",
+    "BankGroupId": "NLB",
+    "Name": "Northern Lights Bank"
+  },
+  "journalOffsets": {
+    "APPAY": "USD-OPER",
+    "ARPAY": "USD-OPER"
+  }
+}

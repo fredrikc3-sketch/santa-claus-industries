@@ -1,0 +1,107 @@
+{
+  "entity": "PurchaseOrderHeadersV2, PurchaseOrderLinesV2, product receipt and invoice posting",
+  "why": "Received and invoiced orders, one open sea shipment from Rio Verde and one last order received but not yet invoiced, so payables, accrual and open supply all show real values.",
+  "records": [
+    {
+      "order": "410001",
+      "vendor": "200003",
+      "ordered": "2026-10-14",
+      "receiptDate": "2026-10-19",
+      "productReceipt": "CR-88412",
+      "invoice": "CR-INV-2291",
+      "invoiceDate": "2026-10-21",
+      "lines": [
+        {
+          "ItemNumber": "BIRCH-BLOCK",
+          "Quantity": 200,
+          "PurchasePrice": 4
+        },
+        {
+          "ItemNumber": "MAPLE-PANEL",
+          "Quantity": 80,
+          "PurchasePrice": 5.5
+        }
+      ]
+    },
+    {
+      "order": "410002",
+      "vendor": "200008",
+      "ordered": "2026-11-04",
+      "receiptDate": "2026-11-12",
+      "productReceipt": "AL-55107",
+      "invoice": "AL-INV-0715",
+      "invoiceDate": "2026-11-14",
+      "lines": [
+        {
+          "ItemNumber": "COCOA-LIQUOR",
+          "Quantity": 100,
+          "PurchasePrice": 8
+        },
+        {
+          "ItemNumber": "CANE-SUGAR",
+          "Quantity": 150,
+          "PurchasePrice": 1.55
+        }
+      ]
+    },
+    {
+      "order": "410003",
+      "vendor": "200010",
+      "ordered": "2026-12-02",
+      "receiptDate": "2026-12-08",
+      "productReceipt": "NCP-20931",
+      "invoice": "NCP-INV-4418",
+      "invoiceDate": "2026-12-10",
+      "lines": [
+        {
+          "ItemNumber": "GIFT-BOX",
+          "Quantity": 200,
+          "PurchasePrice": 2
+        },
+        {
+          "ItemNumber": "WRAP-PAPER",
+          "Quantity": 500,
+          "PurchasePrice": 0.4
+        }
+      ]
+    },
+    {
+      "order": "410004",
+      "vendor": "200001",
+      "ordered": "2026-12-18",
+      "receiptDate": null,
+      "productReceipt": null,
+      "invoice": null,
+      "invoiceDate": null,
+      "lines": [
+        {
+          "ItemNumber": "COCOA-LIQUOR",
+          "Quantity": 80,
+          "PurchasePrice": 42
+        }
+      ]
+    },
+    {
+      "order": "410005",
+      "vendor": "200004",
+      "ordered": "2026-12-21",
+      "receiptDate": "2026-12-23",
+      "productReceipt": "AC-9917",
+      "invoice": null,
+      "invoiceDate": null,
+      "lines": [
+        {
+          "ItemNumber": "BLUE-PAINT",
+          "Quantity": 20,
+          "PurchasePrice": 12
+        },
+        {
+          "ItemNumber": "RED-PAINT",
+          "Quantity": 25,
+          "PurchasePrice": 12
+        }
+      ]
+    }
+  ],
+  "posting": "Accounts payable parameters: Post product receipt in ledger = Yes (set before order 410005)."
+}

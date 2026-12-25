@@ -1,0 +1,117 @@
+{
+  "entity": "OperationalSitesV2 + Warehouses",
+  "why": "Sites follow the buildings in the story; each site has its own street address. Warehouse management processes stay off for now and are switched on in the warehouse phase, before any stock is posted.",
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "SiteId": "NORTH",
+      "SiteName": "Northern Toy Workshop",
+      "PrimaryAddressStreet": "2 Candy Cane Workshop Row",
+      "PrimaryAddressCity": "North Pole",
+      "PrimaryAddressStateId": "AK",
+      "PrimaryAddressZipCode": "99705",
+      "PrimaryAddressCountryRegionId": "USA",
+      "IsPrimaryAddressAssigned": "Yes",
+      "PrimaryAddressDescription": "Northern Toy Workshop",
+      "PrimaryAddressLocationRoles": "Business"
+    },
+    {
+      "dataAreaId": "SCI",
+      "SiteId": "SWEET",
+      "SiteName": "Confectionery Hall",
+      "PrimaryAddressStreet": "4 Peppermint Lane",
+      "PrimaryAddressCity": "North Pole",
+      "PrimaryAddressStateId": "AK",
+      "PrimaryAddressZipCode": "99705",
+      "PrimaryAddressCountryRegionId": "USA",
+      "IsPrimaryAddressAssigned": "Yes",
+      "PrimaryAddressDescription": "Confectionery Hall",
+      "PrimaryAddressLocationRoles": "Business"
+    },
+    {
+      "dataAreaId": "SCI",
+      "SiteId": "DEPOT",
+      "SiteName": "Wrapping Depot and Post Office",
+      "PrimaryAddressStreet": "7 Parcel Road",
+      "PrimaryAddressCity": "North Pole",
+      "PrimaryAddressStateId": "AK",
+      "PrimaryAddressZipCode": "99705",
+      "PrimaryAddressCountryRegionId": "USA",
+      "IsPrimaryAddressAssigned": "Yes",
+      "PrimaryAddressDescription": "Wrapping Depot and Post Office",
+      "PrimaryAddressLocationRoles": "Business"
+    },
+    {
+      "dataAreaId": "SCI",
+      "SiteId": "STABLE",
+      "SiteName": "Reindeer Stable and Flight Line",
+      "PrimaryAddressStreet": "9 Runway Meadow",
+      "PrimaryAddressCity": "North Pole",
+      "PrimaryAddressStateId": "AK",
+      "PrimaryAddressZipCode": "99705",
+      "PrimaryAddressCountryRegionId": "USA",
+      "IsPrimaryAddressAssigned": "Yes",
+      "PrimaryAddressDescription": "Reindeer Stable and Flight Line",
+      "PrimaryAddressLocationRoles": "Business"
+    }
+  ],
+  "warehouses": [
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "WOODROOM",
+      "WarehouseName": "Toy materials",
+      "OperationalSiteId": "NORTH",
+      "WarehouseType": "Standard"
+    },
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "FINTOYS",
+      "WarehouseName": "Finished toys",
+      "OperationalSiteId": "NORTH",
+      "WarehouseType": "Standard"
+    },
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "INGRED",
+      "WarehouseName": "Food ingredients",
+      "OperationalSiteId": "SWEET",
+      "WarehouseType": "Standard"
+    },
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "FINSWEETS",
+      "WarehouseName": "Finished confectionery",
+      "OperationalSiteId": "SWEET",
+      "WarehouseType": "Standard"
+    },
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "SWEET-QUAR",
+      "WarehouseName": "Confectionery quarantine",
+      "OperationalSiteId": "SWEET",
+      "WarehouseType": "Quarantine"
+    },
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "WRAPPING",
+      "WarehouseName": "Wrapping supplies",
+      "OperationalSiteId": "DEPOT",
+      "WarehouseType": "Standard"
+    },
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "POSTOFFICE",
+      "WarehouseName": "Post office shipping",
+      "OperationalSiteId": "DEPOT",
+      "WarehouseType": "Standard"
+    },
+    {
+      "dataAreaId": "SCI",
+      "WarehouseId": "SPARES",
+      "WarehouseName": "Sleigh spares and runners",
+      "OperationalSiteId": "STABLE",
+      "WarehouseType": "Standard"
+    }
+  ],
+  "notes": "Warehouse ids are limited to 10 characters; the first attempt used longer names, which were silently cut off, so the four affected empty warehouses were removed and recreated with shorter ids. A default financial dimension on the site needs a site dimension link, so it was left off; released products carry the business unit instead. Site address updates only stick when the address is marked assigned with a role; the first update reported success but saved nothing."
+}

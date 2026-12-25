@@ -1,0 +1,624 @@
+{
+  "entity": "PositionsV2 + PositionWorkerAssignmentsV2 + PositionHierarchies",
+  "why": "One filled position per person, with the reporting line that lets approvals and org charts work.",
+  "records": [
+    {
+      "PositionId": "P101",
+      "JobId": "Founder",
+      "DepartmentNumber": "100",
+      "Description": "Founder",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P102",
+      "JobId": "Operations manager",
+      "DepartmentNumber": "110",
+      "Description": "Operations manager",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P103",
+      "JobId": "Consultant",
+      "DepartmentNumber": "130",
+      "Description": "Consultant",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P104",
+      "JobId": "Master elf maker",
+      "DepartmentNumber": "200",
+      "Description": "Master elf maker",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P105",
+      "JobId": "Flight operations lead",
+      "DepartmentNumber": "310",
+      "Description": "Flight operations lead",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P106",
+      "JobId": "Elf maker",
+      "DepartmentNumber": "200",
+      "Description": "Elf maker",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P107",
+      "JobId": "Elf maker",
+      "DepartmentNumber": "200",
+      "Description": "Elf maker",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P108",
+      "JobId": "Elf maker",
+      "DepartmentNumber": "200",
+      "Description": "Elf maker",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P109",
+      "JobId": "Elf maker",
+      "DepartmentNumber": "200",
+      "Description": "Elf maker",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P110",
+      "JobId": "Confectionery lead",
+      "DepartmentNumber": "210",
+      "Description": "Confectionery lead",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P111",
+      "JobId": "Confectioner",
+      "DepartmentNumber": "210",
+      "Description": "Confectioner",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P112",
+      "JobId": "Confectioner",
+      "DepartmentNumber": "210",
+      "Description": "Confectioner",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P113",
+      "JobId": "Wrapping specialist",
+      "DepartmentNumber": "220",
+      "Description": "Wrapping specialist",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P114",
+      "JobId": "Warehouse elf",
+      "DepartmentNumber": "300",
+      "Description": "Warehouse elf",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P115",
+      "JobId": "Warehouse elf",
+      "DepartmentNumber": "300",
+      "Description": "Warehouse elf",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P116",
+      "JobId": "Transport planner",
+      "DepartmentNumber": "320",
+      "Description": "Transport planner",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P117",
+      "JobId": "Sleigh team handler",
+      "DepartmentNumber": "310",
+      "Description": "Sleigh team handler",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P118",
+      "JobId": "Buyer",
+      "DepartmentNumber": "400",
+      "Description": "Buyer",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P119",
+      "JobId": "Customer care specialist",
+      "DepartmentNumber": "500",
+      "Description": "Customer care specialist",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P120",
+      "JobId": "Maintenance technician",
+      "DepartmentNumber": "510",
+      "Description": "Maintenance technician",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P121",
+      "JobId": "Accountant",
+      "DepartmentNumber": "110",
+      "Description": "Accountant",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P122",
+      "JobId": "People partner",
+      "DepartmentNumber": "120",
+      "Description": "People partner",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P123",
+      "JobId": "Consultant",
+      "DepartmentNumber": "130",
+      "Description": "Consultant",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P124",
+      "JobId": "Seasonal elf",
+      "DepartmentNumber": "200",
+      "Description": "Seasonal elf",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P125",
+      "JobId": "Seasonal elf",
+      "DepartmentNumber": "210",
+      "Description": "Seasonal elf",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P126",
+      "JobId": "Seasonal elf",
+      "DepartmentNumber": "220",
+      "Description": "Seasonal elf",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    },
+    {
+      "PositionId": "P127",
+      "JobId": "Seasonal elf",
+      "DepartmentNumber": "300",
+      "Description": "Seasonal elf",
+      "Activation": "2025-12-01",
+      "AvailableForAssignment": "2025-12-01",
+      "DetailEffective": "2025-12-01"
+    }
+  ],
+  "assignments": [
+    {
+      "PositionId": "P101",
+      "PersonnelNumber": "000101",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P102",
+      "PersonnelNumber": "000102",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P103",
+      "PersonnelNumber": "000103",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P104",
+      "PersonnelNumber": "000104",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P105",
+      "PersonnelNumber": "000105",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P106",
+      "PersonnelNumber": "000106",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P107",
+      "PersonnelNumber": "000107",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P108",
+      "PersonnelNumber": "000108",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P109",
+      "PersonnelNumber": "000109",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P110",
+      "PersonnelNumber": "000110",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P111",
+      "PersonnelNumber": "000111",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P112",
+      "PersonnelNumber": "000112",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P113",
+      "PersonnelNumber": "000113",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P114",
+      "PersonnelNumber": "000114",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P115",
+      "PersonnelNumber": "000115",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P116",
+      "PersonnelNumber": "000116",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P117",
+      "PersonnelNumber": "000117",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P118",
+      "PersonnelNumber": "000118",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P119",
+      "PersonnelNumber": "000119",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P120",
+      "PersonnelNumber": "000120",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P121",
+      "PersonnelNumber": "000121",
+      "ValidFrom": "2026-01-19",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P122",
+      "PersonnelNumber": "000122",
+      "ValidFrom": "2026-01-19",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P123",
+      "PersonnelNumber": "000123",
+      "ValidFrom": "2026-05-04",
+      "ValidTo": "2154-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P124",
+      "PersonnelNumber": "000124",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2026-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P125",
+      "PersonnelNumber": "000125",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2026-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P126",
+      "PersonnelNumber": "000126",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2026-12-31",
+      "IsPrimaryPosition": "Yes"
+    },
+    {
+      "PositionId": "P127",
+      "PersonnelNumber": "000127",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2026-12-31",
+      "IsPrimaryPosition": "Yes"
+    }
+  ],
+  "hierarchy": [
+    {
+      "PositionId": "P102",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P101",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P103",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P101",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P104",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P105",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-01-05",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P106",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P104",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P107",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P104",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P108",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P104",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P109",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P104",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P110",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P111",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P110",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P112",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P110",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P113",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P114",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P115",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P114",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P116",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P105",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P117",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P105",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P118",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P119",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-03-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P120",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-02-02",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P121",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-01-19",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P122",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P102",
+      "ValidFrom": "2026-01-19",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P123",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P103",
+      "ValidFrom": "2026-05-04",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P124",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P104",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P125",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P110",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P126",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P113",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2154-12-31"
+    },
+    {
+      "PositionId": "P127",
+      "HierarchyTypeName": "Line",
+      "ParentPositionId": "P114",
+      "ValidFrom": "2026-09-01",
+      "ValidTo": "2154-12-31"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "entity": "BillOfMaterialsHeaders/LinesV3/VersionsV4, Formulas form, FormulaLinesV2, FormulaVersionsV2",
+  "why": "Four toy BOMs and the Midnight truffle formula (100 kg batch: 55 kg cocoa liquor, 20 kg sugar, 25 kg cream powder). Approved by Pip Woodruff, active from 1 January 2026.",
+  "records": [
+    {
+      "item": "ROCKER",
+      "lines": [
+        {
+          "ItemNumber": "BIRCH-BLOCK",
+          "Quantity": 0.5,
+          "Unit": "ea"
+        },
+        {
+          "ItemNumber": "RED-PAINT",
+          "Quantity": 0.01,
+          "Unit": "L"
+        }
+      ]
+    },
+    {
+      "item": "NORTHSTAR-HORSE",
+      "lines": [
+        {
+          "ItemNumber": "BIRCH-BLOCK",
+          "Quantity": 1,
+          "Unit": "ea"
+        },
+        {
+          "ItemNumber": "ROCKER",
+          "Quantity": 1,
+          "Unit": "ea"
+        },
+        {
+          "ItemNumber": "BRASS-BELL",
+          "Quantity": 1,
+          "Unit": "ea"
+        },
+        {
+          "ItemNumber": "RED-PAINT",
+          "Quantity": 0.05,
+          "Unit": "L"
+        },
+        {
+          "ItemNumber": "COTTON-FILL",
+          "Quantity": 0.02,
+          "Unit": "kg"
+        },
+        {
+          "ItemNumber": "GIFT-BOX",
+          "Quantity": 1,
+          "Unit": "ea"
+        }
+      ]
+    },
+    {
+      "item": "CONSTELLATION-PUZZLE",
+      "lines": [
+        {
+          "ItemNumber": "MAPLE-PANEL",
+          "Quantity": 1,
+          "Unit": "ea"
+        },
+        {
+          "ItemNumber": "RED-PAINT",
+          "Quantity": 0.03,
+          "Unit": "L"
+        },
+        {
+          "ItemNumber": "GIFT-BOX",
+          "Quantity": 1,
+          "Unit": "ea"
+        }
+      ]
+    },
+    {
+      "item": "CAROL-MUSIC-BOX",
+      "lines": [
+        {
+          "ItemNumber": "MAPLE-PANEL",
+          "Quantity": 1,
+          "Unit": "ea"
+        },
+        {
+          "ItemNumber": "MUSIC-MOVEMENT",
+          "Quantity": 1,
+          "Unit": "ea"
+        },
+        {
+          "ItemNumber": "RED-PAINT",
+          "Quantity": 0.02,
+          "Unit": "L"
+        },
+        {
+          "ItemNumber": "GIFT-BOX",
+          "Quantity": 1,
+          "Unit": "ea"
+        }
+      ]
+    }
+  ],
+  "formula": {
+    "item": "MIDNIGHT-TRUFFLE",
+    "batchSize": 100,
+    "lines": [
+      {
+        "ItemNumber": "COCOA-LIQUOR",
+        "Quantity": 55
+      },
+      {
+        "ItemNumber": "CANE-SUGAR",
+        "Quantity": 20
+      },
+      {
+        "ItemNumber": "CREAM-POWDER",
+        "Quantity": 25
+      }
+    ]
+  },
+  "note": "Fractions of a counted unit use Per series (rocker pair uses 1 birch block per 2 units)."
+}

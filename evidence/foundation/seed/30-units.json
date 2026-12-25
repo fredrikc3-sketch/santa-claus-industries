@@ -1,0 +1,22 @@
+{
+  "entity": "UnitsOfMeasure + product unit conversions",
+  "why": "Paint is bought by the litre; truffles are made by the kilogram and sold by the box.",
+  "records": [
+    {
+      "UnitSymbol": "L",
+      "UnitDescription": "Litre",
+      "UnitClass": "LiquidVolume",
+      "SystemOfUnits": "Metric",
+      "DecimalPrecision": 2
+    }
+  ],
+  "productConversions": [
+    {
+      "ProductNumber": "MIDNIGHT-TRUFFLE",
+      "FromUnitSymbol": "box",
+      "ToUnitSymbol": "kg",
+      "Factor": 0.25,
+      "Note": "A retail box holds 250 g of truffles."
+    }
+  ]
+}

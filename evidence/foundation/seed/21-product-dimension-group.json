@@ -1,0 +1,13 @@
+{
+  "entity": "form EcoResProductDimensionGroup",
+  "why": "The shared environment had only size-and-colour groups. Rocking horses vary by colour only.",
+  "records": [
+    {
+      "Name": "COLOR",
+      "Description": "Colour variants",
+      "ActiveDimensions": [
+        "Color"
+      ]
+    }
+  ]
+}

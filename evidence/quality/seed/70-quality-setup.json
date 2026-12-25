@@ -1,0 +1,66 @@
+{
+  "entity": "InventParameters (form), UnitsOfMeasure, QualityTestVariableOutcomes, QualityTestGroups and the quality setup forms",
+  "why": "Cream is checked at the door, truffle batches and toys are released against written tests.",
+  "parameters": {
+    "form": "InventParameters > Quality management",
+    "UseQualityManagement": "Yes",
+    "TestHourlyRate": 28
+  },
+  "units": [
+    { "UnitSymbol": "pct", "UnitClass": "Quantity", "DecimalPrecision": 1, "UnitDescription": "Percent" },
+    { "UnitSymbol": "score", "UnitClass": "Quantity", "DecimalPrecision": 0, "UnitDescription": "Sensory score" }
+  ],
+  "testInstruments": [
+    { "form": "InventTestInstrument", "TestInstrumentId": "MOISTAN", "Description": "Halogen moisture analyser", "Unit": "pct" }
+  ],
+  "testVariables": [
+    { "form": "InventTestVariable", "VariableId": "FLAVOUR", "Description": "Taste and aroma" },
+    { "form": "InventTestVariable", "VariableId": "FINISH", "Description": "Surface finish and paint" },
+    { "form": "InventTestVariable", "VariableId": "SMALLPART", "Description": "Small parts stay attached" }
+  ],
+  "outcomes": [
+    { "dataAreaId": "SCI", "QualityTestVariableId": "FLAVOUR", "OutcomeId": "On profile", "OutcomeStatus": "Pass", "OutcomeDescription": "Clean, rich and true to the recipe" },
+    { "dataAreaId": "SCI", "QualityTestVariableId": "FLAVOUR", "OutcomeId": "Off note", "OutcomeStatus": "Fail", "OutcomeDescription": "Stale, sour or burnt note" },
+    { "dataAreaId": "SCI", "QualityTestVariableId": "FINISH", "OutcomeId": "Smooth", "OutcomeStatus": "Pass", "OutcomeDescription": "Smooth wood and even paint" },
+    { "dataAreaId": "SCI", "QualityTestVariableId": "FINISH", "OutcomeId": "Chipped", "OutcomeStatus": "Fail", "OutcomeDescription": "Rough edge or chipped paint" },
+    { "dataAreaId": "SCI", "QualityTestVariableId": "SMALLPART", "OutcomeId": "Secure", "OutcomeStatus": "Pass", "OutcomeDescription": "Bells and pegs hold under pull test" },
+    { "dataAreaId": "SCI", "QualityTestVariableId": "SMALLPART", "OutcomeId": "Loose", "OutcomeStatus": "Fail", "OutcomeDescription": "A part moves or comes off" }
+  ],
+  "tests": [
+    { "form": "InventTestTable", "TestId": "MOISTURE", "Type": "Fraction", "Unit": "pct", "Instrument": "MOISTAN" },
+    { "form": "InventTestTable", "TestId": "MILKFAT", "Type": "Fraction", "Unit": "pct" },
+    { "form": "InventTestTable", "TestId": "COCOASOLID", "Type": "Fraction", "Unit": "pct" },
+    { "form": "InventTestTable", "TestId": "FLAVOUR", "Type": "Option" },
+    { "form": "InventTestTable", "TestId": "FINISH", "Type": "Option" },
+    { "form": "InventTestTable", "TestId": "SMALLPART", "Type": "Option" }
+  ],
+  "itemSampling": [
+    { "form": "InventItemSampling", "Id": "FOOD-LOT", "Quantity": "Fixed quantity 1", "FullBlocking": "Yes", "PerBatch": "Yes" },
+    { "form": "InventItemSampling", "Id": "TOY-UNIT", "Quantity": "Fixed quantity 1", "FullBlocking": "No" }
+  ],
+  "batchDispositions": [
+    { "form": "PdsDispositionMaster", "Code": "QCHOLD", "Status": "Unavailable", "Description": "Held by quality, not for use", "Blocks": "sales and production reservation, picking and shipping" },
+    { "form": "PdsDispositionMaster", "Code": "QCPASS", "Status": "Available", "Description": "Tested and released" }
+  ],
+  "testGroups": [
+    { "dataAreaId": "SCI", "QualityTestGroupId": "CREAM-IN", "Description": "Cream powder at the loading door", "ItemSamplingId": "FOOD-LOT", "AcceptableQualityLevelPercentage": 100, "PassedQualityOrderBatchDispositionCode": "QCPASS", "FailedQualityOrderBatchDispositionCode": "QCHOLD", "IsBatchDispositionStatusDefaultedWithTestMeasurement": "Yes" },
+    { "dataAreaId": "SCI", "QualityTestGroupId": "TRUFFLE-FG", "Description": "Midnight truffle batch release", "ItemSamplingId": "FOOD-LOT", "AcceptableQualityLevelPercentage": 100, "PassedQualityOrderBatchDispositionCode": "QCPASS", "FailedQualityOrderBatchDispositionCode": "QCHOLD", "IsBatchDispositionStatusDefaultedWithTestMeasurement": "Yes" },
+    { "dataAreaId": "SCI", "QualityTestGroupId": "TOY-FIN", "Description": "Finished toy safety and finish", "ItemSamplingId": "TOY-UNIT", "AcceptableQualityLevelPercentage": 100 }
+  ],
+  "testGroupLines": [
+    { "group": "CREAM-IN", "seq": 1, "test": "MOISTURE", "standard": 3.0, "min": 0.5, "max": 4.0 },
+    { "group": "CREAM-IN", "seq": 2, "test": "FLAVOUR", "variable": "FLAVOUR", "defaultOutcome": "On profile" },
+    { "group": "TRUFFLE-FG", "seq": 1, "test": "COCOASOLID", "standard": 62, "min": 55, "max": 70 },
+    { "group": "TRUFFLE-FG", "seq": 2, "test": "FLAVOUR", "variable": "FLAVOUR", "defaultOutcome": "On profile" },
+    { "group": "TOY-FIN", "seq": 1, "test": "FINISH", "variable": "FINISH", "defaultOutcome": "Smooth" },
+    { "group": "TOY-FIN", "seq": 2, "test": "SMALLPART", "variable": "SMALLPART", "defaultOutcome": "Secure" }
+  ],
+  "associations": [
+    { "form": "InventTestAssociationTable", "referenceType": "Purchase", "item": "CREAM-POWDER", "event": "Product receipt", "execution": "After", "testGroup": "CREAM-IN" },
+    { "form": "InventTestAssociationTable", "referenceType": "Production", "item": "MIDNIGHT-TRUFFLE", "event": "Report as finished", "execution": "After", "testGroup": "TRUFFLE-FG" },
+    { "form": "InventTestAssociationTable", "referenceType": "Production", "item": "NORTHSTAR-HORSE", "event": "Report as finished", "execution": "After", "testGroup": "TOY-FIN" }
+  ],
+  "problemTypes": [
+    { "form": "InventProblemType", "ProblemTypeId": "MOISTURE", "Description": "Moisture above specification", "NonConformanceTypes": ["Vendor"] }
+  ]
+}

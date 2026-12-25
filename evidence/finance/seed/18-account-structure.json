@@ -1,0 +1,39 @@
+{
+  "entitySet": "AccountStructures + Configure account structures form",
+  "company": "SCI",
+  "note": "One structure. Balance sheet accounts accept item and party default dimensions; revenue and cost need a business unit; operating expense needs both.",
+  "count": 1,
+  "records": [
+    {
+      "AccountStructureName": "SCI Operating",
+      "Description": "SCI account structure",
+      "Segments": [
+        "MainAccount",
+        "BusinessUnit",
+        "CostCenter"
+      ],
+      "Rules": [
+        {
+          "MainAccount": "100000..399999",
+          "BusinessUnit": "any or blank",
+          "CostCenter": "any or blank"
+        },
+        {
+          "MainAccount": "400000..599999",
+          "BusinessUnit": "required",
+          "CostCenter": "any or blank"
+        },
+        {
+          "MainAccount": "600000..699999",
+          "BusinessUnit": "required",
+          "CostCenter": "required"
+        },
+        {
+          "MainAccount": "700000..899999",
+          "BusinessUnit": "any or blank",
+          "CostCenter": "any or blank"
+        }
+      ]
+    }
+  ]
+}

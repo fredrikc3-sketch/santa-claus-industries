@@ -1,0 +1,43 @@
+{
+  "entitySet": "PaymentTerms",
+  "company": "SCI",
+  "note": "Shared by customers and suppliers in SCI.",
+  "count": 5,
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "Name": "Net10",
+      "Description": "Due 10 days after invoice",
+      "NumberOfDays": 10,
+      "PaymentMethodType": "Net"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "Net30",
+      "Description": "Due 30 days after invoice",
+      "NumberOfDays": 30,
+      "PaymentMethodType": "Net"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "Net45",
+      "Description": "Due 45 days after invoice",
+      "NumberOfDays": 45,
+      "PaymentMethodType": "Net"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "Net60",
+      "Description": "Due 60 days for chain agreements",
+      "NumberOfDays": 60,
+      "PaymentMethodType": "Net"
+    },
+    {
+      "dataAreaId": "SCI",
+      "Name": "COD",
+      "Description": "Cash on delivery",
+      "NumberOfDays": 0,
+      "PaymentMethodType": "COD"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "entity": "OrganizationHierarchyTypes + OrganizationHierarchiesV2",
+  "why": "Two views of the same village: who reports into which department, and which business line each unit belongs to. SCI-LE means the SCI legal entity party.",
+  "records": [
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "100",
+      "Parent": "SCI-LE",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "110",
+      "Parent": "100",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "120",
+      "Parent": "110",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "400",
+      "Parent": "110",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "500",
+      "Parent": "110",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "200",
+      "Parent": "100",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "210",
+      "Parent": "200",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "220",
+      "Parent": "200",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "510",
+      "Parent": "200",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "300",
+      "Parent": "100",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "310",
+      "Parent": "300",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "320",
+      "Parent": "300",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa departments",
+      "Child": "130",
+      "Parent": "100",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa business lines",
+      "Child": "SCI",
+      "Parent": "SCI-LE",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa business lines",
+      "Child": "SCT",
+      "Parent": "SCI-LE",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa business lines",
+      "Child": "SCC",
+      "Parent": "SCI-LE",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa business lines",
+      "Child": "SCL",
+      "Parent": "SCI-LE",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa business lines",
+      "Child": "SCS",
+      "Parent": "SCI-LE",
+      "ValidFrom": "2025-01-01"
+    },
+    {
+      "HierarchyType": "Santa business lines",
+      "Child": "SCR",
+      "Parent": "SCI-LE",
+      "ValidFrom": "2025-01-01"
+    }
+  ],
+  "hierarchyTypes": [
+    "Santa departments",
+    "Santa business lines"
+  ],
+  "relationshipType": "OUParentChild"
+}

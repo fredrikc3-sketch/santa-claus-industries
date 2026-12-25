@@ -1,0 +1,12 @@
+{
+  "source": "General ledger > Inquiries and reports > Voucher transactions, date 2026-12-25 (seed/verify_vouchers.py)",
+  "records": [
+    {"step": "Truffle batch costing", "voucher": "94000002", "lines": [["140400-SCC", "Finished confectionery, actual cost", 763.90], ["140400-SCC", "Estimated receipt of 640.00 reversed", -640.00]]},
+    {"step": "Horse order costing", "voucher": "94000003", "lines": [["140300-SCT", "Finished toys at standard", 186.24], ["510800-SCT", "Production substitution variance", 138.48], ["145100-SCT", "WIP materials cleared", -324.72], ["501100-SCT", "Machine cost absorbed", -108.00]]},
+    {"step": "Sales invoice 36000001", "voucher": "62000001", "lines": [["130100", "Trade receivables", 1068.00], ["400100-SCT", "Toy sales", -1068.00], ["500100-SCT", "Cost of toys sold", 186.24]]},
+    {"step": "Sales invoice 36000003 with village tax", "voucher": "62000003", "lines": [["130100", "Trade receivables", 300.30], ["210100-SCT", "Sales tax payable 5 percent", -14.30], ["400100-SCT", "Toy sales", -286.00]]},
+    {"step": "Sales invoice 36000004 in AUD", "voucher": "62000004", "lines": [["130100", "Trade receivables AUD 950.00", 632.42], ["400200-SCC", "Confectionery sales", -632.42], ["500200-SCC", "Cost of confectionery sold", 45.45]]},
+    {"step": "Customer receipt", "voucher": "44000003", "lines": [["110100", "Operating bank USD", 1068.00], ["130100", "Trade receivables", -1068.00]]},
+    {"step": "Supplier payment", "voucher": "43000003", "lines": [["200100", "Trade payables", 1240.00], ["110100", "Operating bank USD", -1240.00]]}
+  ]
+}

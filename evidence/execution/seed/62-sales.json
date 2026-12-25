@@ -1,0 +1,13 @@
+{
+  "why": "Sales for the toy trade, a grocery chain, the village families, an export supermarket chain and one open order and quotation for January.",
+  "priceTree": {"entity": "PricingTrees", "Name": "VILLAGEPRICE", "Description": "Village list prices", "IsSingleTree": "Yes", "EnableMandatoryCheck": "No", "Status": "Enabled"},
+  "records": [
+    {"order": "300001", "customer": "100001 Winter Market Group", "reference": "WMG-PO-5521", "requested": "2026-12-25", "currency": "USD", "lines": [["NORTHSTAR-HORSE Red", 12, "ea", 89.0]], "invoice": "36000001", "amount": 1068.0, "paid": true},
+    {"order": "300002", "customer": "100003 Harbor Hearth Grocers", "reference": "HHG-1226-TRF", "requested": "2026-12-26", "currency": "USD", "lines": [["MIDNIGHT-TRUFFLE batch TR-261225", 60, "box", 24.5]], "invoice": "36000002", "amount": 1470.0, "paid": false},
+    {"order": "300003", "customer": "100010 North Pole Village Families", "reference": "VILLAGE-HALL-1225", "requested": "2026-12-25", "currency": "USD", "lines": [["CONSTELLATION-PUZZLE", 4, "ea", 32.0], ["NORTHSTAR-HORSE Blue", 2, "ea", 79.0]], "invoice": "36000003", "amount": 300.3, "tax": 14.3, "paid": true},
+    {"order": "300004", "customer": "100004 Southern Lantern Markets", "reference": "SLM-7741", "requested": "2026-12-29", "currency": "AUD", "lines": [["MIDNIGHT-TRUFFLE batch TR-261225", 25, "box", 38.0]], "invoice": "36000004", "amount": 950.0, "paid": false},
+    {"order": "300005", "customer": "100005 Blue Fjord Foods", "reference": "BFF-W02-TOY", "requested": "2027-01-05", "currency": "NOK", "lines": [["NORTHSTAR-HORSE Red", 6, "ea", 920.0]], "status": "Confirmed, open for January"}
+  ],
+  "quotation": {"entity": "SalesQuotationHeadersV2", "number": "315002", "customer": "100009 Holly and Thames Grocers", "currency": "GBP", "requested": "2027-01-12", "SkipOpportunityCreationPrompt": "Yes", "line": {"ItemNumber": "MIDNIGHT-TRUFFLE", "RequestedSalesQuantity": 40, "SalesPrice": 21.0}},
+  "packingSlips": ["350001", "350002", "350003", "350004"]
+}

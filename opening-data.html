@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Offline business master-data and opening-process design for Santa Claus Industries.">
+  <title>Business data and opening design | Santa Claus Industries</title>
+  <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+  <header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a> <a href="story.html">Story</a> <a href="videos.html">Videos</a></header>
+  <main class="wrap">
+    <div class="eyebrow">Offline preparation · Business data design</div>
+    <h1>A connected opening plan</h1>
+    <p class="lead">A proposed dependency-ordered set of company, product, party, warehouse and opening-process relationships. It is designed to be reconciled to the real enterprise before any import.</p>
+    <div class="notice"><strong>Truth boundary:</strong> the current D365 company is <code>ZVUS</code>; the synthetic <code>SCI</code> model is a separately selected design, not existing ERP data. The offline file contains no imported Santa records or D365 screenshots. Planned quantities and rates remain assumptions. The selected model is a working design, not an approval gate.</div>
+    <a class="download" href="opening-data-plan.json">Open the machine-readable plan</a>
+
+    <h2>What this model proposes</h2>
+    <div class="grid">
+      <article class="card"><h3>One company, five reporting units</h3><p>SCI is the single synthetic legal entity. SCI, SCT, SCC, SCL and SCS are BusinessUnit dimension values for corporate, toy, confectionery, logistics and consulting activity. USD and the calendar-year fiscal basis are assumptions, not configured ledger records.</p></article>
+      <article class="card"><h3>One linked operating set</h3><p>Two sites, four warehouses, eleven products, six suppliers, three commercial customers, supplier-item candidates, customer assortments and three production structures are joined by stable design keys.</p></article>
+      <article class="card"><h3>Cutover values stay provisional</h3><p>Planning rates make the arithmetic testable. Actual opening inventory quantities and values must come from source records and reconcile to the target subledger and ledger before posting.</p></article>
+    </div>
+
+    <h2>Dependency order</h2>
+    <div class="scroll"><table><thead><tr><th>Order</th><th>Foundation</th><th>Why it comes here</th><th>Import approach</th></tr></thead><tbody>
+      <tr><td>0</td><td>Identity, baseline, permissions and entity metadata</td><td>Establish which environment and which supported fields/entities actually exist.</td><td>Read-only discovery has begun; complete the company inventory and confirm business scope before any load.</td></tr>
+      <tr><td>1</td><td>SCI legal entity and organization dimensions</td><td>SCI now exists. BusinessUnit and CostCenter values are prerequisites for company-scoped ledgers, products, sites, parties and balances.</td><td>Create and verify the SCI entity first (complete); then add BusinessUnit and CostCenter values before company-scoped records.</td></tr>
+      <tr><td>2</td><td>Ledger, currencies, fiscal periods, accounts, dimensions, units, number sequences</td><td>These foundations are configured within the confirmed company model before financial postings.</td><td>Supported Data Management Framework entities, ordered by target metadata.</td></tr>
+      <tr><td>3</td><td>Sites, warehouses, storage and tracking dimensions</td><td>Products and inventory balances need valid physical dimensions.</td><td>Load parent sites first; confirm whether warehouse and location features are available.</td></tr>
+      <tr><td>4</td><td>Global parties, customer and supplier accounts</td><td>Commercial account records depend on shared party and address setup.</td><td>Use supported party/account entities; verify address, tax and payment facts separately.</td></tr>
+      <tr><td>5</td><td>Units, product masters and released products</td><td>Inventory, demand and production structures depend on valid entity-specific products.</td><td>Load units and products before entity releases and item dimensions.</td></tr>
+      <tr><td>6</td><td>Supplier-item and customer-item relationships</td><td>Commercial relationships depend on both accounts and products.</td><td>Terms and qualification are intentionally unresolved; no procurement transactions here.</td></tr>
+      <tr><td>7</td><td>Resources, routes, BOMs and formula versions</td><td>Production requirements depend on sites, products and manufacturing policy.</td><td>Confirm supported version, active-date and import entities before load.</td></tr>
+      <tr><td>8</td><td>Opening inventory and ledger balances</td><td>Only reconciled source balances should become opening postings.</td><td>Use the target's supported journal/opening mechanism; never write tables directly.</td></tr>
+      <tr><td>9</td><td>Operational orders</td><td>Orders rely on all required masters, configurations and opening balances.</td><td>Generate references from verified number sequences and create through supported processes.</td></tr>
+    </tbody></table></div>
+    <p class="small">Data packages and published data entities are the preferred bulk-import route, subject to target metadata and permissions. Excel add-in or OData is suitable only for operations supported by the published entity. The exact entity names, field requirements and availability are deliberately not guessed.</p>
+
+    <h2>Connected records</h2>
+    <div class="scroll"><table><thead><tr><th>Company</th><th>Site and stores</th><th>Products and production</th><th>Commercial relationships</th></tr></thead><tbody>
+      <tr><td>SCI legal entity<br><span class="small">BusinessUnit SCT · Toy Manufacturing</span></td><td>NORTH · Northern Toy Workshop<br>WOODROOM · Toy Materials<br>TOY-FINISHED · Finished Toys</td><td>NORTHSTAR-HORSE and CONSTELLATION-PUZZLE<br>HORSE-BOM and PUZZLE-BOM</td><td>CEDAR-RIDGE, AURORA-COLOUR, NORDIC-FIBER, NORTH-COAST-PACK<br>WINTER-MARKET and NORTHSTAR-COOP</td></tr>
+      <tr><td>SCI legal entity<br><span class="small">BusinessUnit SCC · Confectionery</span></td><td>SWEET · Confectionery Hall<br>INGREDIENTS · Food Ingredients<br>SWEET-FINISHED · Finished Confectionery</td><td>MIDNIGHT-TRUFFLE<br>TRUFFLE-FORMULA · 100 kg output from 100 kg of listed ingredients</td><td>ALPINE-INGREDIENTS, MEADOW-CREAMERY<br>HARBOR-HEARTH</td></tr>
+    </tbody></table></div>
+
+    <h2>Opening values and flow checks</h2>
+    <div class="scroll"><table><thead><tr><th>Entity</th><th>Proposed stock value</th><th>Planning ledger bridge</th><th>Expected post-plan balances</th></tr></thead><tbody>
+      <tr><td>SCT</td><td>USD 4,034.50</td><td>Inventory-control debit USD 4,034.50 = opening-clearing credit USD 4,034.50</td><td>35 horse + 60 made − 80 sold = 15 ea; 20 puzzles + 30 made − 35 sold = 15 ea</td></tr>
+      <tr><td>SCC</td><td>USD 1,766.50</td><td>Inventory-control debit USD 1,766.50 = opening-clearing credit USD 1,766.50</td><td>45 kg truffles + 50 kg made − 80 kg sold = 15 kg</td></tr>
+      <tr><td>Total</td><td><strong>USD 5,801.00</strong></td><td>Planning debit and credit both USD 5,801.00</td><td>Inventory values are arithmetic placeholders, not source or ERP balances.</td></tr>
+    </tbody></table></div>
+    <p class="small">The material-only order plan consumes an assumed USD 927.60: horse USD 406.80, puzzle USD 235.80, truffle USD 285.00. It excludes labor, overhead, yield loss, variances, taxes and posting policy. The formula mass-balance check is 55 kg cocoa + 20 kg sugar + 25 kg cream = 100 kg output.</p>
+
+    <h2>Controls before any future import</h2>
+    <ul>
+      <li>The Day Zero evidence package records identity, feature/configuration data and unverified version or browser items. Verify target identity in the native browser before a Playwright screenshot; use registered APIs for configuration work.</li>
+      <li>Recalculate all dates from the agreed cutover date; the current proposal uses 24 December 2026 as its planning reference and 1 January 2027 as an eight-day offset.</li>
+      <li>Replace planning quantities, lot identifiers and unit values with source evidence; reconcile inventory by company, item, dimensions and valuation to the ledger control accounts.</li>
+      <li>Validate unique keys, parent links, company ownership, units, BOM/formula quantities, demand coverage and package-job errors before posting.</li>
+      <li>Keep supplier master relationships as planning only. This package contains no requisitions, purchase orders, agreements, invoices or payments and does not touch the separate Source to Pay workstream.</li>
+    </ul>
+    <div class="notice"><strong>Scope limit:</strong> this is an offline synthetic design, not an ERP implementation. The observed target has existing ZVUS and dat legal-entity records and a ZVUS ledger. SCI is the selected one-company model. Product prices, opening quantities, taxes, item dimensions, costing, lots and posted balances remain unconfigured; the file preserves planning assumptions and reconciliation expressions.</div>
+    <p><a href="day-zero-baseline.html">Day Zero baseline and design record</a> · <a href="https://learn.microsoft.com/dynamics365/fin-ops-core/dev-itpro/data-entities/data-entities-data-packages">Microsoft Learn: data entities and data packages</a> · <a href="baseline.html">Environment baseline</a> · <a href="implementation.html">Implementation state</a></p>
+  </main>
+  <footer class="footer"><div class="wrap">Santa Claus Industries · Proposed offline design · <a href="index.html">Website home</a></div></footer>
+</body>
+</html>

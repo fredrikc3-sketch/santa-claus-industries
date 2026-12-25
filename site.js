@@ -36,6 +36,17 @@ const NAV = [
   { group: 'Behind the scenes', items: [
     { href: 'processes.html', label: 'Processes', note: 'How the work connects' },
     { href: 'roadmap.html', label: 'Roadmap', note: 'The build, phase by phase' },
+    { href: 'architecture.html', label: 'Architecture', note: 'The shape of the solution' },
+    { href: 'baseline.html', label: 'Environment baseline', note: 'Where the build starts' },
+    { href: 'day-zero-baseline.html', label: 'Day Zero', note: 'The first assessment' },
+    { href: 'implementation.html', label: 'Implementation', note: 'Progress and evidence' },
+    { href: 'finance-foundation.html', label: 'Finance foundation', note: 'Ledger, accounts and dimensions' },
+    { href: 'organization-and-products.html', label: 'Organization and products', note: 'Crew, tax, items and sites' },
+    { href: 'stock-and-production.html', label: 'Stock and production', note: 'Partners, stock and recipes' },
+    { href: 'production-and-sales.html', label: 'Production and sales', note: 'Orders, invoices and cash' },
+    { href: 'quality.html', label: 'Quality', note: 'Tests, holds and release' },
+    { href: 'finance-build-log.html', label: 'Build log', note: 'Step by step, repeatable' },
+    { href: 'opening-data.html', label: 'Opening data', note: 'The connected opening plan' }
   ] }
 ];
 const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
@@ -74,7 +85,7 @@ function buildShell() {
     const f = document.createElement('footer'); f.className = 'site-footer'; f.setAttribute('data-site-footer', '');
     const links = NAV.filter(n => !n.group).map(n => `<li><a href="${n.href}">${n.label}</a></li>`).join('');
     const back = NAV.find(n => n.group).items.map(n => `<li><a href="${n.href}">${n.label}</a></li>`).join('');
-    f.innerHTML = `<div class="wrap"><div class="foot-grid"><div><div class="foot-brand">Santa Claus Industries</div><p class="foot-note">A story world for exploring Dynamics 365 Finance and Operations through one worldwide business.</p></div><div><h4>Explore</h4><ul>${links}<li><a href="index.html">Home</a></li></ul></div><div><h4>Behind the scenes</h4><ul class="foot-cols">${back}</ul></div></div><p class="foot-bottom">Santa Claus Industries. Made with wonder.</p></div>`;
+    f.innerHTML = `<div class="wrap"><div class="foot-grid"><div><div class="foot-brand">Santa Claus Industries</div><p class="foot-note">A story world for exploring Dynamics 365 Finance and Operations through one worldwide business. The pages under Behind the scenes record how it is being built.</p></div><div><h4>Explore</h4><ul>${links}<li><a href="index.html">Home</a></li></ul></div><div><h4>Behind the scenes</h4><ul class="foot-cols">${back}</ul></div></div><p class="foot-bottom">Santa Claus Industries. Made with wonder.</p></div>`;
     document.body.appendChild(f);
   }
   const bar = hdr; const onS = () => { S.scrollY = scrollY; bar.classList.toggle('solid', scrollY > 24); };

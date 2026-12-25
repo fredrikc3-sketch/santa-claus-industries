@@ -1,0 +1,230 @@
+{
+  "entity": "ProductsV2",
+  "why": "The story's first stars (horse, puzzle, truffle, music box) plus everything their recipes and packaging need. Product number equals item number.",
+  "records": [
+    {
+      "ProductNumber": "BIRCH-BLOCK",
+      "ProductName": "Turned birch body blank",
+      "ProductSearchName": "BIRCH-BLOCK",
+      "ProductDescription": "Turned birch body blank",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "MAPLE-PANEL",
+      "ProductName": "Maple puzzle panel",
+      "ProductSearchName": "MAPLE-PANEL",
+      "ProductDescription": "Maple puzzle panel",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "BRASS-BELL",
+      "ProductName": "Brass sleigh bell, plated by a partner smith",
+      "ProductSearchName": "BRASS-BELL",
+      "ProductDescription": "Brass sleigh bell, plated by a partner smith",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "MUSIC-MOVEMENT",
+      "ProductName": "Clockwork music movement",
+      "ProductSearchName": "MUSIC-MOVEMENT",
+      "ProductDescription": "Clockwork music movement",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "RED-PAINT",
+      "ProductName": "Water-based red finish",
+      "ProductSearchName": "RED-PAINT",
+      "ProductDescription": "Water-based red finish",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "BLUE-PAINT",
+      "ProductName": "Water-based blue finish",
+      "ProductSearchName": "BLUE-PAINT",
+      "ProductDescription": "Water-based blue finish",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "COTTON-FILL",
+      "ProductName": "Natural cotton fill",
+      "ProductSearchName": "COTTON-FILL",
+      "ProductDescription": "Natural cotton fill",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "GIFT-BOX",
+      "ProductName": "Retail gift carton",
+      "ProductSearchName": "GIFT-BOX",
+      "ProductDescription": "Retail gift carton",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "WRAP-PAPER",
+      "ProductName": "Printed wrapping paper",
+      "ProductSearchName": "WRAP-PAPER",
+      "ProductDescription": "Printed wrapping paper",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "RIBBON",
+      "ProductName": "Red satin ribbon",
+      "ProductSearchName": "RIBBON",
+      "ProductDescription": "Red satin ribbon",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "SLEIGH-RUNNER",
+      "ProductName": "Sleigh runner, steel shod",
+      "ProductSearchName": "SLEIGH-RUNNER",
+      "ProductDescription": "Sleigh runner, steel shod",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "COCOA-LIQUOR",
+      "ProductName": "Cocoa liquor",
+      "ProductSearchName": "COCOA-LIQUOR",
+      "ProductDescription": "Cocoa liquor",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "BATCH"
+    },
+    {
+      "ProductNumber": "CANE-SUGAR",
+      "ProductName": "Cane sugar",
+      "ProductSearchName": "CANE-SUGAR",
+      "ProductDescription": "Cane sugar",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "BATCH"
+    },
+    {
+      "ProductNumber": "CREAM-POWDER",
+      "ProductName": "Cream powder",
+      "ProductSearchName": "CREAM-POWDER",
+      "ProductDescription": "Cream powder",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "BATCH"
+    },
+    {
+      "ProductNumber": "COCOA-SHELLS",
+      "ProductName": "Cocoa shells, stable bedding by-product",
+      "ProductSearchName": "COCOA-SHELLS",
+      "ProductDescription": "Cocoa shells, stable bedding by-product",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "ROCKER",
+      "ProductName": "Curved rocker pair, sub-assembly",
+      "ProductSearchName": "ROCKER",
+      "ProductDescription": "Curved rocker pair, sub-assembly",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "NORTHSTAR-HORSE",
+      "ProductName": "Northstar rocking horse",
+      "ProductSearchName": "NORTHSTAR-HORSE",
+      "ProductDescription": "Northstar rocking horse",
+      "ProductType": "Item",
+      "ProductSubType": "ProductMaster",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE",
+      "ProductDimensionGroupName": "COLOR",
+      "VariantConfigurationTechnology": "PredefinedVariants"
+    },
+    {
+      "ProductNumber": "CONSTELLATION-PUZZLE",
+      "ProductName": "Constellation maple puzzle",
+      "ProductSearchName": "CONSTELLATION-PUZZLE",
+      "ProductDescription": "Constellation maple puzzle",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "NONE"
+    },
+    {
+      "ProductNumber": "CAROL-MUSIC-BOX",
+      "ProductName": "Carol music box",
+      "ProductSearchName": "CAROL-MUSIC-BOX",
+      "ProductDescription": "Carol music box",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "SERIAL"
+    },
+    {
+      "ProductNumber": "MIDNIGHT-TRUFFLE",
+      "ProductName": "Midnight Truffle, dark cocoa assortment",
+      "ProductSearchName": "MIDNIGHT-TRUFFLE",
+      "ProductDescription": "Midnight Truffle, dark cocoa assortment",
+      "ProductType": "Item",
+      "ProductSubType": "Product",
+      "StorageDimensionGroupName": "SITEWH",
+      "TrackingDimensionGroupName": "BATCH"
+    }
+  ],
+  "planningUnitValueUSD": {
+    "BIRCH-BLOCK": 4.0,
+    "MAPLE-PANEL": 5.5,
+    "BRASS-BELL": 1.2,
+    "MUSIC-MOVEMENT": 6.5,
+    "RED-PAINT": 12.0,
+    "BLUE-PAINT": 12.0,
+    "COTTON-FILL": 9.0,
+    "GIFT-BOX": 2.0,
+    "WRAP-PAPER": 0.4,
+    "RIBBON": 0.25,
+    "SLEIGH-RUNNER": 85.0,
+    "COCOA-LIQUOR": 8.0,
+    "CANE-SUGAR": 1.5,
+    "CREAM-POWDER": 4.0,
+    "COCOA-SHELLS": 0.1,
+    "ROCKER": 2.4,
+    "NORTHSTAR-HORSE": 6.78,
+    "CONSTELLATION-PUZZLE": 7.86,
+    "CAROL-MUSIC-BOX": 14.5,
+    "MIDNIGHT-TRUFFLE": 5.7
+  }
+}

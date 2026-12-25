@@ -1,0 +1,18 @@
+{
+  "entitySet": "DimensionAttributes",
+  "company": "SCI",
+  "note": "Global custom-list dimensions, additive. Zava's Department dimension is untouched.",
+  "count": 2,
+  "records": [
+    {
+      "DimensionName": "BusinessUnit",
+      "UseValuesFrom": "< Custom dimension >",
+      "ReportColumnName": "BU"
+    },
+    {
+      "DimensionName": "CostCenter",
+      "UseValuesFrom": "< Custom dimension >",
+      "ReportColumnName": "CC"
+    }
+  ]
+}

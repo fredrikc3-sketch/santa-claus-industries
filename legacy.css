@@ -1,0 +1,63 @@
+/* Legacy content styles: lets the evidence pages kept by the other session sit on the shared design system.
+   It only maps their existing class names. It never changes their text or markup. */
+
+body:not([data-page]) main.wrap,
+body[data-page="legacy"] main.wrap{
+  width:min(1120px,calc(100% - 48px));
+  margin:calc(var(--hdr) + clamp(28px,4vw,56px)) auto 0;
+  padding:clamp(22px,3.4vw,48px);
+  background:var(--paper);color:var(--paper-ink);
+  border-radius:var(--r);box-shadow:0 22px 60px rgba(2,4,30,.4);
+  font-size:1.02rem;line-height:1.65;
+}
+main.wrap h1,main.wrap h2,main.wrap h3{font-family:var(--display);font-weight:700;letter-spacing:-.015em;line-height:1.12;color:var(--paper-ink)}
+main.wrap h1{font-size:clamp(2rem,4.4vw,3.4rem);margin:10px 0 18px}
+main.wrap h2{font-size:clamp(1.5rem,2.6vw,2rem);margin:44px 0 12px}
+main.wrap h3{font-size:1.15rem;margin:0 0 8px}
+/* page headers and paper blocks used inside the reading panel */
+main.wrap .page-hero{padding:0 0 12px}
+main.wrap .page-hero h1{font-size:clamp(2rem,4.4vw,3.4rem);text-shadow:none}
+main.wrap .paper>h2:first-child{margin-top:0}
+main.wrap p,main.wrap li,main.wrap td,main.wrap th{color:var(--paper-soft)}
+main.wrap strong{color:var(--paper-ink)}
+main.wrap a{color:var(--paper-link);text-underline-offset:3px}
+main.wrap a:hover{color:#123c8a}
+main.wrap code{background:#ece6d4;color:#3a2a10;padding:2px 6px;border-radius:5px;font:500 .9em Consolas,"Cascadia Mono",monospace;overflow-wrap:anywhere}
+main.wrap ul,main.wrap ol{padding-left:1.3em}
+main.wrap li{margin:.3em 0}
+.tag,.eyebrow{color:#b3341f;text-transform:uppercase;letter-spacing:.16em;font-weight:800;font-size:.76rem;margin:0}
+.lead{font-size:1.15rem;max-width:72ch;color:var(--paper-soft)}
+.small{color:#5c6590;font-size:.9rem}
+
+/* callouts and tiles */
+main.wrap .notice{background:#fff3d6;border-left:5px solid var(--gold2);border-radius:0 12px 12px 0;padding:16px 20px;margin:20px 0;color:var(--paper-soft)}
+main.wrap .notice strong{color:#8f2a17}
+main.wrap .panel,main.wrap .card,main.wrap .layer{background:#fff;border:1px solid var(--paper-line);border-radius:14px;padding:18px 22px;margin-top:16px;box-shadow:none;text-decoration:none;display:block;transform:none}
+main.wrap a.card:hover{transform:none;border-color:var(--paper-line);background:#fff}
+main.wrap .layer{border-left:5px solid #b3341f;border-radius:0 14px 14px 0}
+main.wrap .layer strong{display:inline-block;width:210px;max-width:100%;vertical-align:top}
+main.wrap .layers{display:grid;gap:12px;margin:28px 0}
+main.wrap .cards,main.wrap .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0}
+main.wrap .cards .card,main.wrap .grid .card{margin-top:0}
+main.wrap .card h2,main.wrap .card h3{margin:0 0 8px;font-size:1.1rem}
+main.wrap .card p{margin:0;color:var(--paper-soft)}
+.status{display:inline-block;padding:4px 10px;border:1px solid #cfc7b0;border-radius:999px;font-size:.76rem;font-weight:700;background:#f5f0e2;color:#5a4a1c}
+main.wrap .download{display:inline-block;background:var(--bg1);color:#fff;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;margin:8px 0 20px}
+main.wrap .download:hover{background:#1c2a8a;color:#fff}
+
+/* tables */
+main.wrap .scroll,main.wrap .table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--paper-line);border-radius:12px;margin:16px 0}
+main.wrap table{width:100%;border-collapse:collapse;min-width:640px}
+main.wrap th,main.wrap td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid #ece6d6}
+main.wrap th{background:#f3eedd;color:var(--paper-ink);font-size:.86rem}
+main.wrap tr:last-child td{border-bottom:0}
+
+/* the shared footer replaces each page's own footer */
+body:not([data-page]) footer.footer,body[data-page="legacy"] footer.footer{display:none}
+
+@media (max-width:900px){main.wrap .cards,main.wrap .grid{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){
+  body:not([data-page]) main.wrap,body[data-page="legacy"] main.wrap{width:calc(100% - 24px);padding:20px 16px;margin-top:calc(var(--hdr) + 16px)}
+  main.wrap .cards,main.wrap .grid{grid-template-columns:1fr}
+  main.wrap .layer strong{display:block;width:auto}
+}

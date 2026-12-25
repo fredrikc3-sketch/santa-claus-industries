@@ -1,0 +1,307 @@
+{
+  "entity": "form InventItemGroup (posting grids), filled by seed/inventory_posting.py",
+  "why": "Each item group posts stock to its own balance sheet account, so the trial balance shows raw materials, components, toys, sweets, packaging and spares separately. Delivery and receipt use interim accounts (140900 shipped not invoiced, 140800 received not invoiced, 200200 goods receipt accrual). Production moves cost through 145100 work in process and variances to 5105xx-5108xx.",
+  "records": [
+    {
+      "ItemGroupId": "RAWMAT",
+      "accounts": {
+        "Sales order": {
+          "Cost of units, delivered": "140100",
+          "Cost of goods sold, delivered": "140900",
+          "Cost of units, invoiced": "140100",
+          "Cost of goods sold, invoiced": "500200",
+          "Revenue": "400200",
+          "Discount": "410100",
+          "Sales return": "410200"
+        },
+        "Purchase order": {
+          "Cost of purchased materials received": "140100",
+          "Purchase expenditure, un-invoiced": "140800",
+          "Cost of purchased materials invoiced": "140100",
+          "Purchase expenditure for product": "140800",
+          "Purchase, accrual": "200200",
+          "Discount": "720100",
+          "Charge": "520100",
+          "Stock variation": "510900",
+          "Purchase price variance": "510300"
+        },
+        "Inventory": {
+          "Inventory issue": "140100",
+          "Inventory expenditure, loss": "510200",
+          "Inventory receipt": "140100",
+          "Inventory expenditure, profit": "510100",
+          "Inventory cost revaluation": "510400",
+          "Cost change variance": "510400",
+          "Rounding variance": "510900",
+          "Inter-unit payable": "140700",
+          "Inter-unit receivable": "140700"
+        },
+        "Production": {
+          "Estimated cost of materials consumed": "140100",
+          "Estimated cost of materials consumed, WIP": "145100",
+          "Estimated manufactured cost": "140100",
+          "Estimated manufactured cost, WIP": "145100",
+          "Cost of materials consumed": "140100",
+          "Cost of materials consumed, WIP": "145100",
+          "Manufactured cost": "140100",
+          "Manufactured cost, WIP": "145100",
+          "Production price variance": "510600",
+          "Production lot size variance": "510700",
+          "Production quantity variance": "510500",
+          "Production substitution variance": "510800"
+        }
+      }
+    },
+    {
+      "ItemGroupId": "COMPONENT",
+      "accounts": {
+        "Sales order": {
+          "Cost of units, delivered": "140200",
+          "Cost of goods sold, delivered": "140900",
+          "Cost of units, invoiced": "140200",
+          "Cost of goods sold, invoiced": "500100",
+          "Revenue": "400100",
+          "Discount": "410100",
+          "Sales return": "410200"
+        },
+        "Purchase order": {
+          "Cost of purchased materials received": "140200",
+          "Purchase expenditure, un-invoiced": "140800",
+          "Cost of purchased materials invoiced": "140200",
+          "Purchase expenditure for product": "140800",
+          "Purchase, accrual": "200200",
+          "Discount": "720100",
+          "Charge": "520100",
+          "Stock variation": "510900",
+          "Purchase price variance": "510300"
+        },
+        "Inventory": {
+          "Inventory issue": "140200",
+          "Inventory expenditure, loss": "510200",
+          "Inventory receipt": "140200",
+          "Inventory expenditure, profit": "510100",
+          "Inventory cost revaluation": "510400",
+          "Cost change variance": "510400",
+          "Rounding variance": "510900",
+          "Inter-unit payable": "140700",
+          "Inter-unit receivable": "140700"
+        },
+        "Production": {
+          "Estimated cost of materials consumed": "140200",
+          "Estimated cost of materials consumed, WIP": "145100",
+          "Estimated manufactured cost": "140200",
+          "Estimated manufactured cost, WIP": "145100",
+          "Cost of materials consumed": "140200",
+          "Cost of materials consumed, WIP": "145100",
+          "Manufactured cost": "140200",
+          "Manufactured cost, WIP": "145100",
+          "Production price variance": "510600",
+          "Production lot size variance": "510700",
+          "Production quantity variance": "510500",
+          "Production substitution variance": "510800"
+        }
+      }
+    },
+    {
+      "ItemGroupId": "FINTOY",
+      "accounts": {
+        "Sales order": {
+          "Cost of units, delivered": "140300",
+          "Cost of goods sold, delivered": "140900",
+          "Cost of units, invoiced": "140300",
+          "Cost of goods sold, invoiced": "500100",
+          "Revenue": "400100",
+          "Discount": "410100",
+          "Sales return": "410200"
+        },
+        "Purchase order": {
+          "Cost of purchased materials received": "140300",
+          "Purchase expenditure, un-invoiced": "140800",
+          "Cost of purchased materials invoiced": "140300",
+          "Purchase expenditure for product": "140800",
+          "Purchase, accrual": "200200",
+          "Discount": "720100",
+          "Charge": "520100",
+          "Stock variation": "510900",
+          "Purchase price variance": "510300"
+        },
+        "Inventory": {
+          "Inventory issue": "140300",
+          "Inventory expenditure, loss": "510200",
+          "Inventory receipt": "140300",
+          "Inventory expenditure, profit": "510100",
+          "Inventory cost revaluation": "510400",
+          "Cost change variance": "510400",
+          "Rounding variance": "510900",
+          "Inter-unit payable": "140700",
+          "Inter-unit receivable": "140700"
+        },
+        "Production": {
+          "Estimated cost of materials consumed": "140300",
+          "Estimated cost of materials consumed, WIP": "145100",
+          "Estimated manufactured cost": "140300",
+          "Estimated manufactured cost, WIP": "145100",
+          "Cost of materials consumed": "140300",
+          "Cost of materials consumed, WIP": "145100",
+          "Manufactured cost": "140300",
+          "Manufactured cost, WIP": "145100",
+          "Production price variance": "510600",
+          "Production lot size variance": "510700",
+          "Production quantity variance": "510500",
+          "Production substitution variance": "510800"
+        }
+      }
+    },
+    {
+      "ItemGroupId": "SWEETS",
+      "accounts": {
+        "Sales order": {
+          "Cost of units, delivered": "140400",
+          "Cost of goods sold, delivered": "140900",
+          "Cost of units, invoiced": "140400",
+          "Cost of goods sold, invoiced": "500200",
+          "Revenue": "400200",
+          "Discount": "410100",
+          "Sales return": "410200"
+        },
+        "Purchase order": {
+          "Cost of purchased materials received": "140400",
+          "Purchase expenditure, un-invoiced": "140800",
+          "Cost of purchased materials invoiced": "140400",
+          "Purchase expenditure for product": "140800",
+          "Purchase, accrual": "200200",
+          "Discount": "720100",
+          "Charge": "520100",
+          "Stock variation": "510900",
+          "Purchase price variance": "510300"
+        },
+        "Inventory": {
+          "Inventory issue": "140400",
+          "Inventory expenditure, loss": "510200",
+          "Inventory receipt": "140400",
+          "Inventory expenditure, profit": "510100",
+          "Inventory cost revaluation": "510400",
+          "Cost change variance": "510400",
+          "Rounding variance": "510900",
+          "Inter-unit payable": "140700",
+          "Inter-unit receivable": "140700"
+        },
+        "Production": {
+          "Estimated cost of materials consumed": "140400",
+          "Estimated cost of materials consumed, WIP": "145100",
+          "Estimated manufactured cost": "140400",
+          "Estimated manufactured cost, WIP": "145100",
+          "Cost of materials consumed": "140400",
+          "Cost of materials consumed, WIP": "145100",
+          "Manufactured cost": "140400",
+          "Manufactured cost, WIP": "145100",
+          "Production price variance": "510600",
+          "Production lot size variance": "510700",
+          "Production quantity variance": "510500",
+          "Production substitution variance": "510800"
+        }
+      }
+    },
+    {
+      "ItemGroupId": "PACKAGING",
+      "accounts": {
+        "Sales order": {
+          "Cost of units, delivered": "140500",
+          "Cost of goods sold, delivered": "140900",
+          "Cost of units, invoiced": "140500",
+          "Cost of goods sold, invoiced": "500100",
+          "Revenue": "400100",
+          "Discount": "410100",
+          "Sales return": "410200"
+        },
+        "Purchase order": {
+          "Cost of purchased materials received": "140500",
+          "Purchase expenditure, un-invoiced": "140800",
+          "Cost of purchased materials invoiced": "140500",
+          "Purchase expenditure for product": "140800",
+          "Purchase, accrual": "200200",
+          "Discount": "720100",
+          "Charge": "520100",
+          "Stock variation": "510900",
+          "Purchase price variance": "510300"
+        },
+        "Inventory": {
+          "Inventory issue": "140500",
+          "Inventory expenditure, loss": "510200",
+          "Inventory receipt": "140500",
+          "Inventory expenditure, profit": "510100",
+          "Inventory cost revaluation": "510400",
+          "Cost change variance": "510400",
+          "Rounding variance": "510900",
+          "Inter-unit payable": "140700",
+          "Inter-unit receivable": "140700"
+        },
+        "Production": {
+          "Estimated cost of materials consumed": "140500",
+          "Estimated cost of materials consumed, WIP": "145100",
+          "Estimated manufactured cost": "140500",
+          "Estimated manufactured cost, WIP": "145100",
+          "Cost of materials consumed": "140500",
+          "Cost of materials consumed, WIP": "145100",
+          "Manufactured cost": "140500",
+          "Manufactured cost, WIP": "145100",
+          "Production price variance": "510600",
+          "Production lot size variance": "510700",
+          "Production quantity variance": "510500",
+          "Production substitution variance": "510800"
+        }
+      }
+    },
+    {
+      "ItemGroupId": "SPARES",
+      "accounts": {
+        "Sales order": {
+          "Cost of units, delivered": "140600",
+          "Cost of goods sold, delivered": "140900",
+          "Cost of units, invoiced": "140600",
+          "Cost of goods sold, invoiced": "500100",
+          "Revenue": "400100",
+          "Discount": "410100",
+          "Sales return": "410200"
+        },
+        "Purchase order": {
+          "Cost of purchased materials received": "140600",
+          "Purchase expenditure, un-invoiced": "140800",
+          "Cost of purchased materials invoiced": "140600",
+          "Purchase expenditure for product": "140800",
+          "Purchase, accrual": "200200",
+          "Discount": "720100",
+          "Charge": "520100",
+          "Stock variation": "510900",
+          "Purchase price variance": "510300"
+        },
+        "Inventory": {
+          "Inventory issue": "140600",
+          "Inventory expenditure, loss": "510200",
+          "Inventory receipt": "140600",
+          "Inventory expenditure, profit": "510100",
+          "Inventory cost revaluation": "510400",
+          "Cost change variance": "510400",
+          "Rounding variance": "510900",
+          "Inter-unit payable": "140700",
+          "Inter-unit receivable": "140700"
+        },
+        "Production": {
+          "Estimated cost of materials consumed": "140600",
+          "Estimated cost of materials consumed, WIP": "145100",
+          "Estimated manufactured cost": "140600",
+          "Estimated manufactured cost, WIP": "145100",
+          "Cost of materials consumed": "140600",
+          "Cost of materials consumed, WIP": "145100",
+          "Manufactured cost": "140600",
+          "Manufactured cost, WIP": "145100",
+          "Production price variance": "510600",
+          "Production lot size variance": "510700",
+          "Production quantity variance": "510500",
+          "Production substitution variance": "510800"
+        }
+      }
+    }
+  ],
+  "notes": "No data entity or API action exists for inventory posting. The Item groups form holds the grids; filling about 200 rows through MCP form calls was impractical, so a Playwright script typed the values and read them back."
+}

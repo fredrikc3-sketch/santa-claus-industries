@@ -1,0 +1,43 @@
+{
+  "entity": "Operations, OperationsResources, RouteGroup form, RouteHeaders, RouteOperationsV2, RouteOperationsProperties, RouteVersionsV2",
+  "why": "Five operations, five resources, one route group and two routes with run times. Route approval, cost categories and resource groups with calendars are the next step.",
+  "records": [
+    {
+      "route": "630001",
+      "item": "NORTHSTAR-HORSE",
+      "operations": [
+        [
+          "CUTSHAPE",
+          "WOODBENCH",
+          0.05
+        ],
+        [
+          "PAINT",
+          "PAINTBOOTH",
+          0.1
+        ],
+        [
+          "ASSEMBLE",
+          "TOYBENCH",
+          0.1
+        ]
+      ]
+    },
+    {
+      "route": "630002",
+      "item": "MIDNIGHT-TRUFFLE",
+      "operations": [
+        [
+          "COOK",
+          "KETTLE1",
+          "2 h per 100 kg"
+        ],
+        [
+          "TEMPER",
+          "TEMPERER",
+          "1.5 h per 100 kg"
+        ]
+      ]
+    }
+  ]
+}

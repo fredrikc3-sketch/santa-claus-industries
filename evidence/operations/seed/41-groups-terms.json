@@ -1,0 +1,101 @@
+{
+  "entity": "CustomerGroups, VendorGroups, DeliveryTerms, DeliveryModesV2",
+  "why": "Customer groups separate toy retailers, grocery chains, family channels and consulting clients; vendor groups separate materials, food, packaging and services. Delivery terms and modes cover road, sea and sleigh routes.",
+  "records": [],
+  "customerGroups": [
+    {
+      "dataAreaId": "SCI",
+      "CustomerGroupId": "TOYTRADE",
+      "Description": "Toy retailers and cooperatives",
+      "PaymentTermId": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "CustomerGroupId": "GROCERY",
+      "Description": "Grocery and supermarket chains",
+      "PaymentTermId": "Net45"
+    },
+    {
+      "dataAreaId": "SCI",
+      "CustomerGroupId": "FAMILY",
+      "Description": "Village and regional family channels",
+      "PaymentTermId": "COD"
+    },
+    {
+      "dataAreaId": "SCI",
+      "CustomerGroupId": "CLIENT",
+      "Description": "Little Helpers consulting clients",
+      "PaymentTermId": "Net30"
+    }
+  ],
+  "vendorGroups": [
+    {
+      "dataAreaId": "SCI",
+      "VendorGroupId": "MATERIALS",
+      "Description": "Toy materials and components",
+      "DefaultPaymentTermName": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorGroupId": "FOOD",
+      "Description": "Food ingredients",
+      "DefaultPaymentTermName": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorGroupId": "PACKAGING",
+      "Description": "Packaging and wrapping",
+      "DefaultPaymentTermName": "Net30"
+    },
+    {
+      "dataAreaId": "SCI",
+      "VendorGroupId": "SERVICES",
+      "Description": "Freight and workshop services",
+      "DefaultPaymentTermName": "Net10"
+    }
+  ],
+  "deliveryTerms": [
+    {
+      "dataAreaId": "SCI",
+      "TermsCode": "EXW",
+      "TermsDescription": "Ex works, North Pole"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TermsCode": "FCA",
+      "TermsDescription": "Free carrier"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TermsCode": "CIF",
+      "TermsDescription": "Cost, insurance and freight"
+    },
+    {
+      "dataAreaId": "SCI",
+      "TermsCode": "DAP",
+      "TermsDescription": "Delivered at place"
+    }
+  ],
+  "deliveryModes": [
+    {
+      "dataAreaId": "SCI",
+      "ModeCode": "ROAD",
+      "ModeDescription": "Road freight"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ModeCode": "SEA",
+      "ModeDescription": "Sea freight"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ModeCode": "AIR",
+      "ModeDescription": "Air freight"
+    },
+    {
+      "dataAreaId": "SCI",
+      "ModeCode": "SLEIGH",
+      "ModeDescription": "Sleigh delivery"
+    }
+  ]
+}

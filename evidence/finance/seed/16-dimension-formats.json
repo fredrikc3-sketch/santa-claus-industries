@@ -1,0 +1,20 @@
+{
+  "entitySet": "DimensionIntegrationFormats",
+  "company": "SCI",
+  "note": "No format existed before. Department is kept so Zava values still pass through entities.",
+  "count": 2,
+  "records": [
+    {
+      "DimensionFormatName": "SCI default dimension",
+      "DimensionFormatType": "DataEntityDefaultDimensionFormat",
+      "FinancialDimensionFormat": "BusinessUnit-CostCenter-Department",
+      "IsActive": "Yes"
+    },
+    {
+      "DimensionFormatName": "SCI ledger dimension",
+      "DimensionFormatType": "DataEntityLedgerDimensionFormat",
+      "FinancialDimensionFormat": "MainAccount-BusinessUnit-CostCenter-Department",
+      "IsActive": "Yes"
+    }
+  ]
+}

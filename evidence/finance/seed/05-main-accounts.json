@@ -1,0 +1,880 @@
+{
+  "entitySet": "MainAccounts",
+  "company": "SCI",
+  "note": "Six digits: 1 assets, 2 liabilities, 3 equity, 4 revenue, 5 cost of sales, 6 operating expense, 7 other, 8 income tax.",
+  "count": 119,
+  "records": [
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "110100",
+      "Name": "Operating bank USD",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "CASH",
+      "DefaultCurrency": "USD"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "110110",
+      "Name": "Operating bank EUR",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "CASH",
+      "ForeignCurrencyRevaluation": "Yes",
+      "DefaultCurrency": "EUR"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "110120",
+      "Name": "Operating bank GBP",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "CASH",
+      "ForeignCurrencyRevaluation": "Yes",
+      "DefaultCurrency": "GBP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "110130",
+      "Name": "Operating bank AUD",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "CASH",
+      "ForeignCurrencyRevaluation": "Yes",
+      "DefaultCurrency": "AUD"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "110140",
+      "Name": "Operating bank NOK",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "CASH",
+      "ForeignCurrencyRevaluation": "Yes",
+      "DefaultCurrency": "NOK"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "110900",
+      "Name": "Village petty cash",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "CASH"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "120100",
+      "Name": "Bank clearing",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "CASHEQUIV"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "130100",
+      "Name": "Trade receivables",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "AR",
+      "DoNotAllowManualEntry": "Yes",
+      "ForeignCurrencyRevaluation": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "130200",
+      "Name": "Allowance for doubtful accounts",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "AR"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "130900",
+      "Name": "Other receivables",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "OTHERCA"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140100",
+      "Name": "Inventory - raw materials",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140200",
+      "Name": "Inventory - components",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140300",
+      "Name": "Inventory - finished toys",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140400",
+      "Name": "Inventory - confectionery",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140500",
+      "Name": "Inventory - packaging",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140600",
+      "Name": "Inventory - spare parts and supplies",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140700",
+      "Name": "Goods in transit",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140800",
+      "Name": "Inventory received, not invoiced",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "140900",
+      "Name": "Inventory shipped, not invoiced",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INV",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "145100",
+      "Name": "Work in process - materials",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "WIP",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "145200",
+      "Name": "Work in process - labor and machines",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "WIP",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "145300",
+      "Name": "Work in process - indirect cost",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "WIP",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "145400",
+      "Name": "Project work in process",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "WIP",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "150100",
+      "Name": "Prepaid expenses",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "PREPAIDEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "150200",
+      "Name": "Supplier prepayments",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "OTHERCA",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "155100",
+      "Name": "Accrued project revenue",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "OTHERCA",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "160100",
+      "Name": "Workshop machinery",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "PPE"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "160200",
+      "Name": "Confectionery equipment",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "PPE"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "160300",
+      "Name": "Sleighs and transport equipment",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "PPE"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "160400",
+      "Name": "Buildings and village structures",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "PPE"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "160500",
+      "Name": "Computer equipment",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "PPE"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "160900",
+      "Name": "Accumulated depreciation",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "ACCUDEP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "161000",
+      "Name": "Construction in progress",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "PPE"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "170100",
+      "Name": "Right-of-use assets",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "OTHERASSET"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "180100",
+      "Name": "Intangible assets",
+      "MainAccountType": "Asset",
+      "MainAccountCategory": "INTANASSET"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "200100",
+      "Name": "Trade payables",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "AP",
+      "DoNotAllowManualEntry": "Yes",
+      "ForeignCurrencyRevaluation": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "200200",
+      "Name": "Goods receipt accrual",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "200300",
+      "Name": "Invoice arrival and approval clearing",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "210100",
+      "Name": "Sales tax payable",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "TAXPAY",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "210200",
+      "Name": "Use tax payable",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "TAXPAY",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "210300",
+      "Name": "Sales tax settlement",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "TAXPAY",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "210400",
+      "Name": "Value added tax payable",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "TAXPAY",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "220100",
+      "Name": "Accrued expenses",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "220200",
+      "Name": "Accrued wages",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "220300",
+      "Name": "Payroll liabilities",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "220400",
+      "Name": "Accrued customer rebates",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "230100",
+      "Name": "Customer prepayments",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "230200",
+      "Name": "Deferred revenue",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "OTHERCURLIA"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "240100",
+      "Name": "Lease liability - current",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "LEASEPAY"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "250100",
+      "Name": "Long-term loan",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "LONGTERMDEBT"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "260100",
+      "Name": "Lease liability - long term",
+      "MainAccountType": "Liability",
+      "MainAccountCategory": "LONGTERMDEBT"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "300100",
+      "Name": "Common stock",
+      "MainAccountType": "Equity",
+      "MainAccountCategory": "COMMONSTOCK"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "300200",
+      "Name": "Additional paid-in capital",
+      "MainAccountType": "Equity",
+      "MainAccountCategory": "ADDPAIDINCAPCOM"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "310100",
+      "Name": "Retained earnings",
+      "MainAccountType": "Equity",
+      "MainAccountCategory": "RETEARN"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "320100",
+      "Name": "Year-end result",
+      "MainAccountType": "Equity",
+      "MainAccountCategory": "RETEARN",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "330100",
+      "Name": "Opening balance equity",
+      "MainAccountType": "Equity",
+      "MainAccountCategory": "RETEARN"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "400100",
+      "Name": "Toy sales",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALES"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "400200",
+      "Name": "Confectionery sales",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALES"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "400300",
+      "Name": "Supermarket supply sales",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALES"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "400400",
+      "Name": "Freight and delivery revenue",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALES"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "400500",
+      "Name": "Consulting services revenue",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALES"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "400600",
+      "Name": "Project revenue",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALES"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "400700",
+      "Name": "Cocoa club subscription revenue",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALES"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "410100",
+      "Name": "Sales discounts",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALERETDIS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "410200",
+      "Name": "Sales returns and allowances",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALERETDIS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "410300",
+      "Name": "Customer rebates",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "SALERETDIS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "500100",
+      "Name": "Cost of toys sold",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "500200",
+      "Name": "Cost of confectionery sold",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "500300",
+      "Name": "Cost of supermarket supply sold",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "500400",
+      "Name": "Cost of services delivered",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "500500",
+      "Name": "Project cost",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "PROJEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "500900",
+      "Name": "Materials consumed in production",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "501000",
+      "Name": "Production labor applied",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "501100",
+      "Name": "Machine and resource cost applied",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "501200",
+      "Name": "Manufacturing overhead applied",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "502100",
+      "Name": "Subcontracted operations",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510100",
+      "Name": "Inventory gain",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510200",
+      "Name": "Inventory loss and scrap",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510300",
+      "Name": "Purchase price variance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510400",
+      "Name": "Standard cost revaluation",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510500",
+      "Name": "Production quantity variance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510600",
+      "Name": "Production price variance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510700",
+      "Name": "Production lot size variance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510800",
+      "Name": "Production substitution variance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "510900",
+      "Name": "Cost rounding and other variance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "520100",
+      "Name": "Inbound freight and landed cost",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "520200",
+      "Name": "Customs and duties",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "COGS"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "520300",
+      "Name": "Outbound freight and sleigh delivery",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "SELLEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "600100",
+      "Name": "Salaries and wages",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "SALARYEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "600200",
+      "Name": "Seasonal elf wages",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "SALARYEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "600300",
+      "Name": "Payroll taxes and benefits",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREMPEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "600400",
+      "Name": "Training and certifications",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREMPEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "600500",
+      "Name": "Reindeer care and feed",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "610100",
+      "Name": "Rent and village grounds",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "ADMINEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "610200",
+      "Name": "Energy and utilities",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "ADMINEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "610300",
+      "Name": "Repairs and maintenance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "MANUEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "610400",
+      "Name": "Insurance",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "ADMINEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "620100",
+      "Name": "Marketing and outreach",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "SELLEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "630100",
+      "Name": "Travel and lodging",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "TANDEEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "630200",
+      "Name": "Meals and entertainment",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "TANDEEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "640100",
+      "Name": "Professional fees",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "ADMINEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "640200",
+      "Name": "Software and subscriptions",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "ADMINEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "640300",
+      "Name": "Office supplies",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "ADMINEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "650100",
+      "Name": "Depreciation",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "DEPREXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "650200",
+      "Name": "Amortization",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "AMORTINTAGASSET"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "680100",
+      "Name": "Bad debt expense",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "700100",
+      "Name": "Interest expense",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "INTEXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "700200",
+      "Name": "Interest income",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "OTHERINC"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "700300",
+      "Name": "Bank charges",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "710100",
+      "Name": "Realized currency gain",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "OTHERINC"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "710200",
+      "Name": "Realized currency loss",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "710300",
+      "Name": "Unrealized currency gain",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "OTHERINC",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "710400",
+      "Name": "Unrealized currency loss",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "720100",
+      "Name": "Cash discounts received",
+      "MainAccountType": "Revenue",
+      "MainAccountCategory": "OTHERINC"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "720200",
+      "Name": "Cash discounts given",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "730100",
+      "Name": "Penny differences and rounding",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP",
+      "DoNotAllowManualEntry": "Yes"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "740100",
+      "Name": "Gain or loss on asset disposal",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "GAINLOSSASSET"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "790900",
+      "Name": "Suspense and error account",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "OTHEREXP"
+    },
+    {
+      "ChartOfAccounts": "SCI-COA",
+      "MainAccountId": "800100",
+      "Name": "Income tax expense",
+      "MainAccountType": "Expense",
+      "MainAccountCategory": "INCTAXEXP"
+    }
+  ]
+}

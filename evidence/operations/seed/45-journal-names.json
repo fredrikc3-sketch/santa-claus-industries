@@ -1,0 +1,21 @@
+{
+  "entity": "form InventJournalName",
+  "why": "Separate journal names for receipts and issues, counting and transfers; voucher series S-IJV.",
+  "records": [
+    {
+      "JournalNameId": "Movement",
+      "Description": "Stock receipts and issues",
+      "JournalType": "Movement"
+    },
+    {
+      "JournalNameId": "Counting",
+      "Description": "Cycle and month-end counts",
+      "JournalType": "Counting"
+    },
+    {
+      "JournalNameId": "Transfer",
+      "Description": "Moves between warehouses",
+      "JournalType": "Transfer"
+    }
+  ]
+}

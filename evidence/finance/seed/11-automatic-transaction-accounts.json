@@ -1,0 +1,43 @@
+{
+  "entitySet": "LedgerAutomaticTransactionAccounts",
+  "company": "SCI",
+  "note": "Accounts for automatic transactions.",
+  "count": 7,
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "PostingType": "ErrorAccount",
+      "MainAccountIdDisplayValue": "790900"
+    },
+    {
+      "dataAreaId": "SCI",
+      "PostingType": "MSTDiff",
+      "MainAccountIdDisplayValue": "730100"
+    },
+    {
+      "dataAreaId": "SCI",
+      "PostingType": "MSTDiffSecond",
+      "MainAccountIdDisplayValue": "730100"
+    },
+    {
+      "dataAreaId": "SCI",
+      "PostingType": "YearResult",
+      "MainAccountIdDisplayValue": "320100"
+    },
+    {
+      "dataAreaId": "SCI",
+      "PostingType": "VATRoundOff",
+      "MainAccountIdDisplayValue": "730100"
+    },
+    {
+      "dataAreaId": "SCI",
+      "PostingType": "SalesRoundOff",
+      "MainAccountIdDisplayValue": "730100"
+    },
+    {
+      "dataAreaId": "SCI",
+      "PostingType": "PurchaseInvoiceRoundOff",
+      "MainAccountIdDisplayValue": "730100"
+    }
+  ]
+}

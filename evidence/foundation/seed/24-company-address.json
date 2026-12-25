@@ -1,0 +1,24 @@
+{
+  "entity": "LegalEntities (update)",
+  "why": "A fictional street address in a real Alaskan town (North Pole, AK) so documents print a believable address without pointing at a real business.",
+  "records": [
+    {
+      "LegalEntityId": "SCI",
+      "AddressStreet": "1 Candy Cane Workshop Row",
+      "AddressCity": "North Pole",
+      "AddressState": "AK",
+      "AddressZipCode": "99705",
+      "AddressCountryRegionId": "USA"
+    }
+  ],
+  "prerequisite": {
+    "entity": "AddressStates",
+    "record": {
+      "CountryRegionId": "USA",
+      "State": "AK",
+      "Name": "Alaska",
+      "TimeZone": "GMTMINUS0900ALASKA"
+    }
+  },
+  "notes": "The environment had no AK state, so the first update failed; the state was added (a shared, additive record) and the update then succeeded."
+}
