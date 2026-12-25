@@ -1,0 +1,14 @@
+{
+  "description": "The sleigh as a fixed asset in SCI. Replay in order. Forms are named where no data entity was used.",
+  "DepreciationProfiles": [{"DepreciationProfileId": "SLMONTH", "Name": "Straight line, monthly", "Method": "StraightLineLifeRemaining", "PeriodFrequency": "Monthly", "DepreciationYear": "Calendar"}],
+  "book": {"form": "AssetBookTable", "id": "CURRENT", "description": "Company accounting book", "depreciationProfile": "SLMONTH", "calendar": "SCI-FISCAL"},
+  "assetGroup": {"form": "AssetGroup", "id": "SLEIGH", "name": "Sleighs and transport", "numberSequence": "S-FASSET", "book": "CURRENT", "serviceLifeYears": 10},
+  "postingProfile": {"form": "AssetPosting", "id": "FA", "Acquisition": {"account": "160300", "offset": "330100"}, "Depreciation": {"account": "160900", "offset": "650100"}},
+  "parameters": {"form": "AssetParameters", "postingProfile": "FA", "defaultBook": "CURRENT"},
+  "JournalNames": [{"Name": "FAJ", "Description": "Fixed asset journal", "Type": "Assets", "VoucherSeriesCode": "S-GJV"}],
+  "FixedAssets": [{"number": "700001", "name": "Christmas Eve sleigh", "group": "SLEIGH", "make": "North Pole Workshop", "model": "Nine-reindeer long-haul sleigh", "serial": "NPW-SL-001"}],
+  "bookDefaults": {"entity": "FixedAssetBooksV2(dataAreaId='sci',FixedAssetNumber='700001',BookId='CURRENT')", "DimensionDisplayValue": "SCL-320-", "PostingProfileId": "FA"},
+  "acquisition": {"journal": "500003", "voucher": "40000007", "date": "2026-10-01", "amount": 64000.00, "offset": "330100"},
+  "reportingCurrencyWizard": {"form": "AssetTransReportingCurrencyAmountsWizard", "exchangeRateType": "SCI", "transactionsNeedingAmounts": 0, "answer": "Yes"},
+  "depreciation": {"journal": "500004", "vouchers": ["40000010", "40000011", "40000012"], "throughDate": "2026-12-31", "perMonth": 533.33, "total": 1599.99, "offsetAccount": "650100-SCL-320-", "netBookValue": 62400.01}
+}

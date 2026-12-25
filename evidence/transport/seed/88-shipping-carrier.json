@@ -1,0 +1,5 @@
+{
+  "description": "Transportation management carrier for SCI sleigh runs.",
+  "shippingCarrier": {"form": "TMSCarrier", "CarrierCode": "REINDEER", "Name": "Reindeer Express", "Active": true},
+  "open": "Carrier services need a transportation method, and route plans need transportation modes, hubs and a rate engine. These were not set up."
+}

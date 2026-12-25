@@ -33,6 +33,7 @@ const NAV = [
   { href: 'videos.html', label: 'Videos' },
   { href: 'presentation.html', label: 'Presentation' },
   { href: 'character.html', label: 'Crew' },
+  { href: 'products.html', label: 'Products' },
   { href: 'whats-new.html', label: "What's new" },
   { group: 'Behind the scenes', items: [
     { href: 'processes.html', label: 'Processes', note: 'How the work connects' },
@@ -48,6 +49,10 @@ const NAV = [
     { href: 'quality.html', label: 'Quality', note: 'Tests, holds and release' },
     { href: 'warehouse.html', label: 'Warehouse', note: 'Put-away, picking and loading' },
     { href: 'planning.html', label: 'Planning', note: 'Forecast and master plan' },
+    { href: 'close.html', label: 'Period close', note: 'Inventory close setup and run' },
+    { href: 'projects.html', label: 'Projects', note: 'Project Christmas and consulting' },
+    { href: 'assets.html', label: 'Sleigh and assets', note: 'Depreciation and maintenance' },
+    { href: 'transportation.html', label: 'Transportation', note: 'Carrier for sleigh runs' },
     { href: 'finance-build-log.html', label: 'Build log', note: 'Step by step, repeatable' },
     { href: 'opening-data.html', label: 'Opening data', note: 'The connected opening plan' }
   ] }
@@ -326,9 +331,19 @@ let spokenEl = null, spokenIdx = -1;
 function speak(name) {
   if (name === 'next') { spokenIdx = (spokenIdx + 1) % SPOKEN.length; name = SPOKEN[spokenIdx]; }
   if (!SPOKEN.includes(name)) return;
+  playClip(`audio/santa-${name}.mp3`, name);
+}
+/* each click on a crew member shows and plays their next line from quotes.js */
+const spokenLine = {};
+function nextQuote(who) {
+  const lines = (window.SCI_QUOTES || {})[who]; if (!lines) return '';
+  const i = spokenLine[who] = ((spokenLine[who] ?? -1) + 1) % lines.length;
+  playClip(lines[i].audio, who); return lines[i].text;
+}
+function playClip(src, name) {
   if (!spokenEl) { spokenEl = new Audio(); spokenEl.preload = 'none'; spokenEl.addEventListener('play', () => M.mediaStart(spokenEl)); ['ended', 'pause', 'error'].forEach(ev => spokenEl.addEventListener(ev, () => M.mediaEnd(spokenEl))); }
   if (!spokenEl.paused) spokenEl.pause();
-  spokenEl.src = `audio/santa-${name}.mp3`; spokenEl.volume = .95; spokenEl.currentTime = 0;
+  spokenEl.src = src; spokenEl.volume = .95; spokenEl.currentTime = 0;
   const p = spokenEl.play(); if (p && p.catch) p.catch(() => { /* blocked or missing: stay silent */ });
   window.dispatchEvent(new CustomEvent('sci-speak', { detail: { name, el: spokenEl } }));
 }
@@ -502,15 +517,18 @@ function initCrew(scope = document) {
     const btn = $('.fig-btn', fig); if (!btn || fig._bound) return; fig._bound = true;
     const kinds = (fig.dataset.fx || 'star').split(',');
     btn.addEventListener('click', () => {
-      fig.classList.remove('pop'); void fig.offsetWidth; fig.classList.add('pop', 'hot'); clearTimeout(fig._t); fig._t = setTimeout(() => fig.classList.remove('hot', 'pop'), 3800);
+      figs.forEach(o => { if (o !== fig) o.classList.remove('hot', 'pop'); });
+      fig.classList.remove('pop'); void fig.offsetWidth; fig.classList.add('pop', 'hot'); clearTimeout(fig._t); fig._t = setTimeout(() => fig.classList.remove('hot', 'pop'), 6500);
       const r = btn.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height * .34;
       for (const k of kinds) { if (k === 'star') fx.burst(cx, cy, { n: 14, kinds: ['starGold', 'starWhite', 'starPink'] }); else if (k === 'heart') fx.glyphs(cx, cy, 'heart', 6); else if (k === 'check') fx.glyphs(cx, cy, 'check', 7); else if (k === 'snow') fx.glyphs(cx, cy - 30, 'snowflake', 8, false); else if (k === 'gear') fx.glyphs(cx, cy + 30, 'gear', 5); }
-      if (fig.dataset.name === 'santa') speak('next'); announce(btn.dataset.say || '');
+      const line = nextQuote(fig.dataset.name), bubble = $('.fig-bubble span', fig);
+      if (line && bubble) bubble.textContent = line;
+      announce(line || btn.dataset.say || '');
     });
   });
   if ('IntersectionObserver' in window) {
     let vis = false, idx = 0; new IntersectionObserver(es => { vis = es[0].isIntersecting; }, { threshold: .3 }).observe(figs[0].parentElement);
-    setInterval(() => { if (!vis || !S.motion || document.hidden) return; const f = figs[idx++ % figs.length]; if (!f.matches(':hover')) { f.classList.add('hot'); setTimeout(() => f.classList.remove('hot'), 2600); } }, 7000);
+    setInterval(() => { if (!vis || !S.motion || document.hidden || (spokenEl && !spokenEl.paused)) return; const f = figs[idx++ % figs.length]; if (!f.matches(':hover')) { f.classList.add('hot'); setTimeout(() => f.classList.remove('hot'), 2600); } }, 7000);
   }
 }
 function buildSwags() {

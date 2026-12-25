@@ -1,0 +1,14 @@
+{
+  "description": "The sleigh in Asset management. Replay in order. Forms are named where no data entity was used.",
+  "assetLifecycle": {"state": {"form": "EntAssetObjectLifecycleState", "id": "InService", "name": "In service"}, "model": {"form": "EntAssetObjectLifecycleModel", "id": "SLEIGH", "name": "Sleigh lifecycle"}},
+  "functionalLocationLifecycle": {"state": {"form": "EntAssetFunctionalLocationLifecycleState", "id": "Operating", "active": true, "installAssets": true, "newSubLocations": true}, "model": {"form": "EntAssetFunctionalLocationLifecycleModel", "id": "SITE", "name": "Village locations"}},
+  "AssetMaintenanceAssetTypes": [{"MaintenanceAssetTypeId": "SLEIGH", "Name": "Sleigh", "LifecycleModelId": "SLEIGH"}],
+  "AssetMaintenanceFunctionalLocationTypes": [{"FunctionalLocationTypeId": "VILLAGE", "Name": "Village workshop area", "LifecycleModelId": "SITE", "AllowMultipleInstalledAssets": "Yes"}],
+  "AssetMaintenanceFunctionalLocations": [{"FunctionalLocationId": "SLEIGHDOCK", "Name": "Sleigh dock and hangar", "FunctionalLocationTypeId": "VILLAGE", "FunctionalLocationLifecycleStateId": "Operating"}],
+  "AssetMaintenanceParameters": {"update": "AssetMaintenanceParameters(dataAreaId='sci')", "FunctionalLocationId": "SLEIGHDOCK"},
+  "AssetMaintenanceAssetsV3": [{"MaintenanceAssetId": "710001", "Name": "Christmas Eve sleigh", "MaintenanceAssetTypeId": "SLEIGH", "MaintenanceAssetLifecycleStateId": "InService", "FunctionalLocationId": "SLEIGHDOCK", "SerialID": "NPW-SL-001", "FixedAssetId": "700001"}],
+  "AssetMaintenanceJobGroups": [{"JobGroupId": "Preventive", "Name": "Preventive care"}],
+  "AssetMaintenanceJobTypes": [{"JobTypeId": "SleighInspect", "Name": "Sleigh inspection", "JobGroupId": "Preventive", "NumberOfWorkers": 2, "Description": "Inspect runners, harness, gift bay latches and lanterns before flight"}],
+  "AssetMaintenancePlans": [{"MaintenancePlanId": "SleighAnnual", "Name": "Sleigh pre-flight plan", "MaintenanceDate": "2026-12-01", "MaintenancePlanActive": "Yes", "ToleranceBefore": 7, "ToleranceAfter": 3}],
+  "open": "Plan lines were not saved: 'System trade line number increment is not specified.' That is an environment-wide setting and was left unchanged, so the yearly inspection line, asset assignment and work orders remain."
+}

@@ -8,6 +8,8 @@
     { "number": "830002", "testGroup": "TRUFFLE-FG", "item": "MIDNIGHT-TRUFFLE", "batch": "TR-261225", "reference": "Batch order 910001, created by entity", "results": { "COCOASOLID": 63.5, "FLAVOUR": "On profile" }, "status": "Pass", "validatedBy": "000102 Agnes Frost" },
     { "number": "830003", "testGroup": "TOY-FIN", "item": "NORTHSTAR-HORSE (Red)", "reference": "Production order 900002, created by entity", "results": { "FINISH": "Smooth", "SMALLPART": "Secure" }, "status": "Pass", "validatedBy": "000102 Agnes Frost" }
   ],
-  "nonConformance": { "number": "840001", "type": "Vendor", "problemType": "MOISTURE", "item": "CREAM-POWDER", "batch": "MC-261221", "defectiveQuantity": 30, "date": "2026-12-25", "status": "New" },
+  "nonConformance": { "number": "840001", "type": "Vendor", "problemType": "MOISTURE", "item": "CREAM-POWDER", "batch": "MC-261221", "defectiveQuantity": 30, "date": "2026-12-25", "status": "Approved", "approvedBy": "000102 Agnes Frost", "userWorkerLink": "PersonUsers already linked user Admin to Agnes Frost (worker 000102) before approval" },
+  "diagnosticType": { "form": "InventTestDiagnosticType", "DiagnosticType": "SUPPLIER", "Description": "Supplier corrective action" },
+  "correction": { "nonConformance": "840001", "diagnosticType": "SUPPLIER", "worker": "000102", "priority": "High", "requestedDate": "2027-01-08", "plannedDate": "2027-01-05", "shortTermSolution": true, "completed": "2026-12-25 19:22 UTC" },
   "quarantineTransfer": { "journal": "750006", "JournalNameId": "Transfer", "item": "CREAM-POWDER", "batch": "MC-261221", "quantity": 30, "from": "SWEET / INGRED", "to": "SWEET / SWEET-QUAR", "date": "2026-12-25", "status": "Posted" }
 }

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The sleigh as a fixed asset and a maintained asset in Santa Claus Industries.">
+<title>Sleigh and assets | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Fixed assets and asset management</p><h1>Sleigh and assets</h1><p class="lead">One sleigh, valued in the books and looked after at the dock.</p></section>
+<div class="paper"><h2>The Christmas Eve sleigh</h2>
+<p>The sleigh is the most valuable thing the village owns. In the books it is fixed asset 700001, depreciated month by month. In the workshop it is maintained asset 710001, installed at the sleigh dock, and both records point to each other.</p>
+<p>Step-by-step record, steps 124 to 129: <a href="finance-build-log.html#step-124">build log</a>. Values to replay: <a href="evidence/assets/seed/85-fixed-asset.json">85-fixed-asset.json</a>, <a href="evidence/assets/seed/86-asset-management.json">86-asset-management.json</a>.</p></div>
+<div class="paper"><h2>Fixed asset</h2>
+<div class="table-wrap"><table><thead><tr><th>Field</th><th>Value</th></tr></thead><tbody><tr><td>Make and model</td><td>North Pole Workshop, Nine-reindeer long-haul sleigh</td></tr><tr><td>Serial</td><td>NPW-SL-001</td></tr><tr><td>Group</td><td>SLEIGH</td></tr><tr><td>Service life</td><td>10 years, straight line, monthly</td></tr><tr><td>Acquisition</td><td>64,000.00 on 2026-10-01</td></tr><tr><td>Depreciation to 31 December 2026</td><td>1,599.99 (533.33 a month)</td></tr><tr><td>Net book value</td><td>62,400.01</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Transaction</th><th>Debit side</th><th>Offset</th></tr></thead><tbody><tr><td>Acquisition</td><td>160300</td><td>330100</td></tr><tr><td>Depreciation</td><td>160900</td><td>650100</td></tr></tbody></table></div>
+<figure><a href="evidence/assets/fixed-assets.png"><img src="evidence/assets/fixed-assets.png" loading="lazy" alt="The sleigh as a fixed asset" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>The sleigh as a fixed asset. Path: Fixed assets, Fixed assets. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/assets/asset-books.png"><img src="evidence/assets/asset-books.png" loading="lazy" alt="Book CURRENT" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Book CURRENT. Path: Fixed assets, Books. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/assets/asset-groups.png"><img src="evidence/assets/asset-groups.png" loading="lazy" alt="Asset group SLEIGH" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Asset group SLEIGH. Path: Fixed assets, Fixed asset groups. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/assets/asset-posting.png"><img src="evidence/assets/asset-posting.png" loading="lazy" alt="Posting profile FA" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Posting profile FA. Path: Fixed assets, Fixed asset posting profiles. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/assets/asset-journals.png"><img src="evidence/assets/asset-journals.png" loading="lazy" alt="Acquisition and depreciation journals" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Acquisition and depreciation journals. Path: Fixed assets, Fixed asset journal. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>Asset management</h2>
+<p>Asset type Sleigh follows a lifecycle from in service, and functional location SLEIGHDOCK accepts installed assets. Job type SleighInspect covers runners, harness, gift bay latches and lanterns before flight.</p>
+<figure><a href="evidence/assets/maintenance-asset.png"><img src="evidence/assets/maintenance-asset.png" loading="lazy" alt="The sleigh in asset management" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>The sleigh in asset management. Path: Asset management, All assets. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure>
+<p>Maintenance plan Sleigh pre-flight plan starts 2026-12-01. Its yearly line, asset assignment and work orders follow once the system setting for trade line number increments is in place, which is shared by the whole environment.</p>
+<figure><a href="evidence/assets/maintenance-plan.png"><img src="evidence/assets/maintenance-plan.png" loading="lazy" alt="Sleigh pre-flight maintenance plan" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Sleigh pre-flight maintenance plan. Path: Asset management, Maintenance plans. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+</main>
+</body>
+</html>

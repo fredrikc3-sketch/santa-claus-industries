@@ -1,0 +1,19 @@
+{
+  "description": "Project forecast, hours, material and invoice for SCI, 25 December 2026. Replay after 80-project-setup.json.",
+  "forecastModel": {"entity": "ForecastModels", "ModelId": "PROJ27", "ModelName": "Project Christmas 2027 budget"},
+  "hourForecasts": {"form": "ProjForecastEmpl", "lines": [
+    {"date": "2027-01-04", "project": "250001", "category": "SleighBuild", "hours": 40, "description": "Sleigh frame and runner build"},
+    {"date": "2027-01-11", "project": "250001", "category": "SleighDesign", "hours": 80, "description": "Gift bay, harness and route design"}
+  ]},
+  "hourJournals": [
+    {"journal": "280001", "state": "Posted, then reversed", "note": "Lines defaulted to 72.00 and 110.00 cost and 240.00 sales, twice the price records"},
+    {"journal": "280002", "state": "Posted reversal of 280001", "action": "Hour journal > Reverse"},
+    {"journal": "280003", "state": "Posted", "lines": [
+      {"date": "2026-12-23", "project": "250002", "category": "Consulting", "hours": 12, "costPrice": 55, "salesPrice": 120, "description": "Gift station flow review for the festival"},
+      {"date": "2026-12-21", "project": "250001", "category": "SleighBuild", "hours": 6, "costPrice": 36, "salesPrice": 0, "description": "Runner fitting and frame checks"}
+    ]}
+  ],
+  "itemJournal": {"name": "PRJITEM", "journal": "750008", "date": "2026-12-25", "project": "250001", "item": "SLEIGH-RUNNER", "quantity": 2, "warehouse": "STABLE/SPARES", "cost": 170.00},
+  "invoice": {"contract": "260001", "proposal": "270001", "invoice": "28000001", "customer": "100014", "date": "2026-12-25", "due": "2027-01-24", "voucher": "29000001", "amount": 1440.00, "currency": "USD", "lines": "Original and reversal net to zero; the restated 12 hours at 120.00 remain"},
+  "projectCost": {"250001": {"hours": 216.00, "items": 170.00, "total": 386.00}, "250002": {"cost": 660.00, "invoiced": 1440.00, "margin": 780.00}}
+}

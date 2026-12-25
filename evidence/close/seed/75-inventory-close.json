@@ -1,0 +1,33 @@
+{
+  "description": "Inventory close work for SCI on 25 December 2026. Replay: add the All posting rows and the adjustment voucher sequence before running the close.",
+  "journalCleanup": {
+    "journal": "920015",
+    "type": "Production picking list",
+    "productionOrder": "910001",
+    "state": "Empty and unposted",
+    "action": "Deleted from the picking list journal page"
+  },
+  "posting": [
+    {"tab": "Inventory", "type": "Inventory expenditure, loss", "itemCode": "All", "mainAccount": "510200"},
+    {"tab": "Inventory", "type": "Inventory expenditure, profit", "itemCode": "All", "mainAccount": "510100"}
+  ],
+  "numberSequence": {
+    "code": "S-IADJ",
+    "name": "Inventory adjustment vouchers",
+    "format": "########",
+    "smallest": 78000000,
+    "largest": 78999999,
+    "next": 78000001,
+    "reference": "InventAdjustmentVoucherId",
+    "scope": "Company SCI"
+  },
+  "close": {
+    "periodEnd": "2026-12-24",
+    "voucher": "77000001",
+    "batchJob": "5637233861",
+    "firstRun": "2026-12-25 18:50 to 18:52 UTC, failed: A number sequence has not been set up for the reference Adjustment vouchers in the area Inventory management.",
+    "reruns": "19:02 and 19:10 UTC, failed: Another closing or adjustment is running with voucher 77000001.",
+    "state": "Paused at the Calculation stage; no adjustment voucher issued (S-IADJ next is still 78000001)",
+    "reverseButton": "Greyed out"
+  }
+}

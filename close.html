@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Inventory close for Santa Claus Industries: posting setup, number sequence and settlements.">
+<title>Period close | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Inventory close</p><h1>Period close</h1><p class="lead">Every issue matched to its receipt, up to Christmas Eve.</p></section>
+<div class="paper"><h2>Closing the books on stock</h2>
+<p>Inventory close matches every issue to its receipt and corrects costs, so margins on rocking horses and truffles rest on real purchase prices. SCI is closed up to 2026-12-24.</p>
+<p>Step-by-step record, steps 107 to 113: <a href="finance-build-log.html#step-107">build log</a>.</p></div>
+<div class="paper"><h2>What the close needs</h2>
+<div class="table-wrap"><table><thead><tr><th>Posting type</th><th>Item code</th><th>Main account</th></tr></thead><tbody><tr><td>Inventory expenditure, loss</td><td>All</td><td>510200</td></tr><tr><td>Inventory expenditure, profit</td><td>All</td><td>510100</td></tr></tbody></table></div>
+<p>Adjustment vouchers come from number sequence S-IADJ (78000000 to 78999999).</p>
+<figure><a href="evidence/close/close-posting.png"><img src="evidence/close/close-posting.png" loading="lazy" alt="Inventory profit and loss posting" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Inventory profit and loss posting. Path: Inventory management &gt; Setup &gt; Posting &gt; Posting. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/close/adjustment-sequence.png"><img src="evidence/close/adjustment-sequence.png" loading="lazy" alt="Number sequence S-IADJ for adjustment vouchers" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Number sequence S-IADJ for adjustment vouchers. Path: Organization administration &gt; Number sequences &gt; Number sequences. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>The run</h2>
+<p>Voucher 77000002 closed stock with FIFO settlements for BRASS-BELL, COCOA-LIQUOR, GIFT-BOX, MAPLE-PANEL, RIBBON, MIDNIGHT-TRUFFLE. Receipt and issue prices already agreed, so the adjustment amount is 0.00. New stock postings are dated 25 December or later.</p>
+<figure><a href="evidence/close/inventory-close.png"><img src="evidence/close/inventory-close.png" loading="lazy" alt="Closing and adjustment after voucher 77000002" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Closing and adjustment after voucher 77000002. Path: Inventory management, Closing and adjustment. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>If a close run stops</h2>
+<p>The first run, voucher 77000001, stopped because the adjustment voucher sequence was still to be set up, and was later paused. Two standard functions cleared it: Calculation &gt; Resume calculation ended the pause, then Reverse &gt; Reverse one voucher removed the empty voucher before the new run.</p>
+<div class="table-wrap"><table><thead><tr><th>Step</th><th>Result</th></tr></thead><tbody><tr><td>Calculation &gt; Resume calculation on 77000001</td><td>Operation completed with 0 items processed and no settlements</td></tr><tr><td>Reverse &gt; Reverse one voucher (77000001)</td><td>Batch job ended; 77000001 no longer active</td></tr><tr><td>Close procedure &gt; Close inventory</td><td>Ended 19:22:18 UTC</td></tr></tbody></table></div>
+<figure><a href="evidence/close/close-log.png"><img src="evidence/close/close-log.png" loading="lazy" alt="Closing log with the missing number sequence" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Closing log with the missing number sequence. Path: Inventory management &gt; Periodic tasks &gt; Closing and adjustment. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/close/close-progress.png"><img src="evidence/close/close-progress.png" loading="lazy" alt="Progress details of voucher 77000001" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Progress details of voucher 77000001. Path: Inventory management &gt; Periodic tasks &gt; Closing and adjustment. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+</main>
+</body>
+</html>

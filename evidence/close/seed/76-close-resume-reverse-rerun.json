@@ -1,0 +1,16 @@
+{
+  "description": "Standard functions used on 25 December 2026 to clear the paused voucher 77000001 and close stock up to 24 December. Replay after 75-inventory-close.json. Form: Inventory management, Periodic tasks, Closing and adjustment (InventClosing).",
+  "steps": [
+    {"action": "Calculation > Resume calculation on 77000001", "button": "InventCostHelp", "result": "Operation completed with 0 items processed and no settlements"},
+    {"action": "Reverse > Reverse one voucher (77000001)", "button": "Cancellation", "batch": "Reverse - initialize", "result": "Batch job ended; 77000001 no longer active"},
+    {"action": "Close procedure > Close inventory", "button": "Closing", "periodEnd": "2026-12-24", "voucher": "77000002", "batchJob": "5637233867", "result": "Ended 19:22:18 UTC"}
+  ],
+  "settlements": {
+    "voucher": "77000002",
+    "method": "FIFO",
+    "items": ["BRASS-BELL", "COCOA-LIQUOR", "GIFT-BOX", "MAPLE-PANEL", "RIBBON", "MIDNIGHT-TRUFFLE"],
+    "adjustmentAmount": 0.00,
+    "adjustmentSequenceNext": 78000002
+  },
+  "note": "Inventory is closed through 24 December 2026, so later stock postings are dated 25 December or later."
+}

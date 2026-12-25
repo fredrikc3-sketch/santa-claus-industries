@@ -1,0 +1,43 @@
+{
+  "description": "Project management setup for SCI. Replay in order. Data entities unless a form is named.",
+  "numberSequences": [
+    {"code": "S-ELEM", "reference": "ElementNumber", "use": "Work breakdown element numbers"},
+    {"code": "S-HIER", "reference": "HierarchyIdBase", "use": "Work breakdown hierarchy IDs"}
+  ],
+  "ProjCategoryGroups": [
+    {"Name": "LABOR", "Type": "Hour", "Description": "Crew hours"},
+    {"Name": "MATERIAL", "Type": "Item", "Description": "Materials and parts"},
+    {"Name": "EXPENSE", "Type": "Cost", "Description": "Travel and expenses"}
+  ],
+  "SharedCategories": ["SleighDesign", "SleighBuild", "Consulting", "ProjParts", "ProjTravel"],
+  "ProjectCategoryEntities": [
+    {"category": "SleighDesign", "type": "Hour", "group": "LABOR"},
+    {"category": "SleighBuild", "type": "Hour", "group": "LABOR"},
+    {"category": "Consulting", "type": "Hour", "group": "LABOR"},
+    {"category": "ProjParts", "type": "Item", "group": "MATERIAL"},
+    {"category": "ProjTravel", "type": "Cost", "group": "EXPENSE"}
+  ],
+  "ProjectGroups": [
+    {"ProjectGroup": "INTERNAL", "Name": "Internal village projects", "ProjectType": "Internal", "OnAccountInvoicing": "None"},
+    {"ProjectGroup": "TM", "Name": "Time and material consulting", "ProjectType": "TimeMaterial"}
+  ],
+  "ledgerPosting": {"form": "ProjPosting", "scope": "All projects, all categories", "Cost": "500500", "PayrollAllocation": "220200", "CostItem": "500500", "InvoicedRevenue": "400500"},
+  "ProjectJournalNames": [{"Name": "PRJHOURS", "JournalType": "Hour", "NumberSequenceCode": "S-GJV"}],
+  "InventoryProjectConsumptionJournalNames": [{"Name": "PRJITEM", "VoucherSeries": "S-IJV"}],
+  "ProjHourCostPricesV2": [
+    {"category": "SleighDesign", "price": 48, "from": "2026-10-01"},
+    {"category": "SleighBuild", "price": 36, "from": "2026-10-01"},
+    {"category": "Consulting", "price": 55, "from": "2026-10-01"}
+  ],
+  "ProjHourSalesPricesV2": [{"category": "Consulting", "price": 120, "currency": "USD", "from": "2026-10-01"}],
+  "lineProperties": {"CHARGE": "Chargeable", "INTERNAL": "Internal, not invoiced", "ProjLinePropertySetup": {"All projects": "CHARGE", "Group INTERNAL": "INTERNAL"}},
+  "ProjectContracts": [{"id": "260001", "name": "Aurora Lantern Festival operations help", "currency": "USD", "fundingCustomer": "100014"}],
+  "Projects": [
+    {"ProjectID": "250001", "name": "Project Christmas 2027", "group": "INTERNAL", "manager": "000103", "start": "2026-12-07", "end": "2027-12-24", "calendar": "VILLAGE", "dimension": "SCL--"},
+    {"ProjectID": "250002", "name": "Santa's Little Helpers, Aurora Lantern Festival", "group": "TM", "contract": "260001", "customer": "100014", "manager": "000102", "calendar": "VILLAGE", "dimension": "SCS--"}
+  ],
+  "workBreakdownStructure": {"project": "250001", "form": "Project details > Work breakdown structure", "published": true, "tasks": [
+    {"number": "1", "name": "Sleigh frame and runners", "category": "SleighBuild", "effortHours": 8},
+    {"number": "2", "name": "Gift bay, harness and route rehearsal", "category": "SleighDesign", "effortHours": 24}
+  ]}
+}
