@@ -33,6 +33,7 @@ const NAV = [
   { href: 'videos.html', label: 'Videos' },
   { href: 'presentation.html', label: 'Presentation' },
   { href: 'character.html', label: 'Crew' },
+  { href: 'whats-new.html', label: "What's new" },
   { group: 'Behind the scenes', items: [
     { href: 'processes.html', label: 'Processes', note: 'How the work connects' },
     { href: 'roadmap.html', label: 'Roadmap', note: 'The build, phase by phase' },
