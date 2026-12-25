@@ -64,7 +64,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'About fifteen minutes at the bench for each horse. Check that a rocker pair is ready before you begin.',
-        aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Sand along the grain and the finish goes on like silk.' },
+        aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Along the grain, along the grain! Then the finish goes on smooth as silk. Ooh, I love that bit!' },
         steps: [
           { title: 'Check the rocker pair', icon: 'rocker', text: 'Each pair is cut from half a birch block and finished with 0.01 L of finish. It has its own parts list above, so it waits ready on the shelf. Make sure there is a pair for this horse.', uses: [{ item: 'ROCKER', qty: 1, unit: 'ea' }] },
           { title: 'Cut and shape', icon: 'cut', route: 10, text: 'Take a turned birch body blank to the woodroom shaping bench. Shape the head, neck and legs, then sand the whole horse smooth along the grain. Keep the leg ends flat so the horse sits true on its rockers.', uses: ['BIRCH-BLOCK'] },
@@ -94,7 +94,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'Four short steps from a maple panel to a boxed puzzle.',
-        aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Sand each edge lightly so the pieces slide together without a squeak.' },
+        aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Sand those edges, gently now! No squeaks, no scratches, just click, click, click!' },
         steps: [
           { title: 'Cut the pieces', icon: 'cut', text: 'Cut the maple panel into interlocking pieces and sand every edge until the pieces slide together smoothly.', uses: ['MAPLE-PANEL'] },
           { title: 'Mark the stars', icon: 'paint', text: 'Paint the stars first and then the lines that join them, using the red finish. Leave the pieces to dry completely.', uses: ['RED-PAINT'] },
@@ -124,7 +124,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'Five steps, and the last one is the best: listening to the first carol.',
-        aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Wind it gently and let the carol play right through before you pack it.' },
+        aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Wind it up, gently, gently... and listen! Let the whole carol play before you pack it. Worth every note!' },
         steps: [
           { title: 'Cut and shape', icon: 'cut', text: 'Cut the maple panel into a lid, four sides and a base. Shape finger joints on the side edges so the corners lock together.', uses: ['MAPLE-PANEL'] },
           { title: 'Paint the trim', icon: 'paint', text: 'Brush the red finish onto the joint ends and the lid edge for a bright border, and let it dry.', uses: ['RED-PAINT'] },
