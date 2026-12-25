@@ -1,0 +1,15 @@
+{
+  "company": "SCI",
+  "worker": "000104",
+  "orders": [
+    {"order": "900004", "item": "NORTHSTAR-HORSE", "quantity": 21, "terminalJobs": ["96000033", "96000037", "96000041"],
+     "corrections": [{"journal": "920074", "kind": "Picking list return", "reason": "Components were consumed twice while the start and report settings overlapped"}],
+     "status": "Ended"},
+    {"order": "900006", "item": "NORTHSTAR-HORSE", "quantity": 6, "name": "Rocking horses for the January village fair",
+     "terminalJobs": ["96000076", "96000078", "96000080"],
+     "journals": {"brassBells": "920078", "returnOfDuplicateFinishMaterials": "920087", "reportAsFinishedWithEndJob": "920088"},
+     "lateMaterialAdjustment": {"journal": "750101", "items": {"BIRCH-BLOCK": -6, "ROCKER": -6}, "voucher": "76000013", "amountUsd": 42.24},
+     "status": "Ended"}
+  ],
+  "endSteps": ["Time and attendance, Calculate", "Approve all", "Transfer all", "End production order"]
+}

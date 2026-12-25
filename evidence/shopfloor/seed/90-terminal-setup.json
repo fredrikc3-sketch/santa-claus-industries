@@ -1,0 +1,24 @@
+{
+  "company": "SCI",
+  "calendar": "VILLAGE",
+  "resourcesWithCalendar": ["WOODBENCH", "PAINTBOOTH", "TOYBENCH"],
+  "timeProfile": "VILLAGE",
+  "calculationAndApprovalGroup": "WORKSHOP",
+  "timeRegistrationWorker": {"personnelNumber": "000104", "name": "Pip Woodruff"},
+  "configurationWizard": "Time and attendance configuration wizard, run once",
+  "terminal": {
+    "setup": "Configure job card terminals, Create default setup",
+    "assignedUser": "Admin",
+    "deviceFilter": {"resourceGroup": "VILLAGEWS"},
+    "page": "mi=JmgProductionFloorExecution"
+  },
+  "productionOrderDefaults": {
+    "pickingListJournal": "PICK",
+    "routeCardJournal": "ROUTECARD",
+    "reportAsFinishedJournal": "RAF",
+    "timeJournal": "ROUTECARD",
+    "startStatus": "Status + quantity",
+    "operationsTabAutomaticBomConsumption": "Never"
+  },
+  "numberSequences": [{"code": "S-IPCJ", "reference": "JmgIPCJournalId", "scope": "sci", "use": "Transfer of approved time registrations"}]
+}

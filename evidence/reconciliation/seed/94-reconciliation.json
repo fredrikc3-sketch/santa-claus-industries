@@ -1,0 +1,29 @@
+{
+  "company": "SCI",
+  "period": "2026-01-01 to 2026-12-31",
+  "trialBalance": {"accounts": 41, "debit": 712787.40, "credit": 712787.40},
+  "tests": [
+    {"area": "Trial balance", "check": "Total debit equals total credit", "ledger": 712787.40, "subledger": 712787.40, "result": "Pass"},
+    {"area": "Bank", "check": "Bank account USD-OPER equals 110100", "ledger": 9100.80, "subledger": 9100.80, "result": "Pass"},
+    {"area": "Accounts receivable", "check": "Open customer items equal 130100", "ledger": 4208.42, "subledger": 4208.42, "result": "Pass"},
+    {"area": "Accounts payable", "check": "Open vendor items equal 200100", "ledger": 600.00, "subledger": 600.00, "result": "Pass"},
+    {"area": "Inventory", "check": "140100 to 140600 equal financial inventory value plus received, not invoiced", "ledger": 11931.67, "subledger": 11931.67, "result": "Pass"},
+    {"area": "Goods receipt accrual", "check": "200200 equals purchase orders received and not yet invoiced", "ledger": 1020.00, "subledger": 1020.00, "result": "Pass"},
+    {"area": "Work in process", "check": "145100 and 145200 net to zero when no order is open in WIP", "ledger": 0, "subledger": 0, "result": "Pass"},
+    {"area": "Projects", "check": "500500 equals posted project cost", "ledger": 1232.40, "subledger": 1232.40, "result": "Pass"},
+    {"area": "Fixed assets", "check": "160300 less 160900 equals book value of asset 700001", "ledger": 62400.01, "subledger": 62400.01, "result": "Pass"},
+    {"area": "Clearing", "check": "120100 is zero", "ledger": 0, "subledger": 0, "result": "Pass"}
+  ],
+  "openItems": {
+    "customers": [["100002", 666.00], ["100003", 1470.00], ["100004", 632.42], ["100014", 1440.00]],
+    "vendors": [["NCP-INV-4418", 600.00], ["Alpine AL-INV-0715 invoice", 1032.50], ["Alpine payment, voucher 40000095", -1032.50]]
+  },
+  "receivedNotInvoiced": ["410005", "410006", "410007"],
+  "findings": [
+    {"finding": "Inventory ledger differed from stock value by 42.24", "cause": "Order 900006 never consumed 6 birch blocks and 6 rockers because start consumption was Never at the time", "action": "Movement journal 750101, voucher 76000013", "status": "Fixed"},
+    {"finding": "Supplier payment for AL-INV-0715 sat on the Aurora account", "cause": "The payment line carried the wrong supplier", "action": "Journal 500008 moved it to Alpine", "status": "Fixed"},
+    {"finding": "Alpine invoice and payment both stay open, net zero", "cause": "Settlement asks for matching remittance address data", "action": "Complete the Alpine remittance address, then settle", "status": "Open"},
+    {"finding": "145100 and 145200 show equal and opposite balances", "cause": "Resource cost cleared through the materials WIP account when the orders ended", "action": "Net is zero. Align the operations posting accounts before the next production run", "status": "Explained"},
+    {"finding": "New postings appeared on the trial balance only after balances refreshed", "cause": "The page reads the Main account set balances", "action": "Refresh balances before reading figures", "status": "Explained"}
+  ]
+}

@@ -6,6 +6,9 @@
  * Only add things that really happened.
  */
 window.SCI_NEWS = [
+  { date: '2026-12-25', category: 'Website', title: 'The crew has new voices', text: 'Pip, Nia, Agnes and Tomas each have their own expressive voice, and Pip has a whole set of livelier lines. Click them to hear.', link: 'character.html', label: 'Meet the crew' },
+  { date: '2026-12-25', category: 'Testing', title: 'The books agree with the business', text: 'Bank, receivables, payables, stock, projects and assets all reconcile to the 2026 trial balance.', link: 'reconciliation.html', label: 'Reconciliation' },
+  { date: '2026-12-25', category: 'Configuration', title: 'Toys reported from the workshop floor', text: 'Pip Woodruff starts rocking horse jobs and reports finished horses at the workshop terminal.', link: 'shopfloor.html', label: 'Shop floor' },
   { date: '2026-12-25', category: 'Website', title: 'Meet the products', text: "Photos of what leaves the village, what goes inside each one, the workshop's assembly guides and the Dynamics 365 routes for the rocking horse and the truffle.", link: 'products.html', label: 'See the products' },
   { date: '2026-12-25', category: 'Website', title: 'The crew has something to say', text: 'Click any member of the crew to hear them speak, each in their own voice with a handful of lines.', link: 'character.html', label: 'Meet the crew' },
   { date: '2026-12-25', category: 'Configuration', title: 'The sleigh is on the books', text: 'The Christmas Eve sleigh is now a fixed asset with monthly depreciation and a maintained asset at the dock, with its pre-flight plan started.', link: 'assets.html', label: 'Sleigh and assets' },

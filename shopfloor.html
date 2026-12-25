@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Production floor execution for the Santa Claus Industries workshop.">
+<title>Shop floor | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Production floor execution</p><h1>Shop floor</h1><p class="lead">Start the job, make the horse, report it finished.</p></section>
+<div class="paper"><h2>Making toys from the workshop floor</h2>
+<p>Pip Woodruff starts each rocking horse job and reports finished horses at Production floor execution, the workshop terminal. Planners release the orders and a supervisor finishes and ends them.</p>
+<p>Step-by-step record, steps 137 to 140: <a href="finance-build-log.html#step-137">build log</a>. Values to replay: <a href="evidence/shopfloor/seed/90-terminal-setup.json">90-terminal-setup.json</a>, <a href="evidence/shopfloor/seed/91-terminal-production.json">91-terminal-production.json</a>, resource_calendars.py, pfe.py.</p></div>
+<div class="paper"><h2>Terminal setup</h2>
+<div class="table-wrap"><table><thead><tr><th>Setting</th><th>Value</th></tr></thead><tbody><tr><td>Resources with calendar VILLAGE</td><td>WOODBENCH, PAINTBOOTH, TOYBENCH</td></tr><tr><td>Time registration worker</td><td>000104 Pip Woodruff</td></tr><tr><td>Device filter</td><td>Resource group VILLAGEWS</td></tr><tr><td>Journals</td><td>Picking list PICK, route card ROUTECARD, report as finished RAF</td></tr><tr><td>Operations BOM consumption</td><td>Never</td></tr></tbody></table></div>
+<figure><a href="evidence/shopfloor/terminal-start.png"><img src="evidence/shopfloor/terminal-start.png" loading="lazy" alt="Pip Woodruff starts operation 10 of order 900006 at the terminal" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Pip Woodruff starts operation 10 of order 900006 at the terminal. Path: Production control, Production floor execution. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/shopfloor/terminal-report.png"><img src="evidence/shopfloor/terminal-report.png" loading="lazy" alt="Reporting six finished rocking horses at the terminal" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Reporting six finished rocking horses at the terminal. Path: Production control, Production floor execution. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>Two orders, start to end</h2>
+<div class="table-wrap"><table><thead><tr><th>Order</th><th>Item</th><th>Quantity</th><th>Terminal jobs</th><th>Status</th></tr></thead><tbody><tr><td>900004</td><td>NORTHSTAR-HORSE</td><td>21</td><td>96000033, 96000037, 96000041</td><td>Ended</td></tr><tr><td>900006</td><td>NORTHSTAR-HORSE</td><td>6</td><td>96000076, 96000078, 96000080</td><td>Ended</td></tr></tbody></table></div>
+<p>Horses reach stock when the last operation is reported as finished, and ending the order settles its cost. Components are consumed once, at the point the BOM line says.</p>
+<figure><a href="evidence/shopfloor/production-orders-ended.png"><img src="evidence/shopfloor/production-orders-ended.png" loading="lazy" alt="Production orders after terminal reporting" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Production orders after terminal reporting. Path: Production control, All production orders. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+</main>
+</body>
+</html>

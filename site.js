@@ -53,6 +53,8 @@ const NAV = [
     { href: 'projects.html', label: 'Projects', note: 'Project Christmas and consulting' },
     { href: 'assets.html', label: 'Sleigh and assets', note: 'Depreciation and maintenance' },
     { href: 'transportation.html', label: 'Transportation', note: 'Carrier for sleigh runs' },
+    { href: 'shopfloor.html', label: 'Shop floor', note: 'Jobs at the workshop terminal' },
+    { href: 'reconciliation.html', label: 'Reconciliation', note: 'Books checked against detail' },
     { href: 'finance-build-log.html', label: 'Build log', note: 'Step by step, repeatable' },
     { href: 'opening-data.html', label: 'Opening data', note: 'The connected opening plan' }
   ] }

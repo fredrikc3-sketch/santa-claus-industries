@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Trial balance and subledger reconciliation for Santa Claus Industries, 2026.">
+<title>Reconciliation | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Reconciliation and testing</p><h1>Reconciliation</h1><p class="lead">Bank, receivables, payables, stock, projects and assets, checked against the ledger.</p></section>
+<div class="paper"><h2>The books agree with the business</h2>
+<p>For 2026, debits and credits both total 712,787.40 USD across 41 accounts. Each control account below is backed by its detail.</p>
+<p>Step-by-step record, steps 141 to 144: <a href="finance-build-log.html#step-141">build log</a>. Values to replay: <a href="evidence/reconciliation/seed/93-history-journals.json">93-history-journals.json</a>, <a href="evidence/reconciliation/seed/94-reconciliation.json">94-reconciliation.json</a>, trial_balance.py, settle_accounts.py.</p></div>
+<div class="paper"><h2>Test results</h2>
+<div class="table-wrap"><table><thead><tr><th>Area</th><th>Check</th><th>Ledger (USD)</th><th>Detail (USD)</th><th>Result</th></tr></thead><tbody><tr><td>Trial balance</td><td>Total debit equals total credit</td><td>712,787.40</td><td>712,787.40</td><td>Pass</td></tr><tr><td>Bank</td><td>Bank account USD-OPER equals 110100</td><td>9,100.80</td><td>9,100.80</td><td>Pass</td></tr><tr><td>Accounts receivable</td><td>Open customer items equal 130100</td><td>4,208.42</td><td>4,208.42</td><td>Pass</td></tr><tr><td>Accounts payable</td><td>Open vendor items equal 200100</td><td>600.00</td><td>600.00</td><td>Pass</td></tr><tr><td>Inventory</td><td>140100 to 140600 equal financial inventory value plus received, not invoiced</td><td>11,931.67</td><td>11,931.67</td><td>Pass</td></tr><tr><td>Goods receipt accrual</td><td>200200 equals purchase orders received and not yet invoiced</td><td>1,020.00</td><td>1,020.00</td><td>Pass</td></tr><tr><td>Work in process</td><td>145100 and 145200 net to zero when no order is open in WIP</td><td>0.00</td><td>0.00</td><td>Pass</td></tr><tr><td>Projects</td><td>500500 equals posted project cost</td><td>1,232.40</td><td>1,232.40</td><td>Pass</td></tr><tr><td>Fixed assets</td><td>160300 less 160900 equals book value of asset 700001</td><td>62,400.01</td><td>62,400.01</td><td>Pass</td></tr><tr><td>Clearing</td><td>120100 is zero</td><td>0.00</td><td>0.00</td><td>Pass</td></tr></tbody></table></div>
+<figure><a href="evidence/reconciliation/trial-balance.png"><img src="evidence/reconciliation/trial-balance.png" loading="lazy" alt="Trial balance for 2026, debits and credits 712,787.40" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Trial balance for 2026, debits and credits 712,787.40. Path: General ledger, Trial balance. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>Open items behind the balances</h2>
+<div class="table-wrap"><table><thead><tr><th>Customer</th><th>Open (USD)</th></tr></thead><tbody><tr><td>100002</td><td>666.00</td></tr><tr><td>100003</td><td>1,470.00</td></tr><tr><td>100004</td><td>632.42</td></tr><tr><td>100014</td><td>1,440.00</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>Supplier item</th><th>Open (USD)</th></tr></thead><tbody><tr><td>NCP-INV-4418</td><td>600.00</td></tr><tr><td>Alpine AL-INV-0715 invoice</td><td>1,032.50</td></tr><tr><td>Alpine payment, voucher 40000095</td><td>-1,032.50</td></tr></tbody></table></div>
+<p>Goods received and waiting for invoice: purchase orders 410005, 410006, 410007.</p></div>
+<div class="paper"><h2>What the tests found</h2>
+<div class="table-wrap"><table><thead><tr><th>Finding</th><th>Cause</th><th>Action</th><th>Status</th></tr></thead><tbody><tr><td>Inventory ledger differed from stock value by 42.24</td><td>Order 900006 never consumed 6 birch blocks and 6 rockers because start consumption was Never at the time</td><td>Movement journal 750101, voucher 76000013</td><td>Fixed</td></tr><tr><td>Supplier payment for AL-INV-0715 sat on the Aurora account</td><td>The payment line carried the wrong supplier</td><td>Journal 500008 moved it to Alpine</td><td>Fixed</td></tr><tr><td>Alpine invoice and payment both stay open, net zero</td><td>Settlement asks for matching remittance address data</td><td>Complete the Alpine remittance address, then settle</td><td>Open</td></tr><tr><td>145100 and 145200 show equal and opposite balances</td><td>Resource cost cleared through the materials WIP account when the orders ended</td><td>Net is zero. Align the operations posting accounts before the next production run</td><td>Explained</td></tr><tr><td>New postings appeared on the trial balance only after balances refreshed</td><td>The page reads the Main account set balances</td><td>Refresh balances before reading figures</td><td>Explained</td></tr></tbody></table></div>
+<figure><a href="evidence/reconciliation/movement-voucher.png"><img src="evidence/reconciliation/movement-voucher.png" loading="lazy" alt="Voucher 76000013 from movement journal 750101" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Voucher 76000013 from movement journal 750101. Path: General ledger, Voucher transactions. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>A year of activity</h2>
+<p>Rent, payroll, reindeer care, supplier and customer invoices, payments and receipts run from January to December 2026, so ledger, supplier and customer pages look like a working village.</p>
+<figure><a href="evidence/reconciliation/gl-journals.png"><img src="evidence/reconciliation/gl-journals.png" loading="lazy" alt="Posted 2026 history and reclassification journals" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Posted 2026 history and reclassification journals. Path: General ledger, General journals. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+</main>
+</body>
+</html>

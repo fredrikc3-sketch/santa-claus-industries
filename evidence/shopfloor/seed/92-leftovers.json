@@ -1,0 +1,22 @@
+{
+  "company": "SCI",
+  "capa": {"numberSequence": "S-CASE", "category": "SUPPLIER", "case": "860003", "source": "Non conformance 840001", "owner": "000102 Agnes Frost", "due": "2027-01-05"},
+  "maintenance": {
+    "systemLineNumberIncrement": 1,
+    "asset": "710001",
+    "workOrder": {"id": "730002", "description": "Christmas Eve sleigh pre-flight inspection", "type": "Preventive", "serviceLevel": 3, "start": "2027-01-04", "end": "2027-01-06"},
+    "jobLine": {"lineNumber": 1, "jobType": "SleighInspect", "description": "Pre-flight inspection of runners, harness and lanterns"},
+    "lifecycleStatePlanned": ["Active", "Add line", "Allow scheduling", "Delete line"],
+    "parentProject": {"project": "250001", "subprojectIdFormat": "-##", "createdSubproject": "250001-01"}
+  },
+  "project": {
+    "resources": ["000102 Agnes Frost", "000103 Tomas Lind"],
+    "expenseJournal": {"journalName": "PRJEXP", "journal": "500005", "voucher": "40000014", "project": "250002", "category": "ProjTravel", "amountUsd": 186.40, "offset": "220100", "text": "Lantern Festival site visit, train and lunch"}
+  },
+  "transport": {
+    "methods": ["AIR", "SLEIGH"],
+    "carrier": "REINDEER",
+    "services": [{"service": "NIGHTFLIGHT", "name": "Christmas night flight", "method": "SLEIGH"}, {"service": "GROUND", "name": "Village sledge round", "method": "SLEIGH"}],
+    "routePlan": {"planId": "NORTH-ROUND", "name": "Northern villages night round"}
+  }
+}
