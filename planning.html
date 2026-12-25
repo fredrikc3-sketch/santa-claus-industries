@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Demand forecast and master planning for the next season at Santa Claus Industries.">
+<title>Planning | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Master planning</p><h1>Planning</h1><p class="lead">A weekly forecast, one planning run and the orders that keep the season on time.</p></section>
+<div class="paper"><h2>Planning next Christmas</h2>
+<p>The last sleigh has left, and the workshop already looks at January and February. A forecast says what customers are expected to order. Planning Optimization checks stock and open orders, then proposes what to make and what to buy, so nothing is left to memory.</p>
+<p>Step-by-step record, steps 100 to 106: <a href="finance-build-log.html#step-100">build log</a>.</p></div>
+<div class="paper"><h2>The season forecast</h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Quantity</th><th>Date</th><th>Warehouse</th></tr></thead><tbody><tr><td>SLEIGH-HAMPER</td><td>60 ea</td><td>2027-01-11</td><td>SLEIGHDOCK</td></tr><tr><td>STARLIGHT-PUZZLE</td><td>90 ea</td><td>2027-01-11</td><td>SLEIGHDOCK</td></tr><tr><td>NORTHSTAR-HORSE</td><td>40 ea</td><td>2027-01-18</td><td>FINTOYS</td></tr><tr><td>CONSTELLATION-PUZZLE</td><td>30 ea</td><td>2027-01-18</td><td>FINTOYS</td></tr><tr><td>CAROL-MUSIC-BOX</td><td>20 ea</td><td>2027-02-01</td><td>FINTOYS</td></tr><tr><td>MIDNIGHT-TRUFFLE</td><td>600 box</td><td>2027-02-01</td><td>FINSWEETS</td></tr><tr><td>SLEIGH-RUNNER</td><td>10 ea</td><td>2027-02-01</td><td>SPARES</td></tr></tbody></table></div>
+<figure><a href="evidence/planning/forecast.png"><img src="evidence/planning/forecast.png" loading="lazy" alt="Season 2027 demand forecast lines" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Season 2027 demand forecast lines. Path: Master planning &gt; Forecasting &gt; Manual forecast entry &gt; Demand forecast lines. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/planning/coverage-groups.png"><img src="evidence/planning/coverage-groups.png" loading="lazy" alt="Coverage group SEASON with weekly periods" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Coverage group SEASON with weekly periods. Path: Master planning &gt; Setup &gt; Coverage &gt; Coverage groups. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/planning/master-plan.png"><img src="evidence/planning/master-plan.png" loading="lazy" alt="Master plan including the season forecast" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Master plan including the season forecast. Path: Master planning &gt; Setup &gt; Plans &gt; Master plans. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>From plan to orders</h2>
+<p>The long lead items are firmed right away: hampers and rocking horses become production orders and truffles a batch order. The puzzles are bought from North Coast Packaging.</p>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Quantity</th><th>Order</th><th>Due</th></tr></thead><tbody><tr><td>SLEIGH-HAMPER</td><td>35 ea</td><td>Production order 900005</td><td>2027-01-11</td></tr><tr><td>NORTHSTAR-HORSE</td><td>21 ea</td><td>Production order 900004</td><td>2027-01-15</td></tr><tr><td>MIDNIGHT-TRUFFLE</td><td>29.25 kg</td><td>Batch order 910002</td><td>2027-01-29</td></tr><tr><td>STARLIGHT-PUZZLE</td><td>54 ea</td><td>Purchase order 410010</td><td>2027-01-11</td></tr></tbody></table></div>
+<figure><a href="evidence/planning/planning-history.png"><img src="evidence/planning/planning-history.png" loading="lazy" alt="Planning Optimization run history" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Planning Optimization run history. Path: Master planning &gt; Setup &gt; Plans &gt; Master plans. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/planning/firmed-production.png"><img src="evidence/planning/firmed-production.png" loading="lazy" alt="Production and batch orders, including the firmed ones" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Production and batch orders, including the firmed ones. Path: Production control &gt; Production orders &gt; All production orders. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure><figure><a href="evidence/planning/purchase-orders.png"><img src="evidence/planning/purchase-orders.png" loading="lazy" alt="Purchase order 410010 for the puzzles" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Purchase order 410010 for the puzzles. Path: Procurement and sourcing &gt; Purchase orders &gt; All purchase orders. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+<div class="paper"><h2>What can wait</h2>
+<div class="table-wrap"><table><thead><tr><th>Item</th><th>Quantity</th><th>Needed</th></tr></thead><tbody><tr><td>CONSTELLATION-PUZZLE</td><td>15</td><td>2027-01-18</td></tr><tr><td>CAROL-MUSIC-BOX</td><td>12</td><td>2027-02-01</td></tr><tr><td>SLEIGH-RUNNER</td><td>4</td><td>2027-02-01</td></tr></tbody></table></div>
+<p>These stay as planned orders and are recalculated on the next run, so the plan follows real demand.</p>
+<figure><a href="evidence/planning/planned-orders.png"><img src="evidence/planning/planned-orders.png" loading="lazy" alt="Planned orders from the season forecast" style="max-width:100%;border:1px solid #cfc6ad;border-radius:8px"></a><figcaption><small>Planned orders from the season forecast. Path: Master planning &gt; Master planning &gt; Planned orders. Real screenshot from santa-sandbox, company SCI.</small></figcaption></figure></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "company": "SCI",
+  "why": "Real inbound and outbound work through the new depot: hampers made and put away, puzzles received, an order for North Star Toy Cooperative picked, loaded, shipped and invoiced.",
+  "inbound": {
+    "production": { "order": "900003", "item": "SLEIGH-HAMPER", "quantity": 40, "licensePlate": "000000101", "work": "11000001", "from": "PACKOUT", "to": "BULK01", "status": "Reported as finished" },
+    "purchase": { "order": "410007", "vendor": "200010", "item": "STARLIGHT-PUZZLE", "quantity": 60, "arrivalJournal": "760001", "licensePlate": "000000102", "location": "BULK02", "productReceipt": "NCP-61220", "date": "2026-12-25" }
+  },
+  "replenishment": { "journal": "750007", "date": "2026-12-25", "lines": [
+    { "item": "SLEIGH-HAMPER", "quantity": 20, "from": "BULK01", "fromLicensePlate": "000000101", "to": "PICK01" },
+    { "item": "STARLIGHT-PUZZLE", "quantity": 30, "from": "BULK02", "fromLicensePlate": "000000102", "to": "PICK02" }
+  ] },
+  "outbound": {
+    "salesOrder": "300006", "customer": "100002", "lines": [ { "item": "SLEIGH-HAMPER", "quantity": 15 }, { "item": "STARLIGHT-PUZZLE", "quantity": 24 } ],
+    "wave": "150001", "shipment": "160001", "load": "170001",
+    "canceledWork": [
+      { "work": "11000002", "reason": "Put line had no location because the door directive scope was Single item" },
+      { "work": "11000003", "reason": "Partial pick from a license plate controlled shelf cannot be completed on the Work page" },
+      { "work": "11000004", "reason": "Created before the pick directive change reached the batch server" }
+    ],
+    "completedWork": { "work": "11000005", "user": "NSNOWDON", "picks": ["PICK01", "PICK02"], "put": "DOOR01", "licensePlate": "0001000000014" },
+    "invoice": { "number": "36000005", "date": "2026-12-25", "amount": 666.00 }
+  },
+  "onHandAfter": { "SLEIGH-HAMPER": { "total": 25, "BULK01": 20, "PICK01": 5 }, "STARLIGHT-PUZZLE": { "total": 36, "BULK02": 30, "PICK02": 6 } }
+}

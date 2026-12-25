@@ -46,6 +46,8 @@ const NAV = [
     { href: 'stock-and-production.html', label: 'Stock and production', note: 'Partners, stock and recipes' },
     { href: 'production-and-sales.html', label: 'Production and sales', note: 'Orders, invoices and cash' },
     { href: 'quality.html', label: 'Quality', note: 'Tests, holds and release' },
+    { href: 'warehouse.html', label: 'Warehouse', note: 'Put-away, picking and loading' },
+    { href: 'planning.html', label: 'Planning', note: 'Forecast and master plan' },
     { href: 'finance-build-log.html', label: 'Build log', note: 'Step by step, repeatable' },
     { href: 'opening-data.html', label: 'Opening data', note: 'The connected opening plan' }
   ] }

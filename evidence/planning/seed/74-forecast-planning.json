@@ -1,0 +1,27 @@
+{
+  "company": "SCI",
+  "why": "After Christmas the workshop plans the next season. A demand forecast tells Planning Optimization what to make and buy, and the plan is turned into real orders.",
+  "parameters": { "disableAllPlanningProcesses": false, "masterPlan": "MasterPlan", "includeDemandForecast": true, "forecastModel": "SEASON27", "planningOptimization": true },
+  "coverageGroup": { "GroupId": "SEASON", "name": "Weekly season buckets", "coverageCode": "Period", "periodDays": 7, "timeFenceDays": 120, "negativeDays": 7, "positiveDays": 120 },
+  "itemSettings": { "coverageGroup": "SEASON", "appliesTo": "toy, sweet, spare, packaging and material items used by the season", "defaultOrderTypeProduction": ["SLEIGH-HAMPER", "NORTHSTAR-HORSE", "CONSTELLATION-PUZZLE", "CAROL-MUSIC-BOX", "ROCKER"], "defaultVendor": { "STARLIGHT-PUZZLE": "200010" } },
+  "forecast": [
+    { "item": "SLEIGH-HAMPER", "quantity": 60, "unit": "ea", "date": "2027-01-11", "site": "DEPOT", "warehouse": "SLEIGHDOCK" },
+    { "item": "STARLIGHT-PUZZLE", "quantity": 90, "unit": "ea", "date": "2027-01-11", "site": "DEPOT", "warehouse": "SLEIGHDOCK" },
+    { "item": "NORTHSTAR-HORSE", "color": "Red", "quantity": 40, "unit": "ea", "date": "2027-01-18", "site": "NORTH", "warehouse": "FINTOYS" },
+    { "item": "CONSTELLATION-PUZZLE", "quantity": 30, "unit": "ea", "date": "2027-01-18", "site": "NORTH", "warehouse": "FINTOYS" },
+    { "item": "CAROL-MUSIC-BOX", "quantity": 20, "unit": "ea", "date": "2027-02-01", "site": "NORTH", "warehouse": "FINTOYS" },
+    { "item": "MIDNIGHT-TRUFFLE", "quantity": 600, "unit": "box", "date": "2027-02-01", "site": "SWEET", "warehouse": "FINSWEETS" },
+    { "item": "SLEIGH-RUNNER", "quantity": 10, "unit": "ea", "date": "2027-02-01", "site": "STABLE", "warehouse": "SPARES" }
+  ],
+  "firmed": [
+    { "item": "SLEIGH-HAMPER", "quantity": 35, "order": "900005", "type": "Production order", "delivery": "2027-01-11" },
+    { "item": "NORTHSTAR-HORSE", "quantity": 21, "order": "900004", "type": "Production order", "delivery": "2027-01-15" },
+    { "item": "MIDNIGHT-TRUFFLE", "quantity": 29.25, "unit": "kg", "order": "910002", "type": "Batch order", "delivery": "2027-01-29" }
+  ],
+  "purchase": { "order": "410010", "vendor": "200010", "item": "STARLIGHT-PUZZLE", "quantity": 54, "price": 6, "receipt": "2027-01-11" },
+  "stillPlanned": [
+    { "item": "CONSTELLATION-PUZZLE", "quantity": 15, "date": "2027-01-18" },
+    { "item": "CAROL-MUSIC-BOX", "quantity": 12, "date": "2027-02-01" },
+    { "item": "SLEIGH-RUNNER", "quantity": 4, "date": "2027-02-01" }
+  ]
+}

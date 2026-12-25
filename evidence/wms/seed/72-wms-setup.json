@@ -1,0 +1,43 @@
+{
+  "company": "SCI",
+  "why": "The depot gets advanced warehousing so goods arrive, are put away, picked and loaded as directed work.",
+  "globalRecords": {
+    "storageDimensionGroup": { "name": "SITEWHS", "warehouseManagementProcesses": true, "activeDimensions": ["Site", "Warehouse", "Location", "Inventory status", "License plate"] },
+    "reservationHierarchy": { "name": "DEPOTSTD", "levels": ["InventSiteId", "InventStatusId", "InventLocationId", "wMSLocationId", "LicensePlateId"] }
+  },
+  "inventoryStatuses": [ { "id": "Available", "blocking": false }, { "id": "Blocked", "blocking": true } ],
+  "warehouse": { "WarehouseId": "SLEIGHDOCK", "name": "Sleigh loading dock", "site": "DEPOT", "warehouseManagement": true, "defaultInventoryStatus": "Available", "releaseReservationRequirement": "NotApplicable" },
+  "locationTypes": ["STAGE", "DOOR"],
+  "locationFormat": { "id": "PLAIN", "segments": 1, "length": 10 },
+  "locationProfiles": [
+    { "id": "BULK", "name": "Pallet shelves", "licensePlateTracking": true, "mixedItems": true, "mixedStatuses": true },
+    { "id": "STAGE", "name": "Staging lanes", "licensePlateTracking": true },
+    { "id": "DOOR", "name": "Loading doors", "licensePlateTracking": true },
+    { "id": "USER", "name": "Elf in transit", "licensePlateTracking": true },
+    { "id": "PICKFACE", "name": "Pick face shelves", "licensePlateTracking": false, "mixedItems": true, "mixedStatuses": true, "cycleCounting": true }
+  ],
+  "locations": [
+    { "location": "RECV01", "profile": "BULK" }, { "location": "PACKOUT", "profile": "BULK", "note": "default production finished goods location" },
+    { "location": "BULK01", "profile": "BULK", "sort": 10 }, { "location": "BULK02", "profile": "BULK", "sort": 20 }, { "location": "BULK03", "profile": "BULK", "sort": 30 },
+    { "location": "STAGE01", "profile": "STAGE" }, { "location": "DOOR01", "profile": "DOOR" },
+    { "location": "PICK01", "profile": "PICKFACE", "sort": 1 }, { "location": "PICK02", "profile": "PICKFACE", "sort": 2 }
+  ],
+  "warehouseParameters": { "userLocationProfile": "USER", "stagingLocationType": "STAGE", "finalShippingLocationType": "DOOR", "defaultInventoryStatus": "Available" },
+  "workClasses": [ { "id": "DEPOTPUT", "type": "Production put away" }, { "id": "DEPOTPICK", "type": "Sales orders" } ],
+  "workTemplates": [ { "id": "DEPOT-PUTAWAY", "lines": ["Pick", "Put"], "workClass": "DEPOTPUT" }, { "id": "DEPOT-PICK", "lines": ["Pick", "Put"], "workClass": "DEPOTPICK" } ],
+  "locationDirectives": [
+    { "name": "Parcels to shelves", "orderType": "Finished goods put away", "workType": "Put", "action": "Any shelf", "query": "Location BULK*" },
+    { "name": "Pick from shelves", "orderType": "Sales orders", "workType": "Pick", "action": "Shelf with stock", "query": "Location PICK*" },
+    { "name": "Load at the door", "orderType": "Sales orders", "workType": "Put", "scope": "All", "action": "Loading door", "query": "Location DOOR01" }
+  ],
+  "waveTemplate": { "id": "DEPOTSHIP", "type": "Shipping", "automation": ["create wave", "process wave", "release wave"], "methods": ["validateWave", "createLoads", "allocateWave", "createWork"] },
+  "unitSequenceGroup": { "id": "PARCEL", "units": ["ea"] },
+  "products": [
+    { "item": "STARLIGHT-PUZZLE", "name": "Starlight jigsaw puzzle, 500 pieces", "purchasePrice": 6, "salesPrice": 14, "modelGroup": "FIFO", "itemGroup": "FINTOY", "reservationHierarchy": "DEPOTSTD", "storageDimensionGroup": "SITEWHS" },
+    { "item": "SLEIGH-HAMPER", "name": "Christmas Eve gift hamper", "salesPrice": 22, "modelGroup": "FIFO", "itemGroup": "FINTOY", "reservationHierarchy": "DEPOTSTD", "storageDimensionGroup": "SITEWHS" }
+  ],
+  "bom": { "bom": "610007", "item": "SLEIGH-HAMPER", "productionSite": "DEPOT", "lines": [ { "item": "WRAP-PAPER", "quantity": 1.5, "unit": "m", "from": "DEPOT/WRAPPING" }, { "item": "RIBBON", "quantity": 1, "unit": "m", "from": "DEPOT/WRAPPING" } ], "activeFrom": "2026-01-01", "approver": "000104" },
+  "journalName": { "name": "ARRIVAL", "type": "Warehouse management arrival" },
+  "worker": { "personnelNumber": "000105", "name": "Nia Snowdon", "workUser": "NSNOWDON", "defaultWarehouse": "SLEIGHDOCK", "menu": "Dock", "menuItems": ["Put parcels away", "Pick and load"] },
+  "numberSequence": { "code": "S-RTW", "reference": "Release to warehouse", "format": "######", "company": "SCI" }
+}

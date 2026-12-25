@@ -6,6 +6,9 @@
  * Only add things that really happened.
  */
 window.SCI_NEWS = [
+  { date: '2026-12-25', category: 'Configuration', title: 'Planning next Christmas', text: 'A forecast for seven products and a planning run propose what to make and what to buy. Hampers and rocking horses are now production orders, truffles a batch order, and puzzles are on order.', link: 'planning.html', label: 'Planning' },
+  { date: '2026-12-25', category: 'Testing', title: 'First parcels through the dock', text: 'An order for 15 gift hampers and 24 puzzles went from release to picking, loading, shipping and invoice.', link: 'warehouse.html', label: 'Follow the order' },
+  { date: '2026-12-25', category: 'Configuration', title: 'The sleigh dock is open', text: 'A new warehouse with directed put-away, pick faces, waves and a loading door, run by Nia Snowdon.', link: 'warehouse.html', label: 'Warehouse' },
   { date: '2026-12-25', category: 'Website', title: "A What's new page", text: 'Dated updates from the workshop, with filters for configuration, testing, video production, finished videos and the website.' },
   { date: '2026-12-25', category: 'Website', title: 'Behind the scenes opens up', text: 'The build pages are online, with real Dynamics 365 screenshots, the seed data and a step by step build log.', link: 'finance-build-log.html', label: 'Read the build log' },
   { date: '2026-12-25', category: 'Testing', title: 'Cream held at the door', text: 'A new lot of cream powder read 6.2 percent moisture against a limit of 4.0. It failed its quality order and all 30 kg moved to quarantine. The truffle batch and the toys passed theirs.', link: 'quality.html', label: 'See the quality chapter' },
