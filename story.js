@@ -125,7 +125,7 @@ window.SCI_STORY = {
       ],
       phases: [0, 1, 2],
       videos: [
-        { id: "ch01-e1-blank-ledger", title: "The morning the ledger was blank", synopsis: "Meet Santa and the crew facing an empty office, a full mailbag and one year to get ready.", format: "Story", minutes: 1, host: "santa", status: "in-production", src: "", poster: "" },
+        { id: "ch01-e1-blank-ledger", title: "The morning the ledger was blank", synopsis: "Meet Santa and the crew facing an empty office, a full mailbag and one year to get ready.", format: "Story", minutes: 2, host: "santa", status: "ready", src: "videos/ch01-e1-blank-ledger.mp4", poster: "videos/ch01-e1-blank-ledger.jpg" },
         { id: "ch01-e2-look-first", title: "Look before you build", synopsis: "Tomas walks through the starting point: which capabilities are available, which are switched on and where the team will need help.", format: "Walkthrough", minutes: 7, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch01-e3-wish-to-doorstep", title: "From a wish to a doorstep", synopsis: "Follow one letter along the whole process map and meet the teams that take turns with it.", format: "Story", minutes: 5, host: "pip", status: "planned", src: "", poster: "" }
       ]
@@ -234,7 +234,7 @@ window.SCI_STORY = {
       phases: [7, 8],
       videos: [
         { id: "ch04-e1-two-horses", title: "Red horse, blue horse", synopsis: "Pip sorts out variants, units and tracking for the first products in the catalog.", format: "Story", minutes: 4, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch04-e2-release", title: "A product family is born", synopsis: "Create a product master, add variants and release them with the settings each workshop needs.", format: "Walkthrough", minutes: 9, host: "pip", status: "planned", src: "", poster: "" },
+        { id: "ch04-e2-release", title: "A product family is born", synopsis: "Create a product master, add variants and release them with the settings each workshop needs.", format: "Walkthrough", minutes: 9, host: "pip", status: "ready", src: "videos/ch04-e2-release.mp4", poster: "videos/ch04-e2-release.jpg" },
         { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 11, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch04-e4-village-map", title: "Mapping the storerooms", synopsis: "Set up sites, warehouses and inventory dimensions so stock always has an address.", format: "Walkthrough", minutes: 8, host: "agnes", status: "planned", src: "", poster: "" }
       ]
@@ -308,7 +308,7 @@ window.SCI_STORY = {
       phases: [11, 12],
       videos: [
         { id: "ch06-e1-inside-a-horse", title: "What goes into a rocking horse", synopsis: "Pip takes one horse apart and puts it back together as a BOM and a route.", format: "Story", minutes: 4, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch06-e2-bom-route", title: "Saw, paint, sand", synopsis: "Set up resources, a multilevel BOM and a route, including the brass bell the neighboring smith finishes.", format: "Walkthrough", minutes: 10, host: "pip", status: "planned", src: "", poster: "" },
+        { id: "ch06-e2-bom-route", title: "Saw, paint, sand", synopsis: "Set up resources, a multilevel BOM and a route, including the brass bell the neighboring smith finishes.", format: "Walkthrough", minutes: 10, host: "pip", status: "ready", src: "videos/ch06-e2-bom-route.mp4", poster: "videos/ch06-e2-bom-route.jpg" },
         { id: "ch06-e3-cocoa-balance", title: "Balancing the cocoa", synopsis: "See how potency changes the quantities in a formula and how co-products and by-products are recorded.", format: "Deep dive", minutes: 13, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch06-e4-cost", title: "The cost of one horse", synopsis: "Calculate a standard cost and follow how material and labor post during production.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" }
       ]
@@ -344,7 +344,7 @@ window.SCI_STORY = {
       phases: [13, 14],
       videos: [
         { id: "ch07-e1-high-reading", title: "A high reading at the loading door", synopsis: "One pallet of cream powder starts an investigation that the whole village follows.", format: "Story", minutes: 4, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch07-e2-scan-and-store", title: "Scan, label, shelve", synopsis: "Receive a pallet in the mobile app and follow the put-away work to its location.", format: "Walkthrough", minutes: 8, host: "nia", status: "planned", src: "", poster: "" },
+        { id: "ch07-e2-scan-and-store", title: "Scan, label, shelve", synopsis: "Shelve a finished pallet, then pick an order and load it at the door, all on the handheld.", format: "Walkthrough", minutes: 3, host: "nia", status: "ready", src: "videos/ch07-e2-scan-and-store.mp4", poster: "videos/ch07-e2-scan-and-store.jpg" },
         { id: "ch07-e3-hold-decide", title: "Hold, investigate, decide", synopsis: "Run the quality order, raise a nonconformance and choose what happens to the lot.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch07-e4-trace", title: "Where did this truffle come from?", synopsis: "Trace a batch back to its ingredients and forward to every box that left the village.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
       ]
