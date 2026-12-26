@@ -307,7 +307,7 @@ window.SCI_STORY = {
       ],
       phases: [11, 12],
       videos: [
-        { id: "ch06-e1-inside-a-horse", title: "What goes into a rocking horse", synopsis: "Pip takes one horse apart and puts it back together as a BOM and a route.", format: "Story", minutes: 4, host: "pip", status: "planned", src: "", poster: "" },
+        { id: "ch06-e1-inside-a-horse", title: "What goes into a rocking horse", synopsis: "Pip takes one horse apart and puts it back together as a BOM and a route.", format: "Story", minutes: 4, host: "pip", status: "in-production", src: "", poster: "" },
         { id: "ch06-e2-bom-route", title: "Saw, paint, sand", synopsis: "Set up resources, a multilevel BOM and a route, including the brass bell the neighboring smith finishes.", format: "Walkthrough", minutes: 10, host: "pip", status: "ready", src: "videos/ch06-e2-bom-route.mp4", poster: "videos/ch06-e2-bom-route.jpg" },
         { id: "ch06-e3-cocoa-balance", title: "Balancing the cocoa", synopsis: "See how potency changes the quantities in a formula and how co-products and by-products are recorded.", format: "Deep dive", minutes: 13, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch06-e4-cost", title: "The cost of one horse", synopsis: "Calculate a standard cost and follow how material and labor post during production.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" }
@@ -416,7 +416,7 @@ window.SCI_STORY = {
       ],
       phases: [16],
       videos: [
-        { id: "ch09-e1-three-busy", title: "Same village, different rhythms", synopsis: "Look around the toy workshop, the confectionery and the wrapping depot in their busiest week so far.", format: "Story", minutes: 5, host: "pip", status: "planned", src: "", poster: "" },
+        { id: "ch09-e1-three-busy", title: "Same village, different rhythms", synopsis: "Look around the toy workshop, the confectionery and the wrapping depot in their busiest week so far.", format: "Story", minutes: 5, host: "pip", status: "ready", src: "videos/ch09-e1-three-busy.mp4", poster: "videos/ch09-e1-three-busy.jpg" },
         { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 10, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch09-e3-truffle-batch", title: "A batch of Midnight Truffles", synopsis: "Follow a batch order through weighing, cooking, quality checks and dated stock.", format: "Walkthrough", minutes: 11, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch09-e4-signals-and-sleds", title: "Ribbon on signal, sleds to order", synopsis: "Compare kanban replenishment with a configured and engineered sled built for one museum.", format: "Deep dive", minutes: 13, host: "tomas", status: "planned", src: "", poster: "" }

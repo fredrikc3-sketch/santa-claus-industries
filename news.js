@@ -6,6 +6,7 @@
  * Only add things that really happened.
  */
 window.SCI_NEWS = [
+  { date: '2026-12-26', category: 'Video completion', title: 'Same village, different rhythms', text: 'July in the village: see toys made to order, sweets by the batch and wrapping supplies replenished by signal, in the Chapter 9 story episode.', link: 'videos.html', label: 'Watch the episode' },
   { date: '2026-12-25', category: 'Video completion', title: 'Five new story episodes', text: 'Follow one letter in From a wish to a doorstep, settle on one company in How many companies does Christmas need?, hire the team in Help wanted in the village, name the toys in Red horse, blue horse, and find a second cocoa source in The cocoa ship is late. The ledger, product and recipe walkthroughs now open and close with the crew.', link: 'videos.html', label: 'Watch the episodes' },
   { date: '2026-12-25', category: 'Video completion', title: 'Four more episodes are ready to watch', text: 'Meet the crew in The morning the ledger was blank, see the rocking horse become a product family, follow its materials and route in Saw, paint, sand, and join Nia on the handheld in Scan, label, shelve.', link: 'videos.html', label: 'Watch the episodes' },
   { date: '2026-12-25', category: 'Video completion', title: 'Laying the ledger is ready to watch', text: 'Tomas walks through the finance foundation in Dynamics 365: one chart of accounts, dimensions for each line of business, the account structure, fiscal periods and exchange rates.', link: 'chapter.html?c=one-company', label: 'Watch the episode' },
