@@ -127,7 +127,7 @@ window.SCI_STORY = {
       videos: [
         { id: "ch01-e1-blank-ledger", title: "The morning the ledger was blank", synopsis: "Meet Santa and the crew facing an empty office, a full mailbag and one year to get ready.", format: "Story", minutes: 2, host: "santa", status: "ready", src: "videos/ch01-e1-blank-ledger.mp4", poster: "videos/ch01-e1-blank-ledger.jpg" },
         { id: "ch01-e2-look-first", title: "Look before you build", synopsis: "Tomas walks through the starting point: which capabilities are available, which are switched on and where the team will need help.", format: "Walkthrough", minutes: 7, host: "tomas", status: "planned", src: "", poster: "" },
-        { id: "ch01-e3-wish-to-doorstep", title: "From a wish to a doorstep", synopsis: "Follow one letter along the whole process map and meet the teams that take turns with it.", format: "Story", minutes: 5, host: "pip", status: "planned", src: "", poster: "" }
+        { id: "ch01-e3-wish-to-doorstep", title: "From a wish to a doorstep", synopsis: "Follow one letter along the whole process map and meet the teams that take turns with it.", format: "Story", minutes: 5, host: "pip", status: "ready", src: "videos/ch01-e3-wish-to-doorstep.mp4", poster: "videos/ch01-e3-wish-to-doorstep.jpg" }
       ]
     },
     {
@@ -161,7 +161,7 @@ window.SCI_STORY = {
       ],
       phases: [3, 4, 5],
       videos: [
-        { id: "ch02-e1-how-many-companies", title: "How many companies does Christmas need?", synopsis: "Santa argues for five sets of books while the crew weighs owners, filings and reporting.", format: "Story", minutes: 4, host: "tomas", status: "planned", src: "", poster: "" },
+        { id: "ch02-e1-how-many-companies", title: "How many companies does Christmas need?", synopsis: "Santa argues for five sets of books while the crew weighs owners, filings and reporting.", format: "Story", minutes: 2, host: "tomas", status: "ready", src: "videos/ch02-e1-how-many-companies.mp4", poster: "videos/ch02-e1-how-many-companies.jpg" },
         { id: "ch02-e2-ledger", title: "Laying the ledger", synopsis: "Build the chart of accounts, dimensions, currency and calendar that later transactions post against.", format: "Walkthrough", minutes: 10, host: "agnes", status: "ready", src: "videos/ch02-e2-ledger.mp4", poster: "videos/ch02-e2-ledger.jpg" },
         { id: "ch02-e3-keys", title: "Who holds which key", synopsis: "Set up number sequences, roles, duties and approvals, then see each team's workspace and printed documents.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch02-e4-data", title: "Moving information safely", synopsis: "See how data entities, data packages, APIs and business events bring information in and out, and how batch jobs run on schedule.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" }
@@ -198,7 +198,7 @@ window.SCI_STORY = {
       ],
       phases: [6],
       videos: [
-        { id: "ch03-e1-help-wanted", title: "Help wanted in the village", synopsis: "Agnes plans the seasonal hiring wave while Nia recruits for a team that pulls a sleigh.", format: "Story", minutes: 4, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch03-e1-help-wanted", title: "Help wanted in the village", synopsis: "Agnes plans the seasonal hiring wave while Nia recruits for a team that pulls a sleigh.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "videos/ch03-e1-help-wanted.mp4", poster: "videos/ch03-e1-help-wanted.jpg" },
         { id: "ch03-e2-first-week", title: "A new elf's first week", synopsis: "Follow a hire from position and employment record to onboarding tasks, training and self-service.", format: "Walkthrough", minutes: 9, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch03-e3-certified", title: "Cleared for flight", synopsis: "Nia records skills and certificates and checks that every flight role is covered by someone qualified.", format: "Walkthrough", minutes: 7, host: "nia", status: "planned", src: "", poster: "" }
       ]
@@ -233,7 +233,7 @@ window.SCI_STORY = {
       ],
       phases: [7, 8],
       videos: [
-        { id: "ch04-e1-two-horses", title: "Red horse, blue horse", synopsis: "Pip sorts out variants, units and tracking for the first products in the catalog.", format: "Story", minutes: 4, host: "pip", status: "planned", src: "", poster: "" },
+        { id: "ch04-e1-two-horses", title: "Red horse, blue horse", synopsis: "Pip sorts out variants, units and tracking for the first products in the catalog.", format: "Story", minutes: 2, host: "pip", status: "ready", src: "videos/ch04-e1-two-horses.mp4", poster: "videos/ch04-e1-two-horses.jpg" },
         { id: "ch04-e2-release", title: "A product family is born", synopsis: "Create a product master, add variants and release them with the settings each workshop needs.", format: "Walkthrough", minutes: 9, host: "pip", status: "ready", src: "videos/ch04-e2-release.mp4", poster: "videos/ch04-e2-release.jpg" },
         { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 11, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch04-e4-village-map", title: "Mapping the storerooms", synopsis: "Set up sites, warehouses and inventory dimensions so stock always has an address.", format: "Walkthrough", minutes: 8, host: "agnes", status: "planned", src: "", poster: "" }
@@ -270,7 +270,7 @@ window.SCI_STORY = {
       ],
       phases: [9, 10],
       videos: [
-        { id: "ch05-e1-late-ship", title: "The cocoa ship is late", synopsis: "Agnes has a promise to keep and a single supplier who cannot meet it.", format: "Story", minutes: 4, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch05-e1-late-ship", title: "The cocoa ship is late", synopsis: "Agnes has a promise to keep and a single supplier who cannot meet it.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "videos/ch05-e1-late-ship.mp4", poster: "videos/ch05-e1-late-ship.jpg" },
         { id: "ch05-e2-second-source", title: "Choosing a second source", synopsis: "Qualify a supplier, run a request for quotation and turn the best reply into a purchase agreement.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch05-e3-req-to-invoice", title: "From request to paid invoice", synopsis: "An elf asks for paint, the purchase order goes out and the invoice is matched before payment.", format: "Walkthrough", minutes: 9, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch05-e4-true-cost", title: "What the cocoa really costs", synopsis: "Bring freight, duties and rebates into the picture and review how each supplier performs.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
