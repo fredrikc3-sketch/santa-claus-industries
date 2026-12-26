@@ -65,7 +65,7 @@
     return u;
   };
   const stepHtml = (p, s, n) => {
-    const g = p.guide, file = s.art || (D.stepArt || {})[s.icon];
+    const g = p.guide, file = s.art || (g.art || {})[s.icon] || (D.stepArt || {})[s.icon];
     const op = s.route && p.route ? p.route.ops.find(o => o.no === s.route) : null;
     const uses = (s.uses || []).map(u => usesOf(p, u)).map(u => `<li><span>${esc(part(u.item).name)}</span> ${qtyHtml(u.qty, u.unit, u.made ? 'gives ' : '')}</li>`).join('');
     return `<li class="step" data-tone="${(n - 1) % 5}"><div class="step-vis"><span class="step-no" aria-hidden="true">${n}</span>${file ? pic(file, s.title, 'step-photo') : icon(s.icon)}</div>

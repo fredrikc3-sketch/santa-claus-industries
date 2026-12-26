@@ -9,12 +9,12 @@
  * Pictures: files in art/products/ (hero-*, parts-*, step-*), written by art/prepare-products.js.
  *   product.hero      big photo, 3:2
  *   inside.image      the parts picture; inside.style 'scene' for a photo, otherwise a cut-out on a light panel
- *   stepArt           step photos by icon name. Add a file name (for example cut: 'step-cut') and every step with that icon
- *                     shows the photo instead of its drawn icon. A single step can also carry its own art: 'step-name'.
+ *   stepArt           step photos by icon name, shared by every product. A guide's own art list (same shape) comes first,
+ *                     and a single step can also carry its own art: 'step-name'. A step without a photo shows its drawn icon.
  */
 window.SCI_PRODUCTS = {
   art: 'art/products/',
-  stepArt: {},
+  stepArt: { box: 'step-box' },
 
   parts: {
     'BIRCH-BLOCK': { name: 'Turned birch body blank', from: 'Cedar Ridge Timber Cooperative' },
@@ -64,6 +64,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'About fifteen minutes at the bench for each horse. Check that a rocker pair is ready before you begin.',
+        art: { rocker: 'step-horse-rocker', cut: 'step-horse-cut', paint: 'step-horse-paint', assemble: 'step-horse-assemble' },
         aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Along the grain, along the grain! Then the finish goes on smooth as silk. Ooh, I love that bit!' },
         steps: [
           { title: 'Check the rocker pair', icon: 'rocker', text: 'Each pair is cut from half a birch block and finished with 0.01 L of finish. It has its own parts list above, so it waits ready on the shelf. Make sure there is a pair for this horse.', uses: [{ item: 'ROCKER', qty: 1, unit: 'ea' }] },
@@ -84,7 +85,7 @@ window.SCI_PRODUCTS = {
       facts: [['Item number', 'CONSTELLATION-PUZZLE'], ['Made at', 'Northern Toy Workshop'], ['Parts list', 'Bill of materials 610003']],
       hero: 'hero-constellation-puzzle', heroAlt: 'A maple puzzle marked with red constellations, one piece lifted out, with three loose pieces and an open red gift carton beside it.',
       inside: {
-        image: 'parts-constellation-puzzle', style: 'scene', alt: 'The finished puzzle on a workbench with loose pieces and its red gift carton.',
+        image: 'parts-constellation-puzzle', style: 'scene', alt: 'The parts of a Constellation puzzle laid out: a plain maple panel, a tin of red finish with a brush and a flat red gift carton.',
         title: 'Bill of materials 610003', per: 'for one puzzle',
         lines: [
           { item: 'MAPLE-PANEL', qty: 1, unit: 'ea' },
@@ -94,6 +95,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'Four short steps from a maple panel to a boxed puzzle.',
+        art: { cut: 'step-puzzle-cut', paint: 'step-puzzle-paint', assemble: 'step-puzzle-check' },
         aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Sand those edges, gently now! No squeaks, no scratches, just click, click, click!' },
         steps: [
           { title: 'Cut the pieces', icon: 'cut', text: 'Cut the maple panel into interlocking pieces and sand every edge until the pieces slide together smoothly.', uses: ['MAPLE-PANEL'] },
@@ -124,6 +126,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'Five steps, and the last one is the best: listening to the first carol.',
+        art: { cut: 'step-music-cut', paint: 'step-music-paint', assemble: 'step-music-assemble', movement: 'step-music-movement' },
         aside: { img: 'art/web/cast-elf-maker.webp', alt: 'Pip, the master elf maker', who: 'Pip, master elf maker', tip: 'Wind it up, gently, gently... and listen! Let the whole carol play before you pack it. Worth every note!' },
         steps: [
           { title: 'Cut and shape', icon: 'cut', text: 'Cut the maple panel into a lid, four sides and a base. Shape finger joints on the side edges so the corners lock together.', uses: ['MAPLE-PANEL'] },
@@ -154,6 +157,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'Four quick steps at the wrapping table.',
+        art: { ruler: 'step-hamper-measure', wrap: 'step-hamper-wrap', ribbon: 'step-hamper-ribbon', shelf: 'step-hamper-shelf' },
         aside: { img: 'art/web/village-wrapping-depot.webp', alt: 'The Wrapping Depot', who: 'From the Wrapping Depot', tip: 'Crease the folds sharply and the bow will sit proudly on top.' },
         steps: [
           { title: 'Measure the paper', icon: 'ruler', text: 'Roll out 1.5 m of printed wrapping paper on the wrapping table and cut it straight with scissors.', uses: ['WRAP-PAPER'] },
@@ -171,7 +175,7 @@ window.SCI_PRODUCTS = {
       short: 'Dark cocoa truffles in 250 g boxes.',
       about: 'A dark cocoa assortment made from three ingredients. It is made by the batch, and the shells left from the cocoa go to the stable as bedding. A retail box holds 250 g and the truffles are at their best within 90 days.',
       facts: [['Item number', 'MIDNIGHT-TRUFFLE'], ['Made at', 'Confectionery Hall'], ['Formula', '620001, 100 kg batch'], ['Route', '630002'], ['Tracked by', 'Batch number']],
-      hero: 'hero-midnight-truffle', heroAlt: 'A copper bowl of melted dark chocolate and a row of finished truffles in front of the Confectionery Hall.',
+      hero: 'hero-midnight-truffle', heroAlt: 'An open red gift box of dark chocolate truffles with a copper bowl of melted chocolate in the Confectionery Hall.',
       inside: {
         image: 'parts-midnight-truffle', alt: 'A copper bowl of melted cocoa liquor beside bowls of cane sugar and cream powder.',
         title: 'Formula 620001', per: 'for a 100 kg batch',
@@ -192,6 +196,7 @@ window.SCI_PRODUCTS = {
       },
       guide: {
         intro: 'Everything here is for one 100 kg batch. Each ingredient and each finished batch carries a batch number, so any box can be traced back to what went into it.',
+        art: { scale: 'step-truffle-weigh', cook: 'step-truffle-cook', temper: 'step-truffle-temper', shells: 'step-truffle-shells', box: 'step-truffle-box' },
         aside: { img: 'art/web/village-confectionery.webp', alt: 'The Confectionery Hall', who: 'From the Confectionery Hall', tip: 'Keep the kettle moving and the chocolate stays glossy.' },
         steps: [
           { title: 'Weigh the batch', icon: 'scale', text: 'Weigh out the three ingredients for a 100 kg batch and note the batch number of each one.', uses: ['COCOA-LIQUOR', 'CANE-SUGAR', 'CREAM-POWDER'] },

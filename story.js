@@ -125,7 +125,7 @@ window.SCI_STORY = {
       ],
       phases: [0, 1, 2],
       videos: [
-        { id: "ch01-e1-blank-ledger", title: "The morning the ledger was blank", synopsis: "Meet Santa and the crew facing an empty office, a full mailbag and one year to get ready.", format: "Story", minutes: 4, host: "santa", status: "planned", src: "", poster: "" },
+        { id: "ch01-e1-blank-ledger", title: "The morning the ledger was blank", synopsis: "Meet Santa and the crew facing an empty office, a full mailbag and one year to get ready.", format: "Story", minutes: 1, host: "santa", status: "in-production", src: "", poster: "" },
         { id: "ch01-e2-look-first", title: "Look before you build", synopsis: "Tomas walks through the starting point: which capabilities are available, which are switched on and where the team will need help.", format: "Walkthrough", minutes: 7, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch01-e3-wish-to-doorstep", title: "From a wish to a doorstep", synopsis: "Follow one letter along the whole process map and meet the teams that take turns with it.", format: "Story", minutes: 5, host: "pip", status: "planned", src: "", poster: "" }
       ]
