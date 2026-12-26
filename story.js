@@ -307,7 +307,7 @@ window.SCI_STORY = {
       ],
       phases: [11, 12],
       videos: [
-        { id: "ch06-e1-inside-a-horse", title: "What goes into a rocking horse", synopsis: "Pip takes one horse apart and puts it back together as a BOM and a route.", format: "Story", minutes: 4, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch06-e1-inside-a-horse", title: "What goes into a rocking horse", synopsis: "Pip takes one horse apart and puts it back together as a BOM and a route.", format: "Story", minutes: 4, host: "pip", status: "ready", src: "videos/ch06-e1-inside-a-horse.mp4", poster: "videos/ch06-e1-inside-a-horse.jpg" },
         { id: "ch06-e2-bom-route", title: "Saw, paint, sand", synopsis: "Set up resources, a multilevel BOM and a route, including the brass bell the neighboring smith finishes.", format: "Walkthrough", minutes: 10, host: "pip", status: "ready", src: "videos/ch06-e2-bom-route.mp4", poster: "videos/ch06-e2-bom-route.jpg" },
         { id: "ch06-e3-cocoa-balance", title: "Balancing the cocoa", synopsis: "See how potency changes the quantities in a formula and how co-products and by-products are recorded.", format: "Deep dive", minutes: 13, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch06-e4-cost", title: "The cost of one horse", synopsis: "Calculate a standard cost and follow how material and labor post during production.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" }
@@ -343,7 +343,7 @@ window.SCI_STORY = {
       ],
       phases: [13, 14],
       videos: [
-        { id: "ch07-e1-high-reading", title: "A high reading at the loading door", synopsis: "One pallet of cream powder starts an investigation that the whole village follows.", format: "Story", minutes: 4, host: "pip", status: "planned", src: "", poster: "" },
+        { id: "ch07-e1-high-reading", title: "A high reading at the loading door", synopsis: "One pallet of cream powder starts an investigation that the whole village follows.", format: "Story", minutes: 4, host: "pip", status: "ready", src: "videos/ch07-e1-high-reading.mp4", poster: "videos/ch07-e1-high-reading.jpg" },
         { id: "ch07-e2-scan-and-store", title: "Scan, label, shelve", synopsis: "Shelve a finished pallet, then pick an order and load it at the door, all on the handheld.", format: "Walkthrough", minutes: 3, host: "nia", status: "ready", src: "videos/ch07-e2-scan-and-store.mp4", poster: "videos/ch07-e2-scan-and-store.jpg" },
         { id: "ch07-e3-hold-decide", title: "Hold, investigate, decide", synopsis: "Run the quality order, raise a nonconformance and choose what happens to the lot.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch07-e4-trace", title: "Where did this truffle come from?", synopsis: "Trace a batch back to its ingredients and forward to every box that left the village.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
@@ -453,7 +453,7 @@ window.SCI_STORY = {
       ],
       phases: [17],
       videos: [
-        { id: "ch10-e1-letter-to-order", title: "A letter becomes an order", synopsis: "Winter Market, North Star Toy Cooperative and Harbor Hearth each ask for something different.", format: "Story", minutes: 4, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch10-e1-letter-to-order", title: "A letter becomes an order", synopsis: "Winter Market, North Star Toy Cooperative and Harbor Hearth each ask for something different.", format: "Story", minutes: 4, host: "agnes", status: "ready", src: "videos/ch10-e1-letter-to-order.mp4", poster: "videos/ch10-e1-letter-to-order.jpg" },
         { id: "ch10-e2-quote-promise", title: "Quote, agree, promise", synopsis: "Build a quotation, apply pricing and discounts and confirm a date from available stock.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch10-e3-wave-pick-pack", title: "Wave, pick, pack", synopsis: "Release a wave and follow it from handheld picking to packed containers and a load.", format: "Walkthrough", minutes: 11, host: "nia", status: "planned", src: "", poster: "" },
         { id: "ch10-e4-missing-star", title: "The puzzle with a missing star", synopsis: "Process a return, issue the credit and follow up an overdue invoice with care.", format: "Walkthrough", minutes: 8, host: "agnes", status: "planned", src: "", poster: "" }
