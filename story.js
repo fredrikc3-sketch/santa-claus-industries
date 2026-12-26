@@ -601,7 +601,7 @@ window.SCI_STORY = {
       ],
       phases: [20, 21],
       videos: [
-        { id: "ch14-e1-cracked-runner", title: "A crack in the runner", synopsis: "Nia's morning inspection changes the plan for flight week.", format: "Story", minutes: 4, host: "nia", status: "planned", src: "", poster: "" },
+        { id: "ch14-e1-cracked-runner", title: "A crack in the runner", synopsis: "Nia's morning inspection changes the plan for flight week.", format: "Story", minutes: 4, host: "nia", status: "ready", src: "videos/ch14-e1-cracked-runner.mp4", poster: "videos/ch14-e1-cracked-runner.jpg" },
         { id: "ch14-e2-sleigh-loads", title: "Building the sleigh loads", synopsis: "Consolidate shipments, rate the routes and schedule carriers across the regions.", format: "Walkthrough", minutes: 11, host: "nia", status: "planned", src: "", poster: "" },
         { id: "ch14-e3-fix-it", title: "Fix it before it flies", synopsis: "Take a maintenance request through scheduling, spare parts and completion.", format: "Walkthrough", minutes: 9, host: "nia", status: "planned", src: "", poster: "" },
         { id: "ch14-e4-new-sled", title: "New sled in, old sled out", synopsis: "Follow a sled through acquisition and depreciation, lease a delivery truck and retire an old friend.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
@@ -638,7 +638,7 @@ window.SCI_STORY = {
       ],
       phases: [22],
       videos: [
-        { id: "ch15-e1-close-november", title: "Close November, enjoy December", synopsis: "Agnes lays out what has to agree before the village can relax.", format: "Story", minutes: 4, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch15-e1-close-november", title: "Close November, enjoy December", synopsis: "Agnes lays out what has to agree before the village can relax.", format: "Story", minutes: 4, host: "agnes", status: "ready", src: "videos/ch15-e1-close-november.mp4", poster: "videos/ch15-e1-close-november.jpg" },
         { id: "ch15-e2-cash", title: "Payments, receipts and the bank", synopsis: "Settle supplier and customer balances and reconcile the bank account.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch15-e3-month-end", title: "A calm month end", synopsis: "Work through the close tasks, check inventory and project postings and produce the statements.", format: "Deep dive", minutes: 14, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch15-e4-sister-company", title: "A sister company across the sea", synopsis: "Explore intercompany orders, currencies and consolidation for a future sister company.", format: "Deep dive", minutes: 11, host: "tomas", status: "planned", src: "", poster: "" }
