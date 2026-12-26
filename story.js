@@ -162,7 +162,7 @@ window.SCI_STORY = {
       phases: [3, 4, 5],
       videos: [
         { id: "ch02-e1-how-many-companies", title: "How many companies does Christmas need?", synopsis: "Santa argues for five sets of books while the crew weighs owners, filings and reporting.", format: "Story", minutes: 4, host: "tomas", status: "planned", src: "", poster: "" },
-        { id: "ch02-e2-ledger", title: "Laying the ledger", synopsis: "Build the chart of accounts, dimensions, currency and calendar that later transactions post against.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch02-e2-ledger", title: "Laying the ledger", synopsis: "Build the chart of accounts, dimensions, currency and calendar that later transactions post against.", format: "Walkthrough", minutes: 10, host: "agnes", status: "ready", src: "videos/ch02-e2-ledger.mp4", poster: "videos/ch02-e2-ledger.jpg" },
         { id: "ch02-e3-keys", title: "Who holds which key", synopsis: "Set up number sequences, roles, duties and approvals, then see each team's workspace and printed documents.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch02-e4-data", title: "Moving information safely", synopsis: "See how data entities, data packages, APIs and business events bring information in and out, and how batch jobs run on schedule.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" }
       ]

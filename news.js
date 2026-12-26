@@ -6,6 +6,7 @@
  * Only add things that really happened.
  */
 window.SCI_NEWS = [
+  { date: '2026-12-25', category: 'Video completion', title: 'Laying the ledger is ready to watch', text: 'Tomas walks through the finance foundation in Dynamics 365: one chart of accounts, dimensions for each line of business, the account structure, fiscal periods and exchange rates.', link: 'chapter.html?c=one-company', label: 'Watch the episode' },
   { date: '2026-12-25', category: 'Website', title: 'A picture for every step', text: 'All five making and wrapping guides now show each step in the workshop, with new photos for the Midnight Truffle and the Constellation puzzle.', link: 'products.html', label: 'See the guides' },
   { date: '2026-12-25', category: 'Website', title: 'The crew has new voices', text: 'Pip, Nia, Agnes and Tomas each have their own expressive voice, and Pip has a whole set of livelier lines. Click them to hear.', link: 'character.html', label: 'Meet the crew' },
   { date: '2026-12-25', category: 'Testing', title: 'The books agree with the business', text: 'Bank, receivables, payables, stock, projects and assets all reconcile to the 2026 trial balance.', link: 'reconciliation.html', label: 'Reconciliation' },
