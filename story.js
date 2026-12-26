@@ -380,7 +380,7 @@ window.SCI_STORY = {
       ],
       phases: [15],
       videos: [
-        { id: "ch08-e1-wish-letters", title: "Letters in June", synopsis: "Santa turns old delivery lists and new wish letters into a view of the winter ahead.", format: "Story", minutes: 4, host: "santa", status: "planned", src: "", poster: "" },
+        { id: "ch08-e1-wish-letters", title: "Letters in June", synopsis: "Santa turns old delivery lists and new wish letters into a view of the winter ahead.", format: "Story", minutes: 4, host: "santa", status: "ready", src: "videos/ch08-e1-wish-letters.mp4", poster: "videos/ch08-e1-wish-letters.jpg" },
         { id: "ch08-e2-forecast-to-plan", title: "From forecast to planned orders", synopsis: "Run Planning Optimization, read the planned orders and see the coverage rules behind them.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch08-e3-sanding-bottleneck", title: "The overbooked sanding bench", synopsis: "Use finite capacity and action messages to spread the work and keep the promised dates.", format: "Deep dive", minutes: 12, host: "pip", status: "planned", src: "", poster: "" }
       ]
@@ -528,7 +528,7 @@ window.SCI_STORY = {
       ],
       phases: [18],
       videos: [
-        { id: "ch12-e1-helpers-for-hire", title: "Helpers for hire", synopsis: "The elves take their know-how to other holiday teams.", format: "Story", minutes: 4, host: "tomas", status: "planned", src: "", poster: "" },
+        { id: "ch12-e1-helpers-for-hire", title: "Helpers for hire", synopsis: "The elves take their know-how to other holiday teams.", format: "Story", minutes: 4, host: "tomas", status: "ready", src: "videos/ch12-e1-helpers-for-hire.mp4", poster: "videos/ch12-e1-helpers-for-hire.jpg" },
         { id: "ch12-e2-lantern-quote", title: "Quoting the Lantern Festival", synopsis: "Turn a quotation into a fixed-price contract with a work breakdown and a named team.", format: "Walkthrough", minutes: 10, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch12-e3-shelf-hours", title: "Elf on the Shelf, hour by hour", synopsis: "Capture time and expenses on a time-and-material engagement and raise the invoice.", format: "Walkthrough", minutes: 8, host: "pip", status: "planned", src: "", poster: "" },
         { id: "ch12-e4-revenue", title: "When the work counts as earned", synopsis: "Follow revenue recognition, forecasts and margin through to project closure.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" }
@@ -674,7 +674,7 @@ window.SCI_STORY = {
       ],
       phases: [23, 24, 25],
       videos: [
-        { id: "ch16-e1-night-everything-meets", title: "One night, every team", synopsis: "The whole village counts down to take-off.", format: "Story", minutes: 6, host: "santa", status: "planned", src: "", poster: "" },
+        { id: "ch16-e1-night-everything-meets", title: "One night, every team", synopsis: "The whole village counts down to take-off.", format: "Story", minutes: 6, host: "santa", status: "ready", src: "videos/ch16-e1-night-everything-meets.mp4", poster: "videos/ch16-e1-night-everything-meets.jpg" },
         { id: "ch16-e2-year-in-view", title: "Twelve months at a glance", synopsis: "Look back across the year's orders, delays and holds and see how each one was resolved.", format: "Walkthrough", minutes: 9, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch16-e3-all-agree", title: "Stock, books and sleigh agree", synopsis: "Reconcile inventory with the ledger, check project costs and confirm every parcel on the load.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
       ]
@@ -713,7 +713,7 @@ window.SCI_STORY = {
         { id: "ch17-e1-cocoa-lessons", title: "Cocoa and lessons learned", synopsis: "The crew compares what it planned with what happened and picks its improvements.", format: "Story", minutes: 5, host: "santa", status: "planned", src: "", poster: "" },
         { id: "ch17-e2-ask-the-year", title: "Asking about the year", synopsis: "Explore analytics and Copilot questions on sales, stock and delivery.", format: "Walkthrough", minutes: 9, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch17-e3-around-core", title: "Apps around the core", synopsis: "Connect Power Platform and neighboring Dynamics 365 applications to the processes that need them.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" },
-        { id: "ch17-e4-playbook", title: "The playbook for next January", synopsis: "Tomas hands over the documentation, the reusable setup and the lessons so the next year can begin.", format: "Story", minutes: 5, host: "tomas", status: "planned", src: "", poster: "" }
+        { id: "ch17-e4-playbook", title: "The playbook for next January", synopsis: "Tomas hands over the documentation, the reusable setup and the lessons so the next year can begin.", format: "Story", minutes: 5, host: "tomas", status: "ready", src: "videos/ch17-e4-playbook.mp4", poster: "videos/ch17-e4-playbook.jpg" }
       ]
     }
   ],
