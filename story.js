@@ -163,7 +163,7 @@ window.SCI_STORY = {
       videos: [
         { id: "ch02-e1-how-many-companies", title: "How many companies does Christmas need?", synopsis: "Santa argues for five sets of books while the crew weighs owners, filings and reporting.", format: "Story", minutes: 2, host: "tomas", status: "ready", src: "videos/ch02-e1-how-many-companies.mp4", poster: "videos/ch02-e1-how-many-companies.jpg" },
         { id: "ch02-e2-ledger", title: "Laying the ledger", synopsis: "Build the chart of accounts, dimensions, currency and calendar that later transactions post against.", format: "Walkthrough", minutes: 10, host: "agnes", status: "ready", src: "videos/ch02-e2-ledger.mp4", poster: "videos/ch02-e2-ledger.jpg" },
-        { id: "ch02-e3-keys", title: "Who holds which key", synopsis: "Set up number sequences, roles, duties and approvals, then see each team's workspace and printed documents.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch02-e3-keys", title: "Who holds which key", synopsis: "Set up number sequences, roles, duties and approvals, then see each team's workspace and printed documents.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" },
         { id: "ch02-e4-data", title: "Moving information safely", synopsis: "See how data entities, data packages, APIs and business events bring information in and out, and how batch jobs run on schedule.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" }
       ]
     },
@@ -491,7 +491,7 @@ window.SCI_STORY = {
       ],
       phases: [9, 17, 20],
       videos: [
-        { id: "ch11-e1-shelves-abroad", title: "Truffles on distant shelves", synopsis: "The first chains write in, and the crew works out what it takes to supply them.", format: "Story", minutes: 5, host: "santa", status: "planned", src: "", poster: "" },
+        { id: "ch11-e1-shelves-abroad", title: "Truffles on distant shelves", synopsis: "The first chains write in, and the crew works out what it takes to supply them.", format: "Story", minutes: 5, host: "santa", status: "ready", src: "videos/ch11-e1-shelves-abroad.mp4", poster: "videos/ch11-e1-shelves-abroad.jpg" },
         { id: "ch11-e2-chain-terms", title: "Terms each chain can trust", synopsis: "Set up sales agreements, prices, discounts and a rebate, then enter the seasonal order in the chain's currency.", format: "Walkthrough", minutes: 11, host: "agnes", status: "planned", src: "", poster: "" },
         { id: "ch11-e3-fresh-waves", title: "Fresh on arrival", synopsis: "Plan demand, reserve batches that meet each customer's sellable days, release waves and book international freight.", format: "Deep dive", minutes: 13, host: "nia", status: "planned", src: "", poster: "" },
         { id: "ch11-e4-after-delivery", title: "After the delivery", synopsis: "Settle the rebate, invoice with local tax, process a return and follow up a late payment.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" }
@@ -565,7 +565,7 @@ window.SCI_STORY = {
       ],
       phases: [19],
       videos: [
-        { id: "ch13-e1-own-project", title: "The project Santa pays for", synopsis: "Santa explains why the biggest night of the year deserves a plan of its own.", format: "Story", minutes: 4, host: "santa", status: "planned", src: "", poster: "" },
+        { id: "ch13-e1-own-project", title: "The project Santa pays for", synopsis: "Santa explains why the biggest night of the year deserves a plan of its own.", format: "Story", minutes: 4, host: "santa", status: "ready", src: "videos/ch13-e1-own-project.mp4", poster: "videos/ch13-e1-own-project.jpg" },
         { id: "ch13-e2-plan-night", title: "Planning the big night", synopsis: "Build the work breakdown, set the budget and see budget control respond to a rising feed price.", format: "Walkthrough", minutes: 9, host: "santa", status: "planned", src: "", poster: "" },
         { id: "ch13-e3-count-once", title: "Counting each horse once", synopsis: "Move stocked toys into the project and follow the accounting from inventory to project cost.", format: "Deep dive", minutes: 11, host: "agnes", status: "planned", src: "", poster: "" }
       ]
@@ -710,7 +710,7 @@ window.SCI_STORY = {
       ],
       phases: [26, 27, 28, 29, 30],
       videos: [
-        { id: "ch17-e1-cocoa-lessons", title: "Cocoa and lessons learned", synopsis: "The crew compares what it planned with what happened and picks its improvements.", format: "Story", minutes: 5, host: "santa", status: "planned", src: "", poster: "" },
+        { id: "ch17-e1-cocoa-lessons", title: "Cocoa and lessons learned", synopsis: "The crew compares what it planned with what happened and picks its improvements.", format: "Story", minutes: 5, host: "santa", status: "ready", src: "videos/ch17-e1-cocoa-lessons.mp4", poster: "videos/ch17-e1-cocoa-lessons.jpg" },
         { id: "ch17-e2-ask-the-year", title: "Asking about the year", synopsis: "Explore analytics and Copilot questions on sales, stock and delivery.", format: "Walkthrough", minutes: 9, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch17-e3-around-core", title: "Apps around the core", synopsis: "Connect Power Platform and neighboring Dynamics 365 applications to the processes that need them.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch17-e4-playbook", title: "The playbook for next January", synopsis: "Tomas hands over the documentation, the reusable setup and the lessons so the next year can begin.", format: "Story", minutes: 5, host: "tomas", status: "ready", src: "videos/ch17-e4-playbook.mp4", poster: "videos/ch17-e4-playbook.jpg" }

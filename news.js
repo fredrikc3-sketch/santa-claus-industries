@@ -6,6 +6,7 @@
  * Only add things that really happened.
  */
 window.SCI_NEWS = [
+  { date: '2026-12-26', category: 'Video completion', title: 'Distant shelves and Project Christmas', text: 'Three new story episodes: the crew gets ready to supply its first supermarket chains in Truffles on distant shelves, plans the big night in The project Santa pays for, and picks improvements for next season in Cocoa and lessons learned.', link: 'videos.html', label: 'Watch the episodes' },
   { date: '2026-12-26', category: 'Video completion', title: 'From June letters to next January', text: 'Four new story episodes: Santa plans the winter ahead in Letters in June, the elves take their know-how to other holiday teams in Helpers for hire, the village counts down in One night, every team, and Tomas writes it all down in The playbook for next January.', link: 'videos.html', label: 'Watch the episodes' },
   { date: '2026-12-26', category: 'Video completion', title: 'Recipes, quality and orders', text: 'Three new story episodes: Pip takes a toy apart in What goes into a rocking horse, a cream powder delivery is checked and held in A high reading at the loading door, and three customer letters turn into orders in A letter becomes an order.', link: 'videos.html', label: 'Watch the episodes' },
   { date: '2026-12-26', category: 'Video completion', title: 'Same village, different rhythms', text: 'July in the village: see toys made to order, sweets by the batch and wrapping supplies replenished by signal, in the Chapter 9 story episode.', link: 'videos.html', label: 'Watch the episode' },
