@@ -126,7 +126,7 @@ window.SCI_STORY = {
       phases: [0, 1, 2],
       videos: [
         { id: "ch01-e1-blank-ledger", title: "The morning the ledger was blank", synopsis: "Meet Santa and the crew facing an empty office, a full mailbag and one year to get ready.", format: "Story", minutes: 2, host: "santa", status: "ready", src: "videos/ch01-e1-blank-ledger.mp4", poster: "videos/ch01-e1-blank-ledger.jpg" },
-        { id: "ch01-e2-look-first", title: "Look before you build", synopsis: "Tomas walks through the starting point: which capabilities are available, which are switched on and where the team will need help.", format: "Walkthrough", minutes: 7, host: "tomas", status: "planned", src: "", poster: "" },
+        { id: "ch01-e2-look-first", title: "Look before you build", synopsis: "Tomas walks through the starting point: which capabilities are available, which are switched on and where the team will need help.", format: "Walkthrough", minutes: 7, host: "tomas", status: "in-production", src: "", poster: "" },
         { id: "ch01-e3-wish-to-doorstep", title: "From a wish to a doorstep", synopsis: "Follow one letter along the whole process map and meet the teams that take turns with it.", format: "Story", minutes: 5, host: "pip", status: "ready", src: "videos/ch01-e3-wish-to-doorstep.mp4", poster: "videos/ch01-e3-wish-to-doorstep.jpg" }
       ]
     },
@@ -164,7 +164,7 @@ window.SCI_STORY = {
         { id: "ch02-e1-how-many-companies", title: "How many companies does Christmas need?", synopsis: "Santa argues for five sets of books while the crew weighs owners, filings and reporting.", format: "Story", minutes: 2, host: "tomas", status: "ready", src: "videos/ch02-e1-how-many-companies.mp4", poster: "videos/ch02-e1-how-many-companies.jpg" },
         { id: "ch02-e2-ledger", title: "Laying the ledger", synopsis: "Build the chart of accounts, dimensions, currency and calendar that later transactions post against.", format: "Walkthrough", minutes: 10, host: "agnes", status: "ready", src: "videos/ch02-e2-ledger.mp4", poster: "videos/ch02-e2-ledger.jpg" },
         { id: "ch02-e3-keys", title: "Who holds which key", synopsis: "Set up number sequences, roles, duties and approvals, then see each team's workspace and printed documents.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" },
-        { id: "ch02-e4-data", title: "Moving information safely", synopsis: "See how data entities, data packages, APIs and business events bring information in and out, and how batch jobs run on schedule.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" }
+        { id: "ch02-e4-data", title: "Moving information safely", synopsis: "See how data entities, data packages, APIs and business events bring information in and out, and how batch jobs run on schedule.", format: "Deep dive", minutes: 12, host: "tomas", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -199,8 +199,8 @@ window.SCI_STORY = {
       phases: [6],
       videos: [
         { id: "ch03-e1-help-wanted", title: "Help wanted in the village", synopsis: "Agnes plans the seasonal hiring wave while Nia recruits for a team that pulls a sleigh.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "videos/ch03-e1-help-wanted.mp4", poster: "videos/ch03-e1-help-wanted.jpg" },
-        { id: "ch03-e2-first-week", title: "A new elf's first week", synopsis: "Follow a hire from position and employment record to onboarding tasks, training and self-service.", format: "Walkthrough", minutes: 9, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch03-e3-certified", title: "Cleared for flight", synopsis: "Nia records skills and certificates and checks that every flight role is covered by someone qualified.", format: "Walkthrough", minutes: 7, host: "nia", status: "planned", src: "", poster: "" }
+        { id: "ch03-e2-first-week", title: "A new elf's first week", synopsis: "Follow a hire from position and employment record to onboarding tasks, training and self-service.", format: "Walkthrough", minutes: 9, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch03-e3-certified", title: "Cleared for flight", synopsis: "Nia records skills and certificates and checks that every flight role is covered by someone qualified.", format: "Walkthrough", minutes: 7, host: "nia", status: "in-production", src: "", poster: "" }
       ]
     },
     {
