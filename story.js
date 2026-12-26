@@ -235,8 +235,8 @@ window.SCI_STORY = {
       videos: [
         { id: "ch04-e1-two-horses", title: "Red horse, blue horse", synopsis: "Pip sorts out variants, units and tracking for the first products in the catalog.", format: "Story", minutes: 2, host: "pip", status: "ready", src: "videos/ch04-e1-two-horses.mp4", poster: "videos/ch04-e1-two-horses.jpg" },
         { id: "ch04-e2-release", title: "A product family is born", synopsis: "Create a product master, add variants and release them with the settings each workshop needs.", format: "Walkthrough", minutes: 9, host: "pip", status: "ready", src: "videos/ch04-e2-release.mp4", poster: "videos/ch04-e2-release.jpg" },
-        { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 11, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch04-e4-village-map", title: "Mapping the storerooms", synopsis: "Set up sites, warehouses and inventory dimensions so stock always has an address.", format: "Walkthrough", minutes: 8, host: "agnes", status: "planned", src: "", poster: "" }
+        { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 11, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch04-e4-village-map", title: "Mapping the storerooms", synopsis: "Set up sites, warehouses and inventory dimensions so stock always has an address.", format: "Walkthrough", minutes: 8, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -271,7 +271,7 @@ window.SCI_STORY = {
       phases: [9, 10],
       videos: [
         { id: "ch05-e1-late-ship", title: "The cocoa ship is late", synopsis: "Agnes has a promise to keep and a single supplier who cannot meet it.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "videos/ch05-e1-late-ship.mp4", poster: "videos/ch05-e1-late-ship.jpg" },
-        { id: "ch05-e2-second-source", title: "Choosing a second source", synopsis: "Qualify a supplier, run a request for quotation and turn the best reply into a purchase agreement.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch05-e2-second-source", title: "Choosing a second source", synopsis: "Qualify a supplier, run a request for quotation and turn the best reply into a purchase agreement.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
         { id: "ch05-e3-req-to-invoice", title: "From request to paid invoice", synopsis: "An elf asks for paint, the purchase order goes out and the invoice is matched before payment.", format: "Walkthrough", minutes: 9, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch05-e4-true-cost", title: "What the cocoa really costs", synopsis: "Bring freight, duties and rebates into the picture and review how each supplier performs.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
       ]
@@ -531,7 +531,7 @@ window.SCI_STORY = {
         { id: "ch12-e1-helpers-for-hire", title: "Helpers for hire", synopsis: "The elves take their know-how to other holiday teams.", format: "Story", minutes: 4, host: "tomas", status: "ready", src: "videos/ch12-e1-helpers-for-hire.mp4", poster: "videos/ch12-e1-helpers-for-hire.jpg" },
         { id: "ch12-e2-lantern-quote", title: "Quoting the Lantern Festival", synopsis: "Turn a quotation into a fixed-price contract with a work breakdown and a named team.", format: "Walkthrough", minutes: 10, host: "tomas", status: "planned", src: "", poster: "" },
         { id: "ch12-e3-shelf-hours", title: "Elf on the Shelf, hour by hour", synopsis: "Capture time and expenses on a time-and-material engagement and raise the invoice.", format: "Walkthrough", minutes: 8, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch12-e4-revenue", title: "When the work counts as earned", synopsis: "Follow revenue recognition, forecasts and margin through to project closure.", format: "Deep dive", minutes: 12, host: "tomas", status: "planned", src: "", poster: "" }
+        { id: "ch12-e4-revenue", title: "When the work counts as earned", synopsis: "Follow revenue recognition, forecasts and margin through to project closure.", format: "Deep dive", minutes: 12, host: "tomas", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -675,8 +675,8 @@ window.SCI_STORY = {
       phases: [23, 24, 25],
       videos: [
         { id: "ch16-e1-night-everything-meets", title: "One night, every team", synopsis: "The whole village counts down to take-off.", format: "Story", minutes: 6, host: "santa", status: "ready", src: "videos/ch16-e1-night-everything-meets.mp4", poster: "videos/ch16-e1-night-everything-meets.jpg" },
-        { id: "ch16-e2-year-in-view", title: "Twelve months at a glance", synopsis: "Look back across the year's orders, delays and holds and see how each one was resolved.", format: "Walkthrough", minutes: 9, host: "tomas", status: "planned", src: "", poster: "" },
-        { id: "ch16-e3-all-agree", title: "Stock, books and sleigh agree", synopsis: "Reconcile inventory with the ledger, check project costs and confirm every parcel on the load.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
+        { id: "ch16-e2-year-in-view", title: "Twelve months at a glance", synopsis: "Look back across the year's orders, delays and holds and see how each one was resolved.", format: "Walkthrough", minutes: 9, host: "tomas", status: "in-production", src: "", poster: "" },
+        { id: "ch16-e3-all-agree", title: "Stock, books and sleigh agree", synopsis: "Reconcile inventory with the ledger, check project costs and confirm every parcel on the load.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
     {
