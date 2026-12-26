@@ -456,7 +456,7 @@ window.SCI_STORY = {
         { id: "ch10-e1-letter-to-order", title: "A letter becomes an order", synopsis: "Winter Market, North Star Toy Cooperative and Harbor Hearth each ask for something different.", format: "Story", minutes: 4, host: "agnes", status: "ready", src: "videos/ch10-e1-letter-to-order.mp4", poster: "videos/ch10-e1-letter-to-order.jpg" },
         { id: "ch10-e2-quote-promise", title: "Quote, agree, promise", synopsis: "Build a quotation, apply pricing and discounts and confirm a date from available stock.", format: "Walkthrough", minutes: 9, host: "agnes", status: "in-production", src: "", poster: "" },
         { id: "ch10-e3-wave-pick-pack", title: "Wave, pick, pack", synopsis: "Release a wave and follow it from handheld picking to packed containers and a load.", format: "Walkthrough", minutes: 11, host: "nia", status: "planned", src: "", poster: "" },
-        { id: "ch10-e4-missing-star", title: "The puzzle with a missing star", synopsis: "Process a return, issue the credit and follow up an overdue invoice with care.", format: "Walkthrough", minutes: 8, host: "agnes", status: "planned", src: "", poster: "" }
+        { id: "ch10-e4-missing-star", title: "The puzzle with a missing star", synopsis: "Process a return, issue the credit and follow up an overdue invoice with care.", format: "Walkthrough", minutes: 8, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -492,9 +492,9 @@ window.SCI_STORY = {
       phases: [9, 17, 20],
       videos: [
         { id: "ch11-e1-shelves-abroad", title: "Truffles on distant shelves", synopsis: "The first chains write in, and the crew works out what it takes to supply them.", format: "Story", minutes: 5, host: "santa", status: "ready", src: "videos/ch11-e1-shelves-abroad.mp4", poster: "videos/ch11-e1-shelves-abroad.jpg" },
-        { id: "ch11-e2-chain-terms", title: "Terms each chain can trust", synopsis: "Set up sales agreements, prices, discounts and a rebate, then enter the seasonal order in the chain's currency.", format: "Walkthrough", minutes: 11, host: "agnes", status: "planned", src: "", poster: "" },
-        { id: "ch11-e3-fresh-waves", title: "Fresh on arrival", synopsis: "Plan demand, reserve batches that meet each customer's sellable days, release waves and book international freight.", format: "Deep dive", minutes: 13, host: "nia", status: "planned", src: "", poster: "" },
-        { id: "ch11-e4-after-delivery", title: "After the delivery", synopsis: "Settle the rebate, invoice with local tax, process a return and follow up a late payment.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" }
+        { id: "ch11-e2-chain-terms", title: "Terms each chain can trust", synopsis: "Set up sales agreements, prices, discounts and a rebate, then enter the seasonal order in the chain's currency.", format: "Walkthrough", minutes: 11, host: "agnes", status: "in-production", src: "", poster: "" },
+        { id: "ch11-e3-fresh-waves", title: "Fresh on arrival", synopsis: "Plan demand, reserve batches that meet each customer's sellable days, release waves and book international freight.", format: "Deep dive", minutes: 13, host: "nia", status: "in-production", src: "", poster: "" },
+        { id: "ch11-e4-after-delivery", title: "After the delivery", synopsis: "Settle the rebate, invoice with local tax, process a return and follow up a late payment.", format: "Walkthrough", minutes: 9, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -530,7 +530,7 @@ window.SCI_STORY = {
       videos: [
         { id: "ch12-e1-helpers-for-hire", title: "Helpers for hire", synopsis: "The elves take their know-how to other holiday teams.", format: "Story", minutes: 4, host: "tomas", status: "ready", src: "videos/ch12-e1-helpers-for-hire.mp4", poster: "videos/ch12-e1-helpers-for-hire.jpg" },
         { id: "ch12-e2-lantern-quote", title: "Quoting the Lantern Festival", synopsis: "Turn a quotation into a fixed-price contract with a work breakdown and a named team.", format: "Walkthrough", minutes: 10, host: "tomas", status: "planned", src: "", poster: "" },
-        { id: "ch12-e3-shelf-hours", title: "Elf on the Shelf, hour by hour", synopsis: "Capture time and expenses on a time-and-material engagement and raise the invoice.", format: "Walkthrough", minutes: 8, host: "pip", status: "planned", src: "", poster: "" },
+        { id: "ch12-e3-shelf-hours", title: "Elf on the Shelf, hour by hour", synopsis: "Capture time and expenses on a time-and-material engagement and raise the invoice.", format: "Walkthrough", minutes: 8, host: "pip", status: "in-production", src: "", poster: "" },
         { id: "ch12-e4-revenue", title: "When the work counts as earned", synopsis: "Follow revenue recognition, forecasts and margin through to project closure.", format: "Deep dive", minutes: 12, host: "tomas", status: "in-production", src: "", poster: "" }
       ]
     },
