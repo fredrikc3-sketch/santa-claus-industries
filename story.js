@@ -381,8 +381,8 @@ window.SCI_STORY = {
       phases: [15],
       videos: [
         { id: "ch08-e1-wish-letters", title: "Letters in June", synopsis: "Santa turns old delivery lists and new wish letters into a view of the winter ahead.", format: "Story", minutes: 4, host: "santa", status: "ready", src: "videos/ch08-e1-wish-letters.mp4", poster: "videos/ch08-e1-wish-letters.jpg" },
-        { id: "ch08-e2-forecast-to-plan", title: "From forecast to planned orders", synopsis: "Run Planning Optimization, read the planned orders and see the coverage rules behind them.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
-        { id: "ch08-e3-sanding-bottleneck", title: "The overbooked sanding bench", synopsis: "Use finite capacity and action messages to spread the work and keep the promised dates.", format: "Deep dive", minutes: 12, host: "pip", status: "planned", src: "", poster: "" }
+        { id: "ch08-e2-forecast-to-plan", title: "From forecast to planned orders", synopsis: "Run Planning Optimization, read the planned orders and see the coverage rules behind them.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
+        { id: "ch08-e3-sanding-bottleneck", title: "The overbooked sanding bench", synopsis: "Use finite capacity and action messages to spread the work and keep the promised dates.", format: "Deep dive", minutes: 12, host: "pip", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -417,9 +417,9 @@ window.SCI_STORY = {
       phases: [16],
       videos: [
         { id: "ch09-e1-three-busy", title: "Same village, different rhythms", synopsis: "Look around the toy workshop, the confectionery and the wrapping depot in their busiest week so far.", format: "Story", minutes: 5, host: "pip", status: "ready", src: "videos/ch09-e1-three-busy.mp4", poster: "videos/ch09-e1-three-busy.jpg" },
-        { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 10, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch09-e3-truffle-batch", title: "A batch of Midnight Truffles", synopsis: "Follow a batch order through weighing, cooking, quality checks and dated stock.", format: "Walkthrough", minutes: 11, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch09-e4-signals-and-sleds", title: "Ribbon on signal, sleds to order", synopsis: "Compare kanban replenishment with a configured and engineered sled built for one museum.", format: "Deep dive", minutes: 13, host: "tomas", status: "planned", src: "", poster: "" }
+        { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 10, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch09-e3-truffle-batch", title: "A batch of Midnight Truffles", synopsis: "Follow a batch order through weighing, cooking, quality checks and dated stock.", format: "Walkthrough", minutes: 11, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch09-e4-signals-and-sleds", title: "Ribbon on signal, sleds to order", synopsis: "Compare kanban replenishment with a configured and engineered sled built for one museum.", format: "Deep dive", minutes: 13, host: "tomas", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -454,7 +454,7 @@ window.SCI_STORY = {
       phases: [17],
       videos: [
         { id: "ch10-e1-letter-to-order", title: "A letter becomes an order", synopsis: "Winter Market, North Star Toy Cooperative and Harbor Hearth each ask for something different.", format: "Story", minutes: 4, host: "agnes", status: "ready", src: "videos/ch10-e1-letter-to-order.mp4", poster: "videos/ch10-e1-letter-to-order.jpg" },
-        { id: "ch10-e2-quote-promise", title: "Quote, agree, promise", synopsis: "Build a quotation, apply pricing and discounts and confirm a date from available stock.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" },
+        { id: "ch10-e2-quote-promise", title: "Quote, agree, promise", synopsis: "Build a quotation, apply pricing and discounts and confirm a date from available stock.", format: "Walkthrough", minutes: 9, host: "agnes", status: "in-production", src: "", poster: "" },
         { id: "ch10-e3-wave-pick-pack", title: "Wave, pick, pack", synopsis: "Release a wave and follow it from handheld picking to packed containers and a load.", format: "Walkthrough", minutes: 11, host: "nia", status: "planned", src: "", poster: "" },
         { id: "ch10-e4-missing-star", title: "The puzzle with a missing star", synopsis: "Process a return, issue the credit and follow up an overdue invoice with care.", format: "Walkthrough", minutes: 8, host: "agnes", status: "planned", src: "", poster: "" }
       ]
