@@ -272,8 +272,8 @@ window.SCI_STORY = {
       videos: [
         { id: "ch05-e1-late-ship", title: "The cocoa ship is late", synopsis: "Agnes has a promise to keep and a single supplier who cannot meet it.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "videos/ch05-e1-late-ship.mp4", poster: "videos/ch05-e1-late-ship.jpg" },
         { id: "ch05-e2-second-source", title: "Choosing a second source", synopsis: "Qualify a supplier, run a request for quotation and turn the best reply into a purchase agreement.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
-        { id: "ch05-e3-req-to-invoice", title: "From request to paid invoice", synopsis: "An elf asks for paint, the purchase order goes out and the invoice is matched before payment.", format: "Walkthrough", minutes: 9, host: "tomas", status: "planned", src: "", poster: "" },
-        { id: "ch05-e4-true-cost", title: "What the cocoa really costs", synopsis: "Bring freight, duties and rebates into the picture and review how each supplier performs.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
+        { id: "ch05-e3-req-to-invoice", title: "From request to paid invoice", synopsis: "An elf asks for paint, the purchase order goes out and the invoice is matched before payment.", format: "Walkthrough", minutes: 9, host: "tomas", status: "in-production", src: "", poster: "" },
+        { id: "ch05-e4-true-cost", title: "What the cocoa really costs", synopsis: "Bring freight, duties and rebates into the picture and review how each supplier performs.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -309,8 +309,8 @@ window.SCI_STORY = {
       videos: [
         { id: "ch06-e1-inside-a-horse", title: "What goes into a rocking horse", synopsis: "Pip takes one horse apart and puts it back together as a BOM and a route.", format: "Story", minutes: 4, host: "pip", status: "ready", src: "videos/ch06-e1-inside-a-horse.mp4", poster: "videos/ch06-e1-inside-a-horse.jpg" },
         { id: "ch06-e2-bom-route", title: "Saw, paint, sand", synopsis: "Set up resources, a multilevel BOM and a route, including the brass bell the neighboring smith finishes.", format: "Walkthrough", minutes: 10, host: "pip", status: "ready", src: "videos/ch06-e2-bom-route.mp4", poster: "videos/ch06-e2-bom-route.jpg" },
-        { id: "ch06-e3-cocoa-balance", title: "Balancing the cocoa", synopsis: "See how potency changes the quantities in a formula and how co-products and by-products are recorded.", format: "Deep dive", minutes: 13, host: "pip", status: "planned", src: "", poster: "" },
-        { id: "ch06-e4-cost", title: "The cost of one horse", synopsis: "Calculate a standard cost and follow how material and labor post during production.", format: "Walkthrough", minutes: 9, host: "agnes", status: "planned", src: "", poster: "" }
+        { id: "ch06-e3-cocoa-balance", title: "Balancing the cocoa", synopsis: "See how potency changes the quantities in a formula and how co-products and by-products are recorded.", format: "Deep dive", minutes: 13, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch06-e4-cost", title: "The cost of one horse", synopsis: "Calculate a standard cost and follow how material and labor post during production.", format: "Walkthrough", minutes: 9, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
     {
@@ -345,8 +345,8 @@ window.SCI_STORY = {
       videos: [
         { id: "ch07-e1-high-reading", title: "A high reading at the loading door", synopsis: "One pallet of cream powder starts an investigation that the whole village follows.", format: "Story", minutes: 4, host: "pip", status: "ready", src: "videos/ch07-e1-high-reading.mp4", poster: "videos/ch07-e1-high-reading.jpg" },
         { id: "ch07-e2-scan-and-store", title: "Scan, label, shelve", synopsis: "Shelve a finished pallet, then pick an order and load it at the door, all on the handheld.", format: "Walkthrough", minutes: 3, host: "nia", status: "ready", src: "videos/ch07-e2-scan-and-store.mp4", poster: "videos/ch07-e2-scan-and-store.jpg" },
-        { id: "ch07-e3-hold-decide", title: "Hold, investigate, decide", synopsis: "Run the quality order, raise a nonconformance and choose what happens to the lot.", format: "Walkthrough", minutes: 10, host: "agnes", status: "planned", src: "", poster: "" },
-        { id: "ch07-e4-trace", title: "Where did this truffle come from?", synopsis: "Trace a batch back to its ingredients and forward to every box that left the village.", format: "Deep dive", minutes: 12, host: "agnes", status: "planned", src: "", poster: "" }
+        { id: "ch07-e3-hold-decide", title: "Hold, investigate, decide", synopsis: "Run the quality order, raise a nonconformance and choose what happens to the lot.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
+        { id: "ch07-e4-trace", title: "Where did this truffle come from?", synopsis: "Trace a batch back to its ingredients and forward to every box that left the village.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
     {
