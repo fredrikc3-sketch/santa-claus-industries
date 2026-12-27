@@ -11,5 +11,15 @@
   "nonConformance": { "number": "840001", "type": "Vendor", "problemType": "MOISTURE", "item": "CREAM-POWDER", "batch": "MC-261221", "defectiveQuantity": 30, "date": "2026-12-25", "status": "Approved", "approvedBy": "000102 Agnes Frost", "userWorkerLink": "PersonUsers already linked user Admin to Agnes Frost (worker 000102) before approval" },
   "diagnosticType": { "form": "InventTestDiagnosticType", "DiagnosticType": "SUPPLIER", "Description": "Supplier corrective action" },
   "correction": { "nonConformance": "840001", "diagnosticType": "SUPPLIER", "worker": "000102", "priority": "High", "requestedDate": "2027-01-08", "plannedDate": "2027-01-05", "shortTermSolution": true, "completed": "2026-12-25 19:22 UTC" },
-  "quarantineTransfer": { "journal": "750006", "JournalNameId": "Transfer", "item": "CREAM-POWDER", "batch": "MC-261221", "quantity": 30, "from": "SWEET / INGRED", "to": "SWEET / SWEET-QUAR", "date": "2026-12-25", "status": "Posted" }
+  "quarantineTransfer": { "journal": "750006", "JournalNameId": "Transfer", "item": "CREAM-POWDER", "batch": "MC-261221", "quantity": 30, "from": "SWEET / INGRED", "to": "SWEET / SWEET-QUAR", "date": "2026-12-25", "status": "Posted" },
+  "doorCheckLot": {
+    "why": "A second, small cream powder delivery is checked on all four door tests, so the story shows why a lot can fail for more than moisture. Records above stay unchanged.",
+    "batch": { "dataAreaId": "SCI", "ItemNumber": "CREAM-POWDER", "BatchNumber": "MC-261223", "ManufacturingDate": "2026-12-23", "BatchExpirationDate": "2027-09-19", "VendorBatchNumber": "MCI-5538" },
+    "purchaseOrder": { "order": "410011", "vendor": "200009", "productReceipt": "MCI-21063", "receiptDate": "2026-12-26", "site": "SWEET", "warehouse": "INGRED", "lines": [ { "ItemNumber": "CREAM-POWDER", "Quantity": 20, "Unit": "kg", "PurchasePrice": 4, "ItemBatchNumber": "MC-261223" } ], "posting": "seed/product_receipts.py 410011:MCI-21063:12/26/2026" },
+    "qualityOrder": { "number": "830006", "testGroup": "CREAM-IN", "reference": "Purchase order 410011, created automatically at product receipt", "results": { "MOISTURE": "6.2 percent against 0.5 to 4.0 (Fail)", "MILKFAT": "44.6 percent against at least 42 (Pass)", "FLAVOUR": "On profile (Pass)", "PACKAGING": "Torn liner (Fail)" }, "status": "Fail", "validatedBy": "000102 Agnes Frost", "note": "FLAVOUR needed its outcome re-entered (Off note then On profile) before the entity computed Pass" },
+    "nonConformance": { "number": "840002", "type": "Vendor", "problemType": "MOISTURE", "defectiveQuantity": 20, "date": "2026-12-26", "status": "Approved", "approvedBy": "000102 Agnes Frost" },
+    "correction": { "nonConformance": "840002", "diagnosticType": "SUPPLIER", "worker": "000102", "priority": "High", "requestedDate": "2027-01-09", "plannedDate": "2027-01-06", "shortTermSolution": true, "completed": false },
+    "quarantineTransfer": { "journal": "750201", "JournalNameId": "Transfer", "item": "CREAM-POWDER", "batch": "MC-261223", "quantity": 20, "from": "SWEET / INGRED", "to": "SWEET / SWEET-QUAR", "date": "2026-12-26", "status": "Posted" },
+    "onHandAfter": { "INGRED": 20, "SWEET-QUAR": 50 }
+  }
 }

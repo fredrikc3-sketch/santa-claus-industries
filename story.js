@@ -126,7 +126,7 @@ window.SCI_STORY = {
       phases: [0, 1, 2],
       videos: [
         { id: "ch01-e1-blank-ledger", title: "The morning the ledger was blank", synopsis: "Meet Santa and the crew facing an empty office, a full mailbag and one year to get ready.", format: "Story", minutes: 2, host: "santa", status: "ready", src: "videos/ch01-e1-blank-ledger.mp4", poster: "videos/ch01-e1-blank-ledger.jpg" },
-        { id: "ch01-e2-look-first", title: "Look before you build", synopsis: "Tomas walks through the starting point: which capabilities are available, which are switched on and where the team will need help.", format: "Walkthrough", minutes: 7, host: "tomas", status: "in-production", src: "", poster: "" },
+        { id: "ch01-e2-look-first", title: "Look before you build", synopsis: "Tomas walks through the starting point: which capabilities are available, which are switched on and where the team will need help.", format: "Walkthrough", minutes: 7, host: "tomas", status: "ready", src: "videos/ch01-e2-look-first.mp4", poster: "videos/ch01-e2-look-first.jpg" },
         { id: "ch01-e3-wish-to-doorstep", title: "From a wish to a doorstep", synopsis: "Follow one letter along the whole process map and meet the teams that take turns with it.", format: "Story", minutes: 5, host: "pip", status: "ready", src: "videos/ch01-e3-wish-to-doorstep.mp4", poster: "videos/ch01-e3-wish-to-doorstep.jpg" }
       ]
     },
@@ -164,7 +164,7 @@ window.SCI_STORY = {
         { id: "ch02-e1-how-many-companies", title: "How many companies does Christmas need?", synopsis: "Santa argues for five sets of books while the crew weighs owners, filings and reporting.", format: "Story", minutes: 2, host: "tomas", status: "ready", src: "videos/ch02-e1-how-many-companies.mp4", poster: "videos/ch02-e1-how-many-companies.jpg" },
         { id: "ch02-e2-ledger", title: "Laying the ledger", synopsis: "Build the chart of accounts, dimensions, currency and calendar that later transactions post against.", format: "Walkthrough", minutes: 10, host: "agnes", status: "ready", src: "videos/ch02-e2-ledger.mp4", poster: "videos/ch02-e2-ledger.jpg" },
         { id: "ch02-e3-keys", title: "Who holds which key", synopsis: "Set up number sequences, roles, duties and approvals, then see each team's workspace and printed documents.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" },
-        { id: "ch02-e4-data", title: "Moving information safely", synopsis: "See how data entities, data packages, APIs and business events bring information in and out, and how batch jobs run on schedule.", format: "Deep dive", minutes: 12, host: "tomas", status: "in-production", src: "", poster: "" }
+        { id: "ch02-e4-data", title: "Moving information safely", synopsis: "See how data entities, data packages, APIs and business events bring information in and out, and how batch jobs run on schedule.", format: "Deep dive", minutes: 12, host: "tomas", status: "ready", src: "videos/ch02-e4-data.mp4", poster: "videos/ch02-e4-data.jpg" }
       ]
     },
     {
@@ -199,8 +199,8 @@ window.SCI_STORY = {
       phases: [6],
       videos: [
         { id: "ch03-e1-help-wanted", title: "Help wanted in the village", synopsis: "Agnes plans the seasonal hiring wave while Nia recruits for a team that pulls a sleigh.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "videos/ch03-e1-help-wanted.mp4", poster: "videos/ch03-e1-help-wanted.jpg" },
-        { id: "ch03-e2-first-week", title: "A new elf's first week", synopsis: "Follow a hire from position and employment record to onboarding tasks, training and self-service.", format: "Walkthrough", minutes: 9, host: "pip", status: "in-production", src: "", poster: "" },
-        { id: "ch03-e3-certified", title: "Cleared for flight", synopsis: "Nia records skills and certificates and checks that every flight role is covered by someone qualified.", format: "Walkthrough", minutes: 7, host: "nia", status: "in-production", src: "", poster: "" }
+        { id: "ch03-e2-first-week", title: "A new elf's first week", synopsis: "Follow a hire from position and employment record to onboarding tasks, training and self-service.", format: "Walkthrough", minutes: 9, host: "pip", status: "ready", src: "videos/ch03-e2-first-week.mp4", poster: "videos/ch03-e2-first-week.jpg" },
+        { id: "ch03-e3-certified", title: "Cleared for flight", synopsis: "Nia records skills and certificates and checks that every flight role is covered by someone qualified.", format: "Walkthrough", minutes: 7, host: "nia", status: "ready", src: "videos/ch03-e3-certified.mp4", poster: "videos/ch03-e3-certified.jpg" }
       ]
     },
     {
@@ -235,8 +235,8 @@ window.SCI_STORY = {
       videos: [
         { id: "ch04-e1-two-horses", title: "Red horse, blue horse", synopsis: "Pip sorts out variants, units and tracking for the first products in the catalog.", format: "Story", minutes: 2, host: "pip", status: "ready", src: "videos/ch04-e1-two-horses.mp4", poster: "videos/ch04-e1-two-horses.jpg" },
         { id: "ch04-e2-release", title: "A product family is born", synopsis: "Create a product master, add variants and release them with the settings each workshop needs.", format: "Walkthrough", minutes: 9, host: "pip", status: "ready", src: "videos/ch04-e2-release.mp4", poster: "videos/ch04-e2-release.jpg" },
-        { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 11, host: "pip", status: "in-production", src: "", poster: "" },
-        { id: "ch04-e4-village-map", title: "Mapping the storerooms", synopsis: "Set up sites, warehouses and inventory dimensions so stock always has an address.", format: "Walkthrough", minutes: 8, host: "agnes", status: "in-production", src: "", poster: "" }
+        { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 11, host: "pip", status: "ready", src: "videos/ch04-e3-new-mane.mp4", poster: "videos/ch04-e3-new-mane.jpg" },
+        { id: "ch04-e4-village-map", title: "Mapping the storerooms", synopsis: "Set up sites, warehouses and inventory dimensions so stock always has an address.", format: "Walkthrough", minutes: 8, host: "agnes", status: "ready", src: "videos/ch04-e4-village-map.mp4", poster: "videos/ch04-e4-village-map.jpg" }
       ]
     },
     {
@@ -271,9 +271,9 @@ window.SCI_STORY = {
       phases: [9, 10],
       videos: [
         { id: "ch05-e1-late-ship", title: "The cocoa ship is late", synopsis: "Agnes has a promise to keep and a single supplier who cannot meet it.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "videos/ch05-e1-late-ship.mp4", poster: "videos/ch05-e1-late-ship.jpg" },
-        { id: "ch05-e2-second-source", title: "Choosing a second source", synopsis: "Qualify a supplier, run a request for quotation and turn the best reply into a purchase agreement.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
-        { id: "ch05-e3-req-to-invoice", title: "From request to paid invoice", synopsis: "An elf asks for paint, the purchase order goes out and the invoice is matched before payment.", format: "Walkthrough", minutes: 9, host: "tomas", status: "in-production", src: "", poster: "" },
-        { id: "ch05-e4-true-cost", title: "What the cocoa really costs", synopsis: "Bring freight, duties and rebates into the picture and review how each supplier performs.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" }
+        { id: "ch05-e2-second-source", title: "Choosing a second source", synopsis: "Qualify a supplier, run a request for quotation and turn the best reply into a purchase agreement.", format: "Walkthrough", minutes: 10, host: "agnes", status: "ready", src: "videos/ch05-e2-second-source.mp4", poster: "videos/ch05-e2-second-source.jpg" },
+        { id: "ch05-e3-req-to-invoice", title: "From request to paid invoice", synopsis: "An elf asks for paint, the purchase order goes out and the invoice is matched before payment.", format: "Walkthrough", minutes: 9, host: "tomas", status: "ready", src: "videos/ch05-e3-req-to-invoice.mp4", poster: "videos/ch05-e3-req-to-invoice.jpg" },
+        { id: "ch05-e4-true-cost", title: "What the cocoa really costs", synopsis: "Bring freight, duties and rebates into the picture and review how each supplier performs.", format: "Deep dive", minutes: 12, host: "agnes", status: "ready", src: "videos/ch05-e4-true-cost.mp4", poster: "videos/ch05-e4-true-cost.jpg" }
       ]
     },
     {
@@ -309,20 +309,20 @@ window.SCI_STORY = {
       videos: [
         { id: "ch06-e1-inside-a-horse", title: "What goes into a rocking horse", synopsis: "Pip takes one horse apart and puts it back together as a BOM and a route.", format: "Story", minutes: 4, host: "pip", status: "ready", src: "videos/ch06-e1-inside-a-horse.mp4", poster: "videos/ch06-e1-inside-a-horse.jpg" },
         { id: "ch06-e2-bom-route", title: "Saw, paint, sand", synopsis: "Set up resources, a multilevel BOM and a route, including the brass bell the neighboring smith finishes.", format: "Walkthrough", minutes: 10, host: "pip", status: "ready", src: "videos/ch06-e2-bom-route.mp4", poster: "videos/ch06-e2-bom-route.jpg" },
-        { id: "ch06-e3-cocoa-balance", title: "Balancing the cocoa", synopsis: "See how potency changes the quantities in a formula and how co-products and by-products are recorded.", format: "Deep dive", minutes: 13, host: "pip", status: "in-production", src: "", poster: "" },
-        { id: "ch06-e4-cost", title: "The cost of one horse", synopsis: "Calculate a standard cost and follow how material and labor post during production.", format: "Walkthrough", minutes: 9, host: "agnes", status: "in-production", src: "", poster: "" }
+        { id: "ch06-e3-cocoa-balance", title: "Balancing the cocoa", synopsis: "See how potency changes the quantities in a formula and how co-products and by-products are recorded.", format: "Deep dive", minutes: 13, host: "pip", status: "ready", src: "videos/ch06-e3-cocoa-balance.mp4", poster: "videos/ch06-e3-cocoa-balance.jpg" },
+        { id: "ch06-e4-cost", title: "The cost of one horse", synopsis: "Calculate a standard cost and follow how material and labor post during production.", format: "Walkthrough", minutes: 9, host: "agnes", status: "ready", src: "videos/ch06-e4-cost.mp4", poster: "videos/ch06-e4-cost.jpg" }
       ]
     },
     {
       id: "cream-that-did-not-pass",
       number: 7,
       act: "act-village",
-      title: "The cream that did not pass",
+      title: "The cream powder that did not pass",
       season: "May",
-      hook: "A delivery of cream powder fails its moisture check at the loading door.",
+      hook: "Cream powder, the dried cream behind Santa's smooth truffles, is checked at the loading door and one delivery does not pass.",
       story: [
-        "Pip scans a pallet from Meadow Creamery on a handheld, prints a license plate and lets the system suggest where it goes. A quality order appears for the new lot, and the moisture reading comes back too high.",
-        "The lot is blocked and moved to quarantine while Agnes records a nonconformance and asks the creamery for a corrective action. The batch history shows whether any cream from that delivery reached a truffle.",
+        "Cream powder is cream dried into a fine powder, and it gives Santa's truffles their smooth taste. It has to stay dry, so it arrives in sealed paper bags with a plastic liner. Pip scans a pallet from Meadow Creamery on a handheld, prints a license plate and lets the system suggest where it goes. A quality order appears for the new lot and asks four questions: moisture, milk fat, flavour and whether the bags and liners are intact.",
+        "Moisture reads too high and one liner is torn, which explains the damp powder. Milk fat and flavour are fine, yet the lot is blocked and moved to quarantine while Agnes records a nonconformance and asks the creamery for a corrective action. The batch history shows whether any cream powder from that delivery reached a truffle.",
         "None of it did, because the hold caught it at the door. The shelves are now clean and searchable, and Santa wants to know how much of everything he will need by December."
       ],
       host: "pip",
@@ -343,9 +343,9 @@ window.SCI_STORY = {
       ],
       phases: [13, 14],
       videos: [
-        { id: "ch07-e1-high-reading", title: "A high reading at the loading door", synopsis: "One pallet of cream powder starts an investigation that the whole village follows.", format: "Story", minutes: 4, host: "pip", status: "ready", src: "videos/ch07-e1-high-reading.mp4", poster: "videos/ch07-e1-high-reading.jpg" },
+        { id: "ch07-e1-high-reading", title: "A high reading at the loading door", synopsis: "One pallet of cream powder, dried cream in sealed paper bags, starts an investigation that the whole village follows.", format: "Story", minutes: 4, host: "pip", status: "ready", src: "videos/ch07-e1-high-reading.mp4", poster: "videos/ch07-e1-high-reading.jpg" },
         { id: "ch07-e2-scan-and-store", title: "Scan, label, shelve", synopsis: "Shelve a finished pallet, then pick an order and load it at the door, all on the handheld.", format: "Walkthrough", minutes: 3, host: "nia", status: "ready", src: "videos/ch07-e2-scan-and-store.mp4", poster: "videos/ch07-e2-scan-and-store.jpg" },
-        { id: "ch07-e3-hold-decide", title: "Hold, investigate, decide", synopsis: "Run the quality order, raise a nonconformance and choose what happens to the lot.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
+        { id: "ch07-e3-hold-decide", title: "Hold, investigate, decide", synopsis: "Run the quality order for the cream powder, raise a nonconformance and choose what happens to the lot.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
         { id: "ch07-e4-trace", title: "Where did this truffle come from?", synopsis: "Trace a batch back to its ingredients and forward to every box that left the village.", format: "Deep dive", minutes: 12, host: "agnes", status: "in-production", src: "", poster: "" }
       ]
     },
@@ -381,8 +381,8 @@ window.SCI_STORY = {
       phases: [15],
       videos: [
         { id: "ch08-e1-wish-letters", title: "Letters in June", synopsis: "Santa turns old delivery lists and new wish letters into a view of the winter ahead.", format: "Story", minutes: 4, host: "santa", status: "ready", src: "videos/ch08-e1-wish-letters.mp4", poster: "videos/ch08-e1-wish-letters.jpg" },
-        { id: "ch08-e2-forecast-to-plan", title: "From forecast to planned orders", synopsis: "Run Planning Optimization, read the planned orders and see the coverage rules behind them.", format: "Walkthrough", minutes: 10, host: "agnes", status: "in-production", src: "", poster: "" },
-        { id: "ch08-e3-sanding-bottleneck", title: "The overbooked sanding bench", synopsis: "Use finite capacity and action messages to spread the work and keep the promised dates.", format: "Deep dive", minutes: 12, host: "pip", status: "in-production", src: "", poster: "" }
+        { id: "ch08-e2-forecast-to-plan", title: "From forecast to planned orders", synopsis: "Run Planning Optimization, read the planned orders and see the coverage rules behind them.", format: "Walkthrough", minutes: 10, host: "agnes", status: "ready", src: "videos/ch08-e2-forecast-to-plan.mp4", poster: "videos/ch08-e2-forecast-to-plan.jpg" },
+        { id: "ch08-e3-sanding-bottleneck", title: "The overbooked sanding bench", synopsis: "Use finite capacity and action messages to spread the work and keep the promised dates.", format: "Deep dive", minutes: 12, host: "pip", status: "ready", src: "videos/ch08-e3-sanding-bottleneck.mp4", poster: "videos/ch08-e3-sanding-bottleneck.jpg" }
       ]
     },
     {
@@ -418,7 +418,7 @@ window.SCI_STORY = {
       videos: [
         { id: "ch09-e1-three-busy", title: "Same village, different rhythms", synopsis: "Look around the toy workshop, the confectionery and the wrapping depot in their busiest week so far.", format: "Story", minutes: 5, host: "pip", status: "ready", src: "videos/ch09-e1-three-busy.mp4", poster: "videos/ch09-e1-three-busy.jpg" },
         { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 10, host: "pip", status: "in-production", src: "", poster: "" },
-        { id: "ch09-e3-truffle-batch", title: "A batch of Midnight Truffles", synopsis: "Follow a batch order through weighing, cooking, quality checks and dated stock.", format: "Walkthrough", minutes: 11, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch09-e3-truffle-batch", title: "A batch of Midnight Truffles", synopsis: "Follow a batch order through weighing, cooking, quality checks and dated stock.", format: "Walkthrough", minutes: 11, host: "pip", status: "ready", src: "videos/ch09-e3-truffle-batch.mp4", poster: "videos/ch09-e3-truffle-batch.jpg" },
         { id: "ch09-e4-signals-and-sleds", title: "Ribbon on signal, sleds to order", synopsis: "Compare kanban replenishment with a configured and engineered sled built for one museum.", format: "Deep dive", minutes: 13, host: "tomas", status: "in-production", src: "", poster: "" }
       ]
     },
@@ -566,7 +566,7 @@ window.SCI_STORY = {
       phases: [19],
       videos: [
         { id: "ch13-e1-own-project", title: "The project Santa pays for", synopsis: "Santa explains why the biggest night of the year deserves a plan of its own.", format: "Story", minutes: 4, host: "santa", status: "ready", src: "videos/ch13-e1-own-project.mp4", poster: "videos/ch13-e1-own-project.jpg" },
-        { id: "ch13-e2-plan-night", title: "Planning the big night", synopsis: "Build the work breakdown, set the budget and see budget control respond to a rising feed price.", format: "Walkthrough", minutes: 9, host: "santa", status: "planned", src: "", poster: "" },
+        { id: "ch13-e2-plan-night", title: "Planning the big night", synopsis: "Build the work breakdown, set the budget and see budget control respond to a rising feed price.", format: "Walkthrough", minutes: 9, host: "santa", status: "in-production", src: "", poster: "" },
         { id: "ch13-e3-count-once", title: "Counting each horse once", synopsis: "Move stocked toys into the project and follow the accounting from inventory to project cost.", format: "Deep dive", minutes: 11, host: "agnes", status: "planned", src: "", poster: "" }
       ]
     },
@@ -652,7 +652,7 @@ window.SCI_STORY = {
       season: "December 24",
       hook: "Everything the crew has built meets on one long, bright night.",
       story: [
-        "Santa unrolls a year of activity: the late cocoa ship, the cream held at the door, the sanding bench that was booked solid and the supermarket waves that left in good time. Each one left a trail the crew can follow.",
+        "Santa unrolls a year of activity: the late cocoa ship, the cream powder held at the door, the sanding bench that was booked solid and the supermarket waves that left in good time. Each one left a trail the crew can follow.",
         "Before take-off, Agnes and Tomas check that stock, ledger, orders and project costs agree. Nia loads the sleigh so the first stops sit on top, and Santa reads the list one last time.",
         "A blizzard rolls over one region at dusk, so Nia reroutes and sends word ahead. Then the runway lights come on, Rudolph's nose glows and the sleigh lifts into the dark. The village waits up with cocoa in hand."
       ],

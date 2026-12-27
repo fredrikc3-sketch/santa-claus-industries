@@ -1,6 +1,6 @@
 {
   "entity": "InventParameters (form), UnitsOfMeasure, QualityTestVariableOutcomes, QualityTestGroups and the quality setup forms",
-  "why": "Cream is checked at the door, truffle batches and toys are released against written tests.",
+  "why": "Cream powder is checked at the door, truffle batches and toys are released against written tests.",
   "parameters": {
     "form": "InventParameters > Quality management",
     "UseQualityManagement": "Yes",
@@ -16,7 +16,8 @@
   "testVariables": [
     { "form": "InventTestVariable", "VariableId": "FLAVOUR", "Description": "Taste and aroma" },
     { "form": "InventTestVariable", "VariableId": "FINISH", "Description": "Surface finish and paint" },
-    { "form": "InventTestVariable", "VariableId": "SMALLPART", "Description": "Small parts stay attached" }
+    { "form": "InventTestVariable", "VariableId": "SMALLPART", "Description": "Small parts stay attached" },
+    { "form": "InventTestVariable", "VariableId": "PACKAGING", "Description": "Bag and liner condition" }
   ],
   "outcomes": [
     { "dataAreaId": "SCI", "QualityTestVariableId": "FLAVOUR", "OutcomeId": "On profile", "OutcomeStatus": "Pass", "OutcomeDescription": "Clean, rich and true to the recipe" },
@@ -24,7 +25,9 @@
     { "dataAreaId": "SCI", "QualityTestVariableId": "FINISH", "OutcomeId": "Smooth", "OutcomeStatus": "Pass", "OutcomeDescription": "Smooth wood and even paint" },
     { "dataAreaId": "SCI", "QualityTestVariableId": "FINISH", "OutcomeId": "Chipped", "OutcomeStatus": "Fail", "OutcomeDescription": "Rough edge or chipped paint" },
     { "dataAreaId": "SCI", "QualityTestVariableId": "SMALLPART", "OutcomeId": "Secure", "OutcomeStatus": "Pass", "OutcomeDescription": "Bells and pegs hold under pull test" },
-    { "dataAreaId": "SCI", "QualityTestVariableId": "SMALLPART", "OutcomeId": "Loose", "OutcomeStatus": "Fail", "OutcomeDescription": "A part moves or comes off" }
+    { "dataAreaId": "SCI", "QualityTestVariableId": "SMALLPART", "OutcomeId": "Loose", "OutcomeStatus": "Fail", "OutcomeDescription": "A part moves or comes off" },
+    { "dataAreaId": "SCI", "QualityTestVariableId": "PACKAGING", "OutcomeId": "Sealed", "OutcomeStatus": "Pass", "OutcomeDescription": "Bag sealed and liner intact" },
+    { "dataAreaId": "SCI", "QualityTestVariableId": "PACKAGING", "OutcomeId": "Torn liner", "OutcomeStatus": "Fail", "OutcomeDescription": "Torn bag or liner, powder open to the air" }
   ],
   "tests": [
     { "form": "InventTestTable", "TestId": "MOISTURE", "Type": "Fraction", "Unit": "pct", "Instrument": "MOISTAN" },
@@ -32,7 +35,8 @@
     { "form": "InventTestTable", "TestId": "COCOASOLID", "Type": "Fraction", "Unit": "pct" },
     { "form": "InventTestTable", "TestId": "FLAVOUR", "Type": "Option" },
     { "form": "InventTestTable", "TestId": "FINISH", "Type": "Option" },
-    { "form": "InventTestTable", "TestId": "SMALLPART", "Type": "Option" }
+    { "form": "InventTestTable", "TestId": "SMALLPART", "Type": "Option" },
+    { "form": "InventTestTable", "TestId": "PACKAGING", "Type": "Option", "Description": "Bag and liner condition" }
   ],
   "itemSampling": [
     { "form": "InventItemSampling", "Id": "FOOD-LOT", "Quantity": "Fixed quantity 1", "FullBlocking": "Yes", "PerBatch": "Yes" },
@@ -50,6 +54,8 @@
   "testGroupLines": [
     { "group": "CREAM-IN", "seq": 1, "test": "MOISTURE", "standard": 3.0, "min": 0.5, "max": 4.0 },
     { "group": "CREAM-IN", "seq": 2, "test": "FLAVOUR", "variable": "FLAVOUR", "defaultOutcome": "On profile" },
+    { "group": "CREAM-IN", "seq": 3, "test": "MILKFAT", "standard": 45, "min": 42, "max": 80, "note": "Codex CXS 207-1999: cream powder has at least 42 percent milk fat by mass" },
+    { "group": "CREAM-IN", "seq": 4, "test": "PACKAGING", "variable": "PACKAGING", "defaultOutcome": "Sealed" },
     { "group": "TRUFFLE-FG", "seq": 1, "test": "COCOASOLID", "standard": 62, "min": 55, "max": 70 },
     { "group": "TRUFFLE-FG", "seq": 2, "test": "FLAVOUR", "variable": "FLAVOUR", "defaultOutcome": "On profile" },
     { "group": "TOY-FIN", "seq": 1, "test": "FINISH", "variable": "FINISH", "defaultOutcome": "Smooth" },
@@ -64,3 +70,4 @@
     { "form": "InventProblemType", "ProblemTypeId": "MOISTURE", "Description": "Moisture above specification", "NonConformanceTypes": ["Vendor"] }
   ]
 }
+

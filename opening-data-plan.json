@@ -1089,7 +1089,7 @@
     },
     {
       "check": "Formula mass balance",
-      "rule": "55 kg cocoa + 20 kg sugar + 25 kg cream equals 100 kg planned truffle output.",
+      "rule": "55 kg cocoa + 20 kg sugar + 25 kg cream powder equals 100 kg planned truffle output.",
       "expected": {
         "input_kg": "100",
         "output_kg": "100"

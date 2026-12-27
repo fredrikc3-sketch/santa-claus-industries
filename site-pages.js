@@ -97,9 +97,9 @@ function renderHome() {
 /* ---------------------------------------------------------------- how the workshop works */
 const JOURNEY = [
   { name: 'Plan', chapter: 'winter-in-june', hero: 'art/santa-reading.png', bld: 'art/village-post-office.png', side: 'l', bw: 74, copy: 'Wish letters arrive in June, and Santa reads December in them. Forecasts and capacity plans turn wishes into a calendar everyone can follow.' },
-  { name: 'Source', chapter: 'friends-at-the-gate', hero: 'art/cast-consultant.png', bld: 'art/village-pine-cluster.png', side: 'r', bw: 78, copy: 'Cedar, cocoa and cream come from trusted suppliers on agreed terms, so every gift starts with good ingredients.' },
+  { name: 'Source', chapter: 'friends-at-the-gate', hero: 'art/cast-consultant.png', bld: 'art/village-pine-cluster.png', side: 'r', bw: 78, copy: 'Cedar, cocoa and cream powder come from trusted suppliers on agreed terms, so every gift starts with good ingredients.' },
   { name: 'Make', chapter: 'three-kinds-of-busy', hero: 'art/cast-elf-maker.png', bld: 'art/village-toy-workshop.png', side: 'l', bw: 78, copy: 'Toys, sweets and packaging each use the building style that suits them, from rocking horses to Midnight Truffles.' },
-  { name: 'Store', chapter: 'cream-that-did-not-pass', hero: 'art/cast-operations-manager.png', bld: 'art/village-wrapping-depot.png', side: 'r', bw: 82, copy: 'Every batch gets a shelf, a label and a story, so a truffle can always say where its cream came from.' },
+  { name: 'Store', chapter: 'cream-that-did-not-pass', hero: 'art/cast-operations-manager.png', bld: 'art/village-wrapping-depot.png', side: 'r', bw: 82, copy: 'Every batch gets a shelf, a label and a story, so a truffle can always say where its cream powder came from.' },
   { name: 'Move', chapter: 'sleighs-and-runners', hero: 'art/cast-reindeer-operations.png', bld: 'art/village-reindeer-stable.png', side: 'l', bw: 86, copy: 'Loads, routes and carriers are planned early, and Nia keeps the sleigh runners and the reindeer ready.' },
   { name: 'Deliver', chapter: 'christmas-eve', hero: 'art/santa-walking.png', bld: 'art/village-christmas-tree.png', side: 'r', bw: 62, copy: 'On Christmas Eve everything meets in one long, bright night, and each gift reaches its doorstep.' }
 ];
