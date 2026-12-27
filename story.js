@@ -224,7 +224,7 @@ window.SCI_STORY = {
         { name: "Released products and units", detail: "Item groups, units and default settings that make each product ready for use." },
         { name: "Batch and serial tracking", detail: "Tracking dimensions that follow items wherever it matters." },
         { name: "Engineering change management", detail: "Versioned products and BOMs with change requests and change orders." },
-        { name: "Sites and warehouses", detail: "The village's workshops and storerooms, each with its inventory policies." }
+        { name: "Sites and warehouses", detail: "Two places, the North Pole and the Demre depot, with each storeroom's own inventory policies." }
       ],
       outcomes: [
         "Every team talks about the same product in the same way.",
@@ -417,9 +417,9 @@ window.SCI_STORY = {
       phases: [16],
       videos: [
         { id: "ch09-e1-three-busy", title: "Same village, different rhythms", synopsis: "Look around the toy workshop, the confectionery and the wrapping depot in their busiest week so far.", format: "Story", minutes: 5, host: "pip", status: "ready", src: "videos/ch09-e1-three-busy.mp4", poster: "videos/ch09-e1-three-busy.jpg" },
-        { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 10, host: "pip", status: "in-production", src: "", poster: "" },
+        { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 10, host: "pip", status: "ready", src: "videos/ch09-e2-pip-on-floor.mp4", poster: "videos/ch09-e2-pip-on-floor.jpg" },
         { id: "ch09-e3-truffle-batch", title: "A batch of Midnight Truffles", synopsis: "Follow a batch order through weighing, cooking, quality checks and dated stock.", format: "Walkthrough", minutes: 11, host: "pip", status: "ready", src: "videos/ch09-e3-truffle-batch.mp4", poster: "videos/ch09-e3-truffle-batch.jpg" },
-        { id: "ch09-e4-signals-and-sleds", title: "Ribbon on signal, sleds to order", synopsis: "Compare kanban replenishment with a configured and engineered sled built for one museum.", format: "Deep dive", minutes: 13, host: "tomas", status: "in-production", src: "", poster: "" }
+        { id: "ch09-e4-signals-and-sleds", title: "Ribbon on signal, sleds to order", synopsis: "Compare kanban replenishment with a configured and engineered sled built for one museum.", format: "Deep dive", minutes: 13, host: "tomas", status: "ready", src: "videos/ch09-e4-signals-and-sleds.mp4", poster: "videos/ch09-e4-signals-and-sleds.jpg" }
       ]
     },
     {
@@ -454,9 +454,9 @@ window.SCI_STORY = {
       phases: [17],
       videos: [
         { id: "ch10-e1-letter-to-order", title: "A letter becomes an order", synopsis: "Winter Market, North Star Toy Cooperative and Harbor Hearth each ask for something different.", format: "Story", minutes: 4, host: "agnes", status: "ready", src: "videos/ch10-e1-letter-to-order.mp4", poster: "videos/ch10-e1-letter-to-order.jpg" },
-        { id: "ch10-e2-quote-promise", title: "Quote, agree, promise", synopsis: "Build a quotation, apply pricing and discounts and confirm a date from available stock.", format: "Walkthrough", minutes: 9, host: "agnes", status: "in-production", src: "", poster: "" },
-        { id: "ch10-e3-wave-pick-pack", title: "Wave, pick, pack", synopsis: "Release a wave and follow it from handheld picking to packed containers and a load.", format: "Walkthrough", minutes: 11, host: "nia", status: "planned", src: "", poster: "" },
-        { id: "ch10-e4-missing-star", title: "The puzzle with a missing star", synopsis: "Process a return, issue the credit and follow up an overdue invoice with care.", format: "Walkthrough", minutes: 8, host: "agnes", status: "in-production", src: "", poster: "" }
+        { id: "ch10-e2-quote-promise", title: "Quote, agree, promise", synopsis: "Build a quotation, apply pricing and discounts and confirm a date from available stock.", format: "Walkthrough", minutes: 9, host: "agnes", status: "ready", src: "videos/ch10-e2-quote-promise.mp4", poster: "videos/ch10-e2-quote-promise.jpg" },
+        { id: "ch10-e3-wave-pick-pack", title: "Wave, pick, pack", synopsis: "Release a wave and follow it from handheld picking to packed containers and a load.", format: "Walkthrough", minutes: 11, host: "nia", status: "ready", src: "videos/ch10-e3-wave-pick-pack.mp4", poster: "videos/ch10-e3-wave-pick-pack.jpg" },
+        { id: "ch10-e4-missing-star", title: "The puzzle with a missing star", synopsis: "Process a return, issue the credit and follow up an overdue invoice with care.", format: "Walkthrough", minutes: 8, host: "agnes", status: "ready", src: "videos/ch10-e4-missing-star.mp4", poster: "videos/ch10-e4-missing-star.jpg" }
       ]
     },
     {
@@ -492,9 +492,9 @@ window.SCI_STORY = {
       phases: [9, 17, 20],
       videos: [
         { id: "ch11-e1-shelves-abroad", title: "Truffles on distant shelves", synopsis: "The first chains write in, and the crew works out what it takes to supply them.", format: "Story", minutes: 5, host: "santa", status: "ready", src: "videos/ch11-e1-shelves-abroad.mp4", poster: "videos/ch11-e1-shelves-abroad.jpg" },
-        { id: "ch11-e2-chain-terms", title: "Terms each chain can trust", synopsis: "Set up sales agreements, prices, discounts and a rebate, then enter the seasonal order in the chain's currency.", format: "Walkthrough", minutes: 11, host: "agnes", status: "in-production", src: "", poster: "" },
-        { id: "ch11-e3-fresh-waves", title: "Fresh on arrival", synopsis: "Plan demand, reserve batches that meet each customer's sellable days, release waves and book international freight.", format: "Deep dive", minutes: 13, host: "nia", status: "in-production", src: "", poster: "" },
-        { id: "ch11-e4-after-delivery", title: "After the delivery", synopsis: "Settle the rebate, invoice with local tax, process a return and follow up a late payment.", format: "Walkthrough", minutes: 9, host: "agnes", status: "in-production", src: "", poster: "" }
+        { id: "ch11-e2-chain-terms", title: "Terms each chain can trust", synopsis: "Set up sales agreements, prices, discounts and a rebate, then enter the seasonal order in the chain's currency.", format: "Walkthrough", minutes: 11, host: "agnes", status: "ready", src: "videos/ch11-e2-chain-terms.mp4", poster: "videos/ch11-e2-chain-terms.jpg" },
+        { id: "ch11-e3-fresh-waves", title: "Fresh on arrival", synopsis: "Plan demand, reserve batches that meet each customer's sellable days, release waves and book international freight.", format: "Deep dive", minutes: 13, host: "nia", status: "ready", src: "videos/ch11-e3-fresh-waves.mp4", poster: "videos/ch11-e3-fresh-waves.jpg" },
+        { id: "ch11-e4-after-delivery", title: "After the delivery", synopsis: "Settle the rebate, invoice with local tax, process a return and follow up a late payment.", format: "Walkthrough", minutes: 9, host: "agnes", status: "ready", src: "videos/ch11-e4-after-delivery.mp4", poster: "videos/ch11-e4-after-delivery.jpg" }
       ]
     },
     {
@@ -529,9 +529,9 @@ window.SCI_STORY = {
       phases: [18],
       videos: [
         { id: "ch12-e1-helpers-for-hire", title: "Helpers for hire", synopsis: "The elves take their know-how to other holiday teams.", format: "Story", minutes: 4, host: "tomas", status: "ready", src: "videos/ch12-e1-helpers-for-hire.mp4", poster: "videos/ch12-e1-helpers-for-hire.jpg" },
-        { id: "ch12-e2-lantern-quote", title: "Quoting the Lantern Festival", synopsis: "Turn a quotation into a fixed-price contract with a work breakdown and a named team.", format: "Walkthrough", minutes: 10, host: "tomas", status: "planned", src: "", poster: "" },
-        { id: "ch12-e3-shelf-hours", title: "Elf on the Shelf, hour by hour", synopsis: "Capture time and expenses on a time-and-material engagement and raise the invoice.", format: "Walkthrough", minutes: 8, host: "pip", status: "in-production", src: "", poster: "" },
-        { id: "ch12-e4-revenue", title: "When the work counts as earned", synopsis: "Follow revenue recognition, forecasts and margin through to project closure.", format: "Deep dive", minutes: 12, host: "tomas", status: "in-production", src: "", poster: "" }
+        { id: "ch12-e2-lantern-quote", title: "Quoting the Lantern Festival", synopsis: "Turn a quotation into a fixed-price contract with a work breakdown and a named team.", format: "Walkthrough", minutes: 10, host: "tomas", status: "ready", src: "videos/ch12-e2-lantern-quote.mp4", poster: "videos/ch12-e2-lantern-quote.jpg" },
+        { id: "ch12-e3-shelf-hours", title: "Elf on the Shelf, hour by hour", synopsis: "Capture time and expenses on a time-and-material engagement and raise the invoice.", format: "Walkthrough", minutes: 8, host: "pip", status: "ready", src: "videos/ch12-e3-shelf-hours.mp4", poster: "videos/ch12-e3-shelf-hours.jpg" },
+        { id: "ch12-e4-revenue", title: "When the work counts as earned", synopsis: "Follow revenue recognition, forecasts and margin through to project closure.", format: "Deep dive", minutes: 12, host: "tomas", status: "ready", src: "videos/ch12-e4-revenue.mp4", poster: "videos/ch12-e4-revenue.jpg" }
       ]
     },
     {
@@ -753,7 +753,7 @@ window.SCI_STORY = {
   ],
 
   world: {
-    summary: "Santa Claus Industries makes toys and sweets in a snowy village, supplies supermarket chains on several continents, lends its elves to other holiday teams and flies its own sleigh network. One company and one set of connected processes keep all of it on schedule.",
+    summary: "Santa Claus Industries makes toys and sweets in a snowy village at the North Pole, keeps a small depot in Demre, Turkey, supplies supermarket chains on several continents, lends its elves to other holiday teams and flies its own sleigh network. One company and one set of connected processes keep all of it on schedule.",
     businessLines: [
       { id: "toys", name: "Toy manufacturing", summary: "Wooden toys and puzzles made for stock, to order and to a customer's own design.", art: "art/village-toy-workshop.png", chapters: ["every-toy-a-name", "recipe-book", "three-kinds-of-busy", "orders-from-everywhere"] },
       { id: "confectionery", name: "Confectionery", summary: "Truffles and sweets made in batches, with balanced recipes, shelf life and full traceability.", art: "art/village-confectionery.png", chapters: ["recipe-book", "cream-that-did-not-pass", "three-kinds-of-busy"] },
@@ -765,6 +765,7 @@ window.SCI_STORY = {
     ],
     regions: [
       { name: "North Pole", role: "Headquarters, workshops, confectionery, warehouses and the sleigh runway." },
+      { name: "Demre, Turkey", role: "A depot for finished toys in ancient Myra, where Saint Nicholas was bishop." },
       { name: "North America", role: "Toy retailers and supermarket chains, served by sea and road before the sleigh rounds." },
       { name: "South America", role: "Cocoa sourcing and summer Christmas celebrations." },
       { name: "Europe", role: "Grocery partners and festival clients who book Santa's Little Helpers." },

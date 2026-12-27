@@ -7,7 +7,7 @@
   const num = n => String(+Number(n).toFixed(3));
   const hours = h => (h < 1 ? `${num(h)} h (${Math.round(h * 60)} min)` : `${num(h)} h`);
   const made = D.products.filter(p => p.kind === 'made'), bought = D.products.filter(p => p.kind === 'bought');
-  const toneOf = p => (p.kind === 'bought' ? 'bought' : /Confectionery/.test(p.place) ? 'sweet' : /Wrapping/.test(p.place) ? 'wrap' : 'toy');
+  const toneOf = p => (p.kind === 'bought' ? 'bought' : /Confectionery/.test(p.place) ? 'sweet' : /Depot/.test(p.place) ? 'wrap' : 'toy');
 
   /* a drawn icon for every kind of step; a step photo replaces it when one is named in products.js */
   const ICONS = {

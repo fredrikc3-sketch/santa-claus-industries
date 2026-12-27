@@ -36,10 +36,10 @@ window.SCI_PRODUCTS = {
   products: [
     {
       id: 'northstar-horse', code: 'NORTHSTAR-HORSE', name: 'Northstar rocking horse', kind: 'made',
-      tag: 'Made in the toy workshop', place: 'Northern Toy Workshop',
+      tag: 'Made in the toy workshop', place: 'North Pole, Toy Workshop',
       short: 'Birch, brass and cotton, finished in red or blue.',
       about: 'A rocking horse that is ready for years of Christmas mornings. The body is turned birch on a pair of curved rockers, with a brass bell at the girth and a soft cotton mane. It comes in red and blue.',
-      facts: [['Item number', 'NORTHSTAR-HORSE'], ['Colours', 'Red and blue'], ['Made at', 'Northern Toy Workshop'], ['Parts list', 'Bill of materials 610002'], ['Route', '630001']],
+      facts: [['Item number', 'NORTHSTAR-HORSE'], ['Colours', 'Red and blue'], ['Made at', 'North Pole, Toy Workshop'], ['Parts list', 'Bill of materials 610002'], ['Route', '630001']],
       hero: 'hero-northstar-horse', heroAlt: 'A red and a blue Northstar rocking horse on a workbench, each with a cream mane, a brass bell and curved wooden rockers.',
       inside: {
         image: 'parts-northstar-horse', alt: 'The parts of a Northstar rocking horse laid out: the birch body, two curved rockers, a brass bell, a tin of red finish with a brush, cotton fill and a flat red gift carton.',
@@ -55,7 +55,7 @@ window.SCI_PRODUCTS = {
         note: 'Both colours are made from this one parts list.'
       },
       route: {
-        id: '630001', version: 'Season 2026', site: 'Northern Toy Workshop', per: 'per horse',
+        id: '630001', version: 'Season 2026', site: 'North Pole, Toy Workshop', per: 'per horse',
         ops: [
           { no: 10, op: 'CUTSHAPE', name: 'Cut and shape', res: 'WOODBENCH', resName: 'Woodroom shaping bench', hours: 0.05 },
           { no: 20, op: 'PAINT', name: 'Paint and cure', res: 'PAINTBOOTH', resName: 'Aurora paint booth', hours: 0.1 },
@@ -79,10 +79,10 @@ window.SCI_PRODUCTS = {
 
     {
       id: 'constellation-puzzle', code: 'CONSTELLATION-PUZZLE', name: 'Constellation maple puzzle', kind: 'made',
-      tag: 'Made in the toy workshop', place: 'Northern Toy Workshop',
+      tag: 'Made in the toy workshop', place: 'North Pole, Toy Workshop',
       short: 'Maple pieces marked with red constellations.',
       about: 'A maple puzzle with the winter sky drawn across it in red. Every piece carries a star or a line of a constellation, so the picture appears as the pieces click together. It arrives in a red gift carton.',
-      facts: [['Item number', 'CONSTELLATION-PUZZLE'], ['Made at', 'Northern Toy Workshop'], ['Parts list', 'Bill of materials 610003']],
+      facts: [['Item number', 'CONSTELLATION-PUZZLE'], ['Made at', 'North Pole, Toy Workshop'], ['Parts list', 'Bill of materials 610003']],
       hero: 'hero-constellation-puzzle', heroAlt: 'A maple puzzle marked with red constellations, one piece lifted out, with three loose pieces and an open red gift carton beside it.',
       inside: {
         image: 'parts-constellation-puzzle', style: 'scene', alt: 'The parts of a Constellation puzzle laid out: a plain maple panel, a tin of red finish with a brush and a flat red gift carton.',
@@ -109,10 +109,10 @@ window.SCI_PRODUCTS = {
 
     {
       id: 'carol-music-box', code: 'CAROL-MUSIC-BOX', name: 'Carol music box', kind: 'made',
-      tag: 'Made in the toy workshop', place: 'Northern Toy Workshop',
+      tag: 'Made in the toy workshop', place: 'North Pole, Toy Workshop',
       short: 'A maple box with a clockwork carol inside.',
       about: 'A small maple box with red-trimmed corners that plays a carol when it is wound. A brass clockwork movement sits inside, and every box carries its own serial number.',
-      facts: [['Item number', 'CAROL-MUSIC-BOX'], ['Made at', 'Northern Toy Workshop'], ['Parts list', 'Bill of materials 610004'], ['Tracked by', 'Serial number']],
+      facts: [['Item number', 'CAROL-MUSIC-BOX'], ['Made at', 'North Pole, Toy Workshop'], ['Parts list', 'Bill of materials 610004'], ['Tracked by', 'Serial number']],
       hero: 'hero-carol-music-box', heroAlt: 'An open maple music box with red-trimmed corners and a brass clockwork movement, beside a red gift box with a bow.',
       inside: {
         image: 'parts-carol-music-box', alt: 'The parts of a Carol music box: a maple lid, four sides and a base, a brass clockwork movement with its key, a tin of red finish with a brush and a red gift carton.',
@@ -141,10 +141,10 @@ window.SCI_PRODUCTS = {
 
     {
       id: 'sleigh-hamper', code: 'SLEIGH-HAMPER', name: 'Christmas Eve gift hamper', kind: 'made',
-      tag: 'Made at the Wrapping Depot', place: 'Wrapping Depot and Post Office',
+      tag: 'Made at the Wrapping Depot', place: 'North Pole, Depot',
       short: 'Wrapped, tied and ready for Christmas Eve.',
       about: 'The finishing touch for Christmas Eve. Each hamper is wrapped in printed paper and tied with red satin ribbon at the Wrapping Depot, then goes straight to the sleigh dock.',
-      facts: [['Item number', 'SLEIGH-HAMPER'], ['Made at', 'Wrapping Depot and Post Office'], ['Parts list', 'Bill of materials 610007']],
+      facts: [['Item number', 'SLEIGH-HAMPER'], ['Made at', 'North Pole, Depot'], ['Parts list', 'Bill of materials 610007']],
       hero: 'hero-sleigh-hamper', heroAlt: 'Gift parcels wrapped in patterned paper with wide red satin bows on a snowy wooden bench, with a lantern beside them.',
       inside: {
         image: 'parts-sleigh-hamper', alt: 'A roll of printed wrapping paper and a spool of red satin ribbon.',
@@ -171,10 +171,10 @@ window.SCI_PRODUCTS = {
 
     {
       id: 'midnight-truffle', code: 'MIDNIGHT-TRUFFLE', name: 'Midnight Truffle', kind: 'made',
-      tag: 'Made in the Confectionery Hall', place: 'Confectionery Hall',
+      tag: 'Made in the Confectionery Hall', place: 'North Pole, Confectionery',
       short: 'Dark cocoa truffles in 250 g boxes.',
       about: 'A dark cocoa assortment made from three ingredients. It is made by the batch, and the shells left from the cocoa go to the stable as bedding. A retail box holds 250 g and the truffles are at their best within 90 days.',
-      facts: [['Item number', 'MIDNIGHT-TRUFFLE'], ['Made at', 'Confectionery Hall'], ['Formula', '620001, 100 kg batch'], ['Route', '630002'], ['Tracked by', 'Batch number']],
+      facts: [['Item number', 'MIDNIGHT-TRUFFLE'], ['Made at', 'North Pole, Confectionery'], ['Formula', '620001, 100 kg batch'], ['Route', '630002'], ['Tracked by', 'Batch number']],
       hero: 'hero-midnight-truffle', heroAlt: 'An open red gift box of dark chocolate truffles with a copper bowl of melted chocolate in the Confectionery Hall.',
       inside: {
         image: 'parts-midnight-truffle', alt: 'A copper bowl of melted cocoa liquor beside bowls of cane sugar and cream powder.',
@@ -188,7 +188,7 @@ window.SCI_PRODUCTS = {
         result: { label: 'What you get', image: 'parts-midnight-truffle-truffles', alt: 'Six finished dark chocolate truffles with cocoa nib topping.', text: 'Finished truffles, packed in boxes of 250 g.' }
       },
       route: {
-        id: '630002', version: 'Season 2026', site: 'Confectionery Hall', per: 'per 100 kg batch',
+        id: '630002', version: 'Season 2026', site: 'North Pole, Confectionery', per: 'per 100 kg batch',
         ops: [
           { no: 10, op: 'COOK', name: 'Melt and blend', res: 'KETTLE1', resName: 'Copper kettle one', hours: 2 },
           { no: 20, op: 'TEMPER', name: 'Temper and mould', res: 'TEMPERER', resName: 'Tempering table', hours: 1.5 }
@@ -225,7 +225,7 @@ window.SCI_PRODUCTS = {
       tag: 'Bought in', place: 'Sleigh spares and runners',
       short: 'Steel shod runners for the sleigh.',
       about: 'A curved wooden runner with a riveted steel shoe, made by the smithy at the North Pole. Spare runners wait at the stable so a repair never holds up a flight.',
-      facts: [['Item number', 'SLEIGH-RUNNER'], ['Bought from', 'Frost Hollow Smithy'], ['Kept at', 'Sleigh spares and runners, Reindeer Stable and Flight Line'], ['Unit', 'Each']],
+      facts: [['Item number', 'SLEIGH-RUNNER'], ['Bought from', 'Frost Hollow Smithy'], ['Kept at', 'Sleigh spares and runners, North Pole, Stable'], ['Unit', 'Each']],
       hero: 'hero-sleigh-runner', heroAlt: 'A curved wooden sleigh runner with a riveted steel shoe on a smithy bench, with rivets, a hammer and a forge behind it.',
       supply: { from: 'Frost Hollow Smithy', where: 'Sleigh spares and runners', use: 'Sleigh upkeep', text: 'The smithy delivers runners by sleigh to the stable, where they are kept as spares for the sleigh.' },
       links: [['Sleigh upkeep and spares', 'assets.html']]

@@ -1,0 +1,45 @@
+{
+  "entity": "OperationalSites, Warehouses, InventItemPendingPrices, TransferOrderHeaders, TransferOrderLinesV2",
+  "why": "The village works from two places: the North Pole and a small depot in Demre, Antalya, Turkey. Demre is the ancient city of Myra, where Saint Nicholas was bishop. The four North Pole sites are areas of the village and keep their warehouses and history.",
+  "renamedSites": [
+    {"SiteId": "NORTH", "SiteName": "North Pole, Toy Workshop", "PrimaryAddressDescription": "North Pole, Toy Workshop"},
+    {"SiteId": "SWEET", "SiteName": "North Pole, Confectionery", "PrimaryAddressDescription": "North Pole, Confectionery"},
+    {"SiteId": "DEPOT", "SiteName": "North Pole, Depot", "PrimaryAddressDescription": "North Pole, Depot"},
+    {"SiteId": "STABLE", "SiteName": "North Pole, Stable", "PrimaryAddressDescription": "North Pole, Stable"}
+  ],
+  "records": [
+    {
+      "dataAreaId": "SCI",
+      "SiteId": "DEMRE",
+      "SiteName": "Demre Depot",
+      "SiteTimezone": "GMTPLUS0300ISTANBUL",
+      "PrimaryAddressDescription": "Demre Depot",
+      "PrimaryAddressStreet": "Andriake Caddesi 14",
+      "PrimaryAddressCity": "Demre",
+      "PrimaryAddressZipCode": "07570",
+      "PrimaryAddressCountryRegionId": "TUR",
+      "PrimaryAddressTimeZone": "GMTPLUS0300ISTANBUL",
+      "IsPrimaryAddressAssigned": "Yes",
+      "PrimaryAddressLocationRoles": "Business"
+    }
+  ],
+  "warehouses": [
+    {"dataAreaId": "SCI", "WarehouseId": "DEMRE", "WarehouseName": "Demre gift store", "OperationalSiteId": "DEMRE", "WarehouseType": "Standard"},
+    {"dataAreaId": "SCI", "WarehouseId": "NORTH-TRAN", "WarehouseName": "Toy Workshop goods in transit", "OperationalSiteId": "NORTH", "WarehouseType": "Transit"}
+  ],
+  "warehouseUpdates": [
+    {"WarehouseId": "FINTOYS", "TransitWarehouseId": "NORTH-TRAN"}
+  ],
+  "pendingPrices": [
+    {"dataAreaId": "SCI", "ItemNumber": "CONSTELLATION-PUZZLE", "CostingVersionId": "STD2026", "PriceType": "Cost", "PriceSiteId": "DEMRE", "Price": 10.66, "PriceQuantity": 1},
+    {"dataAreaId": "SCI", "ItemNumber": "NORTHSTAR-HORSE", "CostingVersionId": "STD2026", "PriceType": "Cost", "PriceSiteId": "DEMRE", "Price": 15.52, "PriceQuantity": 1}
+  ],
+  "transferOrder": {
+    "header": {"dataAreaId": "SCI", "TransferOrderNumber": "780001", "ShippingWarehouseId": "FINTOYS", "ReceivingWarehouseId": "DEMRE", "RequestedShippingDate": "2026-12-26T12:00:00Z", "RequestedReceiptDate": "2026-12-26T12:00:00Z"},
+    "lines": [
+      {"ItemNumber": "CONSTELLATION-PUZZLE", "TransferQuantity": 6},
+      {"ItemNumber": "NORTHSTAR-HORSE", "ProductColorId": "Red", "TransferQuantity": 8}
+    ]
+  },
+  "notes": "Activate the STD2026 prices before receiving (activate_costs.py STD2026). No data entity or action ships or receives a transfer order, so transfer_orders.py posts both on the Transfer orders page. The receipt voucher 79000002 moves USD 188.12 between sites inside inventory account 140300, and goods in transit 140700 nets to zero."
+}
