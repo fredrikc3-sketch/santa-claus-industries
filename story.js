@@ -235,7 +235,7 @@ window.SCI_STORY = {
       videos: [
         { id: "ch04-e1-two-horses", title: "Red horse, blue horse", synopsis: "Pip sorts out variants, units and tracking for the first products in the catalog.", format: "Story", minutes: 2, host: "pip", status: "ready", src: "videos/ch04-e1-two-horses.mp4", poster: "videos/ch04-e1-two-horses.jpg" },
         { id: "ch04-e2-release", title: "A product family is born", synopsis: "Create a product master, add variants and release them with the settings each workshop needs.", format: "Walkthrough", minutes: 4, host: "pip", status: "ready", src: "videos/ch04-e2-release.mp4", poster: "videos/ch04-e2-release.jpg" },
-        { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 11, host: "pip", status: "ready", src: "videos/ch04-e3-new-mane.mp4", poster: "videos/ch04-e3-new-mane.jpg" },
+        { id: "ch04-e3-new-mane", title: "A sturdier mane", synopsis: "Follow an engineering change from Pip's sketch to a new version that production can use.", format: "Deep dive", minutes: 6, host: "pip", status: "ready", src: "videos/ch04-e3-new-mane.mp4", poster: "videos/ch04-e3-new-mane.jpg" },
         { id: "ch04-e4-village-map", title: "Mapping the storerooms", synopsis: "Set up sites, warehouses and inventory dimensions so stock always has an address.", format: "Walkthrough", minutes: 8, host: "agnes", status: "ready", src: "videos/ch04-e4-village-map.mp4", poster: "videos/ch04-e4-village-map.jpg" }
       ]
     },
@@ -417,7 +417,7 @@ window.SCI_STORY = {
       phases: [16],
       videos: [
         { id: "ch09-e1-three-busy", title: "Same village, different rhythms", synopsis: "Look around the toy workshop, the confectionery and the wrapping depot in their busiest week so far.", format: "Story", minutes: 2, host: "pip", status: "ready", src: "videos/ch09-e1-three-busy.mp4", poster: "videos/ch09-e1-three-busy.jpg" },
-        { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 3, host: "pip", status: "ready", src: "videos/ch09-e2-pip-on-floor.mp4", poster: "videos/ch09-e2-pip-on-floor.jpg" },
+        { id: "ch09-e2-pip-on-floor", title: "Pip on the production floor", synopsis: "Start a job, issue material and report finished horses from the production floor screen.", format: "Walkthrough", minutes: 18, host: "pip", status: "ready", src: "videos/ch09-e2-pip-on-floor.mp4", poster: "videos/ch09-e2-pip-on-floor.jpg" },
         { id: "ch09-e3-truffle-batch", title: "A batch of Midnight Truffles", synopsis: "Follow a batch order through weighing, cooking, quality checks and dated stock.", format: "Walkthrough", minutes: 3, host: "pip", status: "ready", src: "videos/ch09-e3-truffle-batch.mp4", poster: "videos/ch09-e3-truffle-batch.jpg" },
         { id: "ch09-e4-signals-and-sleds", title: "Ribbon on signal, sleds to order", synopsis: "Compare kanban replenishment with a configured and engineered sled built for one museum.", format: "Deep dive", minutes: 3, host: "tomas", status: "ready", src: "videos/ch09-e4-signals-and-sleds.mp4", poster: "videos/ch09-e4-signals-and-sleds.jpg" }
       ]

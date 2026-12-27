@@ -1,0 +1,38 @@
+{
+  "company": "SCI",
+  "setup": {
+    "ProductLifecycleStates": [
+      {"LifecycleStateId": "In production", "IsActiveForPlanning": "1"},
+      {"LifecycleStateId": "In design", "IsActiveForPlanning": "0"}
+    ],
+    "EngineeringProductVersionNumberingRules": [{"RuleName": "Toy drawing versions", "RuleType": "Auto", "AutoNumberingFormat": "V-##"}],
+    "EngineeringOrganizations": [{"EngineeringOrganizationId": "SCI", "OrganizationPartyNumber": "000000101"}],
+    "ProductCategoryHierarchies": [{"HierarchyName": "Toy design"}],
+    "EngineeringProductCategoryDetails (form, New)": {"name": "Wooden toys", "organization": "SCI", "productSubtype": "Product master", "productionType": "BOM", "dimensionGroup": "COLOR", "trackVersionInTransactions": "No", "lifecycleState": "In production", "versionRule": "Toy drawing versions", "enforceEffectivity": "No"},
+    "EngineeringChangeSeverities": ["Design change", "Safety critical"],
+    "EngineeringChangeReasons": ["Durability"],
+    "EngineeringChangeCategoriesV2": ["Material upgrade"]
+  },
+  "material": {
+    "ReleasedProductCreationsV2": {"ItemNumber": "WOOL-MANE-CORD", "ProductName": "Braided wool mane cord", "unit": "kg", "ItemModelGroupId": "FIFO", "ProductGroupId": "RAWMAT", "StorageDimensionGroupName": "SITEWH", "TrackingDimensionGroupName": "NONE"},
+    "ReleasedProductsV2": {"UnitCost": 26, "PurchasePrice": 26}
+  },
+  "conversion": {"form": "Released products > Engineer > Convert to engineering product", "product": "NORTHSTAR-HORSE", "category": "Wooden toys", "version": "V-01", "currentBomPartOfProduct": true},
+  "versionOneBoms": [
+    {"BOMId": "610009", "variant": "Red", "lines": ["BIRCH-BLOCK 1", "ROCKER 1", "BRASS-BELL 1", "RED-PAINT 0.05 L", "COTTON-FILL 0.02 kg", "GIFT-BOX 1"], "warehouse": "WOODROOM", "approver": "000102", "activated": true},
+    {"BOMId": "610010", "variant": "Blue", "lines": ["BIRCH-BLOCK 1", "ROCKER 1", "BRASS-BELL 1", "BLUE-PAINT 0.05 L", "COTTON-FILL 0.02 kg", "GIFT-BOX 1"], "warehouse": "WOODROOM", "approver": "000102", "activated": true}
+  ],
+  "request": {"number": "ECR-270001", "category": "Material upgrade", "note": "Pip's mane sketch and hug test", "action": "Approve, then Copy link and products > New"},
+  "changeOrder": {
+    "number": "000001",
+    "header": {"OrderTitle": "Wool cord mane for the Northstar rocking horse", "EngineeringChangeSeverityName": "Design change", "EngineerPersonnelNumber": "000103", "OrderResponsiblePersonnelNumber": "000102"},
+    "products": [
+      {"variant": "NORTHSTAR-HORSE-RED", "impact": "New version", "newVersion": "V-02", "effectiveFrom": "2027-01-01", "bomName": "Northstar rocking horse, red, wool cord mane", "bomChange": "Delete COTTON-FILL, add WOOL-MANE-CORD 0.03 kg"},
+      {"variant": "NORTHSTAR-HORSE-BLUE", "impact": "New version", "newVersion": "V-02", "effectiveFrom": "2027-01-01", "bomName": "Northstar rocking horse, blue, wool cord mane", "bomChange": "Delete COTTON-FILL, add WOOL-MANE-CORD 0.03 kg"}
+    ],
+    "beforeProcessing": "Set V-01 engineering versions effective 2026-01-01 to 2026-12-31 (both colors), otherwise BOM versions overlap",
+    "actions": ["Validate", "Business impact > Search", "Approve", "Process"]
+  },
+  "openOrder": {"ProductionOrderNumber": "900011", "ItemNumber": "NORTHSTAR-HORSE", "color": "Red", "quantity": 12, "deliveryDate": "2027-03-15", "name": "Rocking horses for the spring fair"},
+  "result": {"versionTwoBoms": {"Red": "610017", "Blue": "610016"}, "bomVersions610002": "ValidToDate 2026-12-31", "businessImpact": {"salesOrders": 1, "productionOrders": 2, "inventory": 3}}
+}
