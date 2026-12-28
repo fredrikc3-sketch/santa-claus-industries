@@ -10,7 +10,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch03-e1-help-wanted.mp4": "2026-12-26T04:38:38Z",
  "videos/ch03-e2-first-week.mp4": "2026-12-26T23:36:35Z",
  "videos/ch03-e3-certified.mp4": "2026-12-27T19:45:47Z",
- "videos/ch04-e1-two-horses.mp4": "2026-12-26T06:18:40Z",
+ "videos/ch04-e1-two-horses.mp4": "2026-12-28T13:10:53Z",
  "videos/ch04-e2-release.mp4": "2026-12-27T21:58:49Z",
  "videos/ch04-e3-new-mane.mp4": "2026-12-27T09:34:48Z",
  "videos/ch04-e4-village-map.mp4": "2026-12-27T21:31:21Z",
@@ -25,7 +25,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch07-e1-high-reading.mp4": "2026-12-27T19:22:41Z",
  "videos/ch07-e2-scan-and-store.mp4": "2026-12-27T03:26:58Z",
  "videos/ch07-e3-hold-decide.mp4": "2026-12-27T03:17:21Z",
- "videos/ch07-e4-trace.mp4": "2026-12-27T05:01:33Z",
+ "videos/ch07-e4-trace.mp4": "2026-12-28T13:30:35Z",
  "videos/ch08-e1-wish-letters.mp4": "2026-12-27T23:20:48Z",
  "videos/ch08-e2-forecast-to-plan.mp4": "2026-12-27T19:23:41Z",
  "videos/ch08-e3-sanding-bottleneck.mp4": "2026-12-27T01:05:08Z",
@@ -62,6 +62,6 @@ window.SCI_VIDEO_DATES = {
  "videos/ch17-e1-cocoa-lessons.mp4": "2026-12-26T12:49:52Z",
  "videos/ch17-e2-ask-the-year.mp4": "2026-12-27T02:52:12Z",
  "videos/ch17-e3-around-core.mp4": "2026-12-27T02:57:54Z",
- "videos/ch17-e4-playbook.mp4": "2026-12-26T11:21:25Z",
+ "videos/ch17-e4-playbook.mp4": "2026-12-28T13:13:48Z",
  "videos/series-finale-erx.mp4": "2026-12-28T11:08:01Z"
 };
