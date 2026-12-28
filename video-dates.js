@@ -37,7 +37,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch10-e2-quote-promise.mp4": "2026-12-27T01:14:09Z",
  "videos/ch10-e3-wave-pick-pack.mp4": "2026-12-27T04:22:06Z",
  "videos/ch10-e4-missing-star.mp4": "2026-12-27T01:19:04Z",
- "videos/ch11-e1-shelves-abroad.mp4": "2026-12-26T12:08:19Z",
+ "videos/ch11-e1-shelves-abroad.mp4": "2026-12-28T16:34:07Z",
  "videos/ch11-e2-chain-terms.mp4": "2026-12-27T01:25:26Z",
  "videos/ch11-e3-fresh-waves.mp4": "2026-12-27T01:32:49Z",
  "videos/ch11-e4-after-delivery.mp4": "2026-12-27T01:37:06Z",
@@ -61,7 +61,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch16-e3-all-agree.mp4": "2026-12-27T02:38:35Z",
  "videos/ch17-e1-cocoa-lessons.mp4": "2026-12-26T12:49:52Z",
  "videos/ch17-e2-ask-the-year.mp4": "2026-12-27T02:52:12Z",
- "videos/ch17-e3-around-core.mp4": "2026-12-27T02:57:54Z",
+ "videos/ch17-e3-around-core.mp4": "2026-12-28T16:31:13Z",
  "videos/ch17-e4-playbook.mp4": "2026-12-28T13:13:48Z",
  "videos/series-finale-erx.mp4": "2026-12-28T16:06:37Z"
 };
