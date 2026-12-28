@@ -1,0 +1,28 @@
+{
+  "description": "Project portfolio depth for chapters 12 and 13, created 27 December 2026 with santa-sandbox data entities (company SCI). Replay after 81-project-transactions.json.",
+  "ProjectContracts": [
+    {"id": "260002", "name": "Elf on the Shelf store engagements", "customer": "100003"},
+    {"id": "260003", "name": "Little Museum of Toys exhibition advice", "customer": "100015"},
+    {"id": "260004", "name": "Sakura Lights window displays", "customer": "100006"}
+  ],
+  "ProjectFundingSources": "One customer funding source per contract (CreateDefaultFundingRule needs Project Operations integration, so left out)",
+  "ProjectFundingRules": "One rule per contract: All transactions, 100 percent",
+  "ProjectGroups": [{"ProjectGroup": "INVEST", "ProjectType": "Investment", "OnAccountInvoicing": "None"}],
+  "Projects": [
+    {"id": "250003", "name": "Elf on the Shelf, Harbor Hearth Grocers", "type": "Time and material", "contract": "260002", "manager": "000103", "start": "2026-11-02"},
+    {"id": "250004", "name": "Little Museum of Toys exhibition advice", "type": "Time and material", "contract": "260003", "manager": "000123", "start": "2027-01-11"},
+    {"id": "250006", "name": "New north round delivery sled", "type": "Investment", "manager": "000105", "stage": "In process"},
+    {"id": "250007", "name": "Village workshop upkeep 2027", "type": "Internal", "manager": "000120", "stage": "In process", "subprojectFormat": "-##"}
+  ],
+  "ProjectEmplForecasts": "Model PROJ27: 250003 16 h, 250004 40 h, 250006 20 h, 250007 24 h",
+  "ProjectExpenseForecasts": "Model PROJ27: travel on 250003 (180 cost, 210 sales) and 250007 (320 cost)",
+  "ProjQuotationHeaders": {"315010": "Sakura Lights window displays, customer 100006, expires 29 January 2027"},
+  "ProjQuotationLines": "315010: 60 h consulting at 120.00, travel and shipping 1,800.00",
+  "formOnly": [
+    "Fixed-price project group (needs matching principle, revenue recognition rule and WIP posting)",
+    "Work breakdown tasks (element and activity numbers are system generated; data entity refused)",
+    "Hour journals and posting, expense reports (no expense categories), item requirements",
+    "Project invoice proposals and posting, project estimates",
+    "Project budgets and budget control setup"
+  ]
+}

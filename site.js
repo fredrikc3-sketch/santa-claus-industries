@@ -55,6 +55,13 @@ const NAV = [
     { href: 'transportation.html', label: 'Transportation', note: 'Carrier for sleigh runs' },
     { href: 'shopfloor.html', label: 'Shop floor', note: 'Jobs at the workshop terminal' },
     { href: 'reconciliation.html', label: 'Reconciliation', note: 'Books checked against detail' },
+    { href: 'operations-overview.html', label: 'Operations overview', note: 'Toys, truffles, wrapping and sleigh' },
+    { href: 'lean-and-capacity.html', label: 'Lean and capacity', note: 'Kanban, levelling and benches' },
+    { href: 'sourcing.html', label: 'Sourcing and agents', note: 'Suppliers, quotes and email agent' },
+    { href: 'security.html', label: 'Security and users', note: 'Roles, duties and approvals' },
+    { href: 'acquisition.html', label: 'Acquisition', note: 'Fjøsnissen AS and the group' },
+    { href: 'platform.html', label: 'Data and platform', note: 'Data management and tools' },
+    { href: 'films.html', label: 'The films', note: 'Deep episodes and openers' },
     { href: 'finance-build-log.html', label: 'Build log', note: 'Step by step, repeatable' },
     { href: 'opening-data.html', label: 'Opening data', note: 'The connected opening plan' }
   ] }

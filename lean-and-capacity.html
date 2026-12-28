@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Kanban, levelling, product configuration and capacity planning for the village workshop in Dynamics 365.">
+<title>Lean and capacity | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Lean and capacity</p><h1>Lean and capacity</h1><p class="lead">Cards that pull ribbon to the bench, a levelled week, a sled built from choices and a bench that overbooks.</p></section>
+<div class="paper"><h2>The wrapping loop</h2><p>A production flow, WRAP-LOOP, has a takt of 3 minutes, a work cell BOWCELL and levelling by schedule group. Kanban rules refill ribbon and cartons by withdrawal and make bows and boxes by manufacturing, and about 45 cards sit in different states. The handheld Empty spool button raises a refill card. The levelling recording moved two bow jobs from 28 to 29 December on the Kanban schedule board. See <a href="finance-build-log.html#step-157">step 157</a> and <a href="finance-build-log.html#step-174">step 174</a>.</p><p>Open: kanban process jobs for these items cannot be completed on the floor terminal or the handheld, and the supermarket warehouse WRAPLINE cannot be switched to warehouse management processes, so the handheld loop runs in SLEIGHDOCK.</p></div><div class="paper"><h2>A sled built from choices</h2><p>BESPOKE-SLED is a constraint-based product with the configuration model VillageSled (seats, runners, finish and carving, a constraint on two-seat runners and conditional paint lines in the BOM). Sales orders 300088 to 300095 create the production orders that the recordings configure.</p></div><div class="paper"><h2>The overbooked sanding bench</h2><p>In progress. Twelve July orders for 508 heirloom horses (900079 to 900090) overbook the shaping bench, and every one is scheduled with infinite capacity, starting 1 July 2027 and ending between 6 and 8 July. A second bench, WOODBENCH2, is in place without its capability. The route asks for the capability SANDING instead of one named bench, a peak shift template (06:00 to 22:00) and a repair calendar exist, and the recordings turn on finite capacity, add the capability and apply the shift and the outage one by one. The finite schedule is not in the data yet. See <a href="finance-build-log.html#step-173">step 173</a>.</p></div>
+</main>
+</body>
+</html>

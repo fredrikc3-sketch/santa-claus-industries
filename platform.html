@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Data management projects, templates, task recording, feature management and which tools reach which Dynamics 365 environment.">
+<title>Data and platform | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Data and platform</p><h1>Data and platform</h1><p class="lead">How data moves in and out, how a process is recorded and which tools reach which environment.</p></section>
+<div class="paper"><h2>Data management</h2><p>The Microsoft default templates are loaded and validated. An import project, Supplier group intake, added the vendor groups RIBBONS, PAINTS and TIMBER after one staging row with a letter O instead of a zero was corrected. An export project, Buying team lists, left a weekly recurring export job. A task recording, Check the supplier groups, is saved with the seed files. See <a href="finance-build-log.html#step-161">step 161</a>.</p></div><div class="paper"><h2>Which tools reach which environment</h2><ul><li>All of SCI is built in santa-sandbox (company SCI). The FY27 server is a different environment with company USMF, so it is not used for SCI.</li><li>Data entities go through the MCP data tools or direct OData with the signed-in identity. The MCP data tools refuse the security entities, so users and roles use direct OData.</li><li>Forms are driven through the signed-in browser session. Nothing here changes sign-in, permissions or security controls.</li></ul></div>
+</main>
+</body>
+</html>

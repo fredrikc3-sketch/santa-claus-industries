@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How cocoa is sourced from several suppliers in Dynamics 365, from prices and shares to a quotation round and an agent that reads supplier email.">
+<title>Sourcing and agents | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Procurement and sourcing</p><h1>Sourcing and agents</h1><p class="lead">Four cocoa suppliers, a price round, a score and an agent that reads the supplier&#x27;s email.</p></section>
+<div class="paper"><h2>Four suppliers, three currencies</h2><p>COCOA-LIQUOR has four approved vendors: Alpine (200008, 7.90 USD for 7 days), Rio Verde (200001, 39.50 BRL for 35 days), Cape Harvest (200002, 148 ZAR for 28 days) and the new Accra Gold Cocoa Traders (200012). A multisource policy splits demand 50, 30 and 20 percent across the first three, and the forecast SEASON27 covers February to April 2027. See <a href="finance-build-log.html#step-165">step 165</a>.</p></div><div class="paper"><h2>The quotation round</h2><p>One request went to all four suppliers. Replies between 7.40 and 8.20 USD per kg were scored and ranked, Cape Harvest came out first with 25 points, and its reply became purchase order 410035 for 500 kg at 7.95 USD per kg. See <a href="finance-build-log.html#step-166">step 166</a>.</p></div><div class="paper"><h2>The agent that reads supplier email</h2><p>The Supplier Communications Agent reads a supplier message and proposes changes. A message from Cape Harvest moved delivery for order 410035 from 24 January to 1 February 2027, and the agent listed the current and detected values with Apply all suggestions. The suggestion is proposed and not yet applied, so the order line still shows 24 January. See <a href="finance-build-log.html#step-167">step 167</a>.</p></div><div class="paper"><h2>From need to receipt</h2><p>A requisition for red lacquer went through the review workflow, became purchase order 410036 and is received on the handheld with a generated license plate. See <a href="finance-build-log.html#step-169">step 169</a> and <a href="finance-build-log.html#step-160">step 160</a>.</p></div><div class="paper"><h2>What is left out, and why</h2><ul><li>No supplier portal chapter: it needs a real external vendor user and the environment has none.</li><li>Microsoft 365 Copilot Cowork lists this European environment as unreachable, so the agent work stays in Dynamics 365.</li><li>Quotation records cannot be written through data entities, so they are entered in the forms.</li></ul></div>
+</main>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How a Norwegian cooperative joined Santa Claus Industries in Dynamics 365: its own ledger, intercompany invoices and a group view.">
+<title>Acquisition: Fjøsnissen AS | Santa Claus Industries</title>
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="legacy.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="site-header" data-site-header><a href="index.html">Santa Claus Industries</a></header>
+<main id="main" class="wrap">
+<section class="page-hero"><p class="eyebrow">Behind the scenes · Mergers and acquisitions</p><h1>Acquisition: Fjøsnissen AS</h1><p class="lead">A Norwegian cooperative joins the village, with its own books in kroner and one group view in dollars.</p></section>
+<div class="paper"><h2>Who is in the group</h2><div class="table-wrap"><table><thead><tr><th>Company</th><th>Currency</th><th>Chart of accounts</th><th>Role</th></tr></thead><tbody><tr><td>SCI, Santa Claus Industries</td><td>USD</td><td>SCI-COA, 124 main accounts</td><td>The village business</td></tr><tr><td>FJN, Fjøsnissen AS</td><td>NOK</td><td>NS4102, 53 Norwegian standard accounts, structure FJN Kontoplan</td><td>The acquired cooperative, with three customers including SCI as the intercompany customer</td></tr><tr><td>SCIG, Santa Claus Group</td><td>USD</td><td>SCI-COA</td><td>Consolidation and elimination</td></tr></tbody></table></div><p>FJN keeps the shared fiscal calendar. Each NS4102 account has a default consolidation account in the group chart. The setup copied payment terms, customer groups and vendor groups from SCI. Journal 100000 holds the opening balances of 1 January 2026 and journal 100001 the activity to November. A KID payment ID and a bank transfer payment mode were set up for Norwegian payments. See <a href="finance-build-log.html#step-178">step 178</a>.</p></div><div class="paper"><h2>Intercompany invoices</h2><p>The invoice from SCI to FJN had posted to ordinary control accounts on both sides, so nothing could be eliminated. Reclass journals moved the balances to the intercompany accounts using the posting profiles INTERCO and KONSERN, and FJN journal 100004 moved domestic sales from export account 3105 to 3030. See <a href="finance-build-log.html#step-179">step 179</a>.</p></div><div class="paper"><h2>Consolidation and elimination</h2><p>SCIG consolidates SCI and FJN in dollars, one company at a time. Elimination rule ER-000002 covers 130500, 400900, 200500 and 500950, and elimination journal 100001 is posted. A translation difference of 63.28 USD went to account 330200. The group trial balance filtered on Intercompany shows all four accounts at 0.00. See <a href="finance-build-log.html#step-180">step 180</a>.</p></div><div class="paper"><h2>Norwegian authority reporting</h2><p>In progress. SAF-T Financial generates for FJN. Four tax codes (UT25, UT15, UT0 and INN25) are still to be mapped. The VAT return and the EHF invoice need Electronic reporting configurations whose parameters page could not be operated reliably, so they are not part of the film. See <a href="finance-build-log.html#step-181">step 181</a>.</p></div>
+</main>
+</body>
+</html>

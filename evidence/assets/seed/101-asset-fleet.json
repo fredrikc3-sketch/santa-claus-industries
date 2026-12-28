@@ -1,0 +1,38 @@
+{
+  "description": "Asset management depth for chapter 14, created 27 December 2026 with santa-sandbox data entities (company SCI). Replay after 86-asset-management.json.",
+  "AssetMaintenanceAssetTypes": ["VEHICLE", "KITCHEN", "HANDLING", "STABLE"],
+  "AssetMaintenanceFunctionalLocations": ["KITCHEN", "STABLE", "DEPOT"],
+  "AssetMaintenanceAssetsV3": {
+    "710004": "North round delivery sled (VEHICLE, SLEIGHDOCK)",
+    "710005": "Depot forklift (HANDLING, DEPOT)",
+    "710006": "Gift wrapping conveyor (HANDLING, WORKSHOP)",
+    "710007": "Chocolate tempering machine (KITCHEN)",
+    "710008": "Copper truffle kettle (KITCHEN)",
+    "710009": "Stable water heater (STABLE)",
+    "710010": "Sleigh lantern rig (SLEIGH, SLEIGHDOCK)",
+    "710011": "Workshop bandsaw (BENCH)",
+    "710012": "Depot snow truck (VEHICLE, DEPOT)"
+  },
+  "AssetMaintenanceJobGroups": ["Corrective", "Inspection"],
+  "AssetMaintenanceJobTypes": ["RunnerRepair", "ForkliftCheck", "KettleService", "ConveyorRepair", "HeaterService", "LanternTest", "BladeService"],
+  "AssetMaintenanceWorkers": ["000120", "000106", "000117"],
+  "AssetMaintenanceWorkOrderTypes": ["Corrective", "Inspection"],
+  "AssetMaintenanceRequestTypes": ["Fault"],
+  "AssetMaintenancePlans": ["LanternWeekly", "ForkliftMonthly", "KettleQuarter"],
+  "AssetMaintenancePlanLineTypeTimes": ["SleighAnnual 1 yearly inspection (now saved)", "LanternWeekly 1", "ForkliftMonthly 1", "KettleQuarter 1"],
+  "AssetMaintenanceWorkOrderTablesV2": {
+    "730003": "Cracked runner, corrective, flight critical, 28 Dec, one job line",
+    "730004": "Forklift check, 28 Dec, no job line",
+    "730005": "Harness and latch check, 23 Dec, one job line",
+    "730006": "Lantern rig test, 24 Dec, one job line",
+    "730007": "Conveyor belt, 5 Jan, no job line",
+    "730008": "Tempering probe, 11 Jan, no job line"
+  },
+  "formOnly": [
+    "Assign job types to the VEHICLE, KITCHEN, HANDLING and STABLE asset types (new job types are refused until assigned)",
+    "Service level setup for maintenance requests ('Missing service level setup for asset'), then maintenance requests",
+    "Work order lifecycle changes (setting NextWorkOrderLifecycleStateId by data entity has no effect)",
+    "Assign assets to maintenance plans and run Schedule maintenance plans",
+    "Hour and item journals on work orders"
+  ]
+}
