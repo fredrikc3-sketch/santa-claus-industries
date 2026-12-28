@@ -66,6 +66,7 @@ window.SCI_VIDEO_DOMAINS = {
     'ch12-e2-lantern-quote': ['proj', 'sales'],
     'ch12-e3-shelf-hours': ['proj', 'fin', 'people'],
     'ch12-e4-revenue': ['proj', 'fin'],
+    'ch12-e5-quick-yes': ['proj', 'people', 'fin', 'platform'],
     'ch13-e1-own-project': ['proj', 'story'],
     'ch13-e2-plan-night': ['proj', 'fin'],
     'ch13-e3-count-once': ['proj', 'inv', 'fin'],
