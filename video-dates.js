@@ -63,5 +63,5 @@ window.SCI_VIDEO_DATES = {
  "videos/ch17-e2-ask-the-year.mp4": "2026-12-27T02:52:12Z",
  "videos/ch17-e3-around-core.mp4": "2026-12-27T02:57:54Z",
  "videos/ch17-e4-playbook.mp4": "2026-12-28T13:13:48Z",
- "videos/series-finale-erx.mp4": "2026-12-28T11:08:01Z"
+ "videos/series-finale-erx.mp4": "2026-12-28T16:06:37Z"
 };
