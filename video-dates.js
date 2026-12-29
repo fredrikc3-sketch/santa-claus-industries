@@ -31,7 +31,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch08-e3-sanding-bottleneck.mp4": "2026-12-27T01:05:08Z",
  "videos/ch09-e1-three-busy.mp4": "2026-12-28T17:50:39Z",
  "videos/ch09-e2-pip-on-floor.mp4": "2026-12-27T17:37:50Z",
- "videos/ch09-e3-truffle-batch.mp4": "2026-12-27T04:18:47Z",
+ "videos/ch09-e3-truffle-batch.mp4": "2026-12-29T06:40:14Z",
  "videos/ch09-e4-signals-and-sleds.mp4": "2026-12-28T16:57:59Z",
  "videos/ch10-e1-letter-to-order.mp4": "2026-12-27T20:29:38Z",
  "videos/ch10-e2-quote-promise.mp4": "2026-12-27T01:14:09Z",
