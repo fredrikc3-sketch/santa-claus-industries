@@ -198,7 +198,7 @@ window.SCI_STORY = {
       ],
       phases: [6],
       videos: [
-        { id: "ch03-e1-help-wanted", title: "Help wanted in the village", synopsis: "Agnes plans the seasonal hiring wave while Nia recruits for a team that pulls a sleigh.", format: "Story", minutes: 2, host: "agnes", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos/videos/ch03-e1-help-wanted.mp4", poster: "videos/ch03-e1-help-wanted.jpg" },
+        { id: "ch03-e1-help-wanted", title: "Help wanted in the village", synopsis: "Agnes plans the seasonal hiring wave while Nia recruits for a team that pulls a sleigh, and a new seasonal position takes shape in the toy workshop.", format: "Walkthrough", minutes: 6, host: "agnes", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos/videos/ch03-e1-help-wanted.mp4", poster: "videos/ch03-e1-help-wanted.jpg" },
         { id: "ch03-e2-first-week", title: "A new elf's first week", synopsis: "Follow a hire from position and employment record to onboarding tasks, training and self-service.", format: "Walkthrough", minutes: 9, host: "pip", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos/videos/ch03-e2-first-week.mp4", poster: "videos/ch03-e2-first-week.jpg" },
         { id: "ch03-e3-certified", title: "Cleared for flight", synopsis: "Nia records skills and certificates and checks that every flight role is covered by someone qualified.", format: "Walkthrough", minutes: 7, host: "nia", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos/videos/ch03-e3-certified.mp4", poster: "videos/ch03-e3-certified.jpg" }
       ]

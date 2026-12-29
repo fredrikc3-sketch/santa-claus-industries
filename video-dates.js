@@ -7,7 +7,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch02-e2-ledger.mp4": "2026-12-27T18:29:03Z",
  "videos/ch02-e3-keys.mp4": "2026-12-27T21:32:51Z",
  "videos/ch02-e4-data.mp4": "2026-12-27T21:50:11Z",
- "videos/ch03-e1-help-wanted.mp4": "2026-12-26T04:38:38Z",
+ "videos/ch03-e1-help-wanted.mp4": "2026-12-28T23:28:54Z",
  "videos/ch03-e2-first-week.mp4": "2026-12-26T23:36:35Z",
  "videos/ch03-e3-certified.mp4": "2026-12-27T19:45:47Z",
  "videos/ch04-e1-two-horses.mp4": "2026-12-28T13:10:53Z",
