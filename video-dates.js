@@ -14,7 +14,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch04-e2-release.mp4": "2026-12-27T21:58:49Z",
  "videos/ch04-e3-new-mane.mp4": "2026-12-29T05:24:02Z",
  "videos/ch04-e4-village-map.mp4": "2026-12-27T21:31:21Z",
- "videos/ch05-e1-late-ship.mp4": "2026-12-26T05:23:30Z",
+ "videos/ch05-e1-late-ship.mp4": "2026-12-29T14:40:27Z",
  "videos/ch05-e2-second-source.mp4": "2026-12-29T10:30:25Z",
  "videos/ch05-e3-req-to-invoice.mp4": "2026-12-27T00:56:17Z",
  "videos/ch05-e4-true-cost.mp4": "2026-12-27T00:57:41Z",
@@ -61,7 +61,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch16-e3-all-agree.mp4": "2026-12-27T02:38:35Z",
  "videos/ch17-e1-cocoa-lessons.mp4": "2026-12-26T12:49:52Z",
  "videos/ch17-e2-ask-the-year.mp4": "2026-12-27T02:52:12Z",
- "videos/ch17-e3-around-core.mp4": "2026-12-28T16:31:13Z",
+ "videos/ch17-e3-around-core.mp4": "2026-12-29T14:57:38Z",
  "videos/ch17-e4-playbook.mp4": "2026-12-28T13:13:48Z",
  "videos/series-finale-erx.mp4": "2026-12-28T16:06:37Z"
 };
