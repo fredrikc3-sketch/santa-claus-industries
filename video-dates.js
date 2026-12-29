@@ -50,7 +50,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch13-e3-count-once.mp4": "2026-12-27T03:10:01Z",
  "videos/ch14-e1-cracked-runner.mp4": "2026-12-29T10:44:06Z",
  "videos/ch14-e2-sleigh-loads.mp4": "2026-12-27T03:18:14Z",
- "videos/ch14-e3-fix-it.mp4": "2026-12-27T03:28:54Z",
+ "videos/ch14-e3-fix-it.mp4": "2026-12-29T12:06:19Z",
  "videos/ch14-e4-new-sled.mp4": "2026-12-27T03:34:31Z",
  "videos/ch15-e1-close-november.mp4": "2026-12-27T20:51:24Z",
  "videos/ch15-e2-cash.mp4": "2026-12-27T02:25:27Z",
