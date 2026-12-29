@@ -55,7 +55,7 @@ window.SCI_VIDEO_DATES = {
  "videos/ch15-e1-close-november.mp4": "2026-12-27T20:51:24Z",
  "videos/ch15-e2-cash.mp4": "2026-12-27T02:25:27Z",
  "videos/ch15-e3-month-end.mp4": "2026-12-27T02:29:52Z",
- "videos/ch15-e4-sister-company.mp4": "2026-12-27T02:42:12Z",
+ "videos/ch15-e4-sister-company.mp4": "2026-12-29T08:52:21Z",
  "videos/ch16-e1-night-everything-meets.mp4": "2026-12-26T10:54:39Z",
  "videos/ch16-e2-year-in-view.mp4": "2026-12-28T10:15:21Z",
  "videos/ch16-e3-all-agree.mp4": "2026-12-27T02:38:35Z",
