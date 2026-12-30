@@ -532,7 +532,7 @@ window.SCI_STORY = {
         { id: "ch12-e2-lantern-quote", title: "Quoting the Lantern Festival", synopsis: "Turn a quotation into a fixed-price contract with a work breakdown and a named team.", format: "Walkthrough", minutes: 10, host: "tomas", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-2/videos/ch12-e2-lantern-quote.mp4", poster: "videos/ch12-e2-lantern-quote.jpg" },
         { id: "ch12-e3-shelf-hours", title: "Elf on the Shelf, hour by hour", synopsis: "Capture time and expenses on a time-and-material engagement and raise the invoice.", format: "Walkthrough", minutes: 8, host: "pip", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-2/videos/ch12-e3-shelf-hours.mp4", poster: "videos/ch12-e3-shelf-hours.jpg" },
         { id: "ch12-e4-revenue", title: "When the work counts as earned", synopsis: "Follow revenue recognition, forecasts and margin through to project closure.", format: "Deep dive", minutes: 3, host: "tomas", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-2/videos/ch12-e4-revenue.mp4", poster: "videos/ch12-e4-revenue.jpg" },
-        { id: "ch12-e5-quick-yes", title: "Hours, receipts and a quick yes", synopsis: "Pip's week and train ticket reach Agnes with the time, expense and approvals agents doing the typing and the first check (production-ready preview features).", format: "Walkthrough", minutes: 9, host: "pip", status: "in-production", src: "", poster: "" }
+        { id: "ch12-e5-quick-yes", title: "Hours, receipts and a quick yes", synopsis: "Pip logs a week on his phone and calendar and claims four receipts with the Expense Agent, and Agnes decides with the Approvals Agent's check beside each entry (production-ready preview features).", format: "Walkthrough", minutes: 24, host: "pip", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-2/videos/ch12-e5-quick-yes.mp4", poster: "videos/ch12-e5-quick-yes.jpg" }
       ]
     },
     {
@@ -675,9 +675,9 @@ window.SCI_STORY = {
       ],
       phases: [23, 24, 25],
       videos: [
-        { id: "ch16-e1-night-everything-meets", title: "One night, every team", synopsis: "The whole village counts down to take-off.", format: "Story", minutes: 6, host: "santa", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-4/videos/ch16-e1-night-everything-meets.mp4", poster: "videos/ch16-e1-night-everything-meets.jpg" },
+        { id: "ch16-e1-night-everything-meets", title: "One night, every team", synopsis: "The whole village counts down to take-off.", format: "Story", minutes: 13, host: "santa", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-4/videos/ch16-e1-night-everything-meets.mp4", poster: "videos/ch16-e1-night-everything-meets.jpg" },
         { id: "ch16-e2-year-in-view", title: "Twelve months at a glance", synopsis: "Look back across the year's orders, delays and holds and see how each one was resolved.", format: "Walkthrough", minutes: 10, host: "tomas", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-4/videos/ch16-e2-year-in-view.mp4", poster: "videos/ch16-e2-year-in-view.jpg" },
-        { id: "ch16-e3-all-agree", title: "Stock, books and sleigh agree", synopsis: "Reconcile inventory with the ledger, check project costs and confirm every parcel on the load.", format: "Deep dive", minutes: 3, host: "agnes", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-4/videos/ch16-e3-all-agree.mp4", poster: "videos/ch16-e3-all-agree.jpg" }
+        { id: "ch16-e3-all-agree", title: "Stock, books and sleigh agree", synopsis: "Reconcile inventory with the ledger, check project costs and confirm every parcel on the load.", format: "Deep dive", minutes: 12, host: "agnes", status: "ready", src: "https://fredrikc3-sketch.github.io/santa-claus-industries-videos-4/videos/ch16-e3-all-agree.mp4", poster: "videos/ch16-e3-all-agree.jpg" }
       ]
     },
     {
