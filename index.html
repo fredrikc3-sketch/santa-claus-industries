@@ -52,6 +52,24 @@
 </section>
 <p class="hint-swipe" id="swipe-hint" aria-hidden="true">&larr; Swipe the village to look around &rarr;</p>
 
+<section class="sec" aria-labelledby="trailer-title">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">A year behind the magic</p><h2 id="trailer-title">Meet Santa Claus Industries</h2></div>
+    <div class="slot"><video controls preload="none" playsinline aria-label="Santa Claus Industries introduction" poster="videos/series-trailer-20261230-poster.jpg" src="videos/series-trailer-20261230.mp4"></video></div>
+    <details>
+      <summary>Read the introduction transcript</summary>
+      <p>Far beyond the last ordinary road, the lights are on in a village with a rather extraordinary deadline.</p>
+      <p>A letter arrives. A wish takes shape. And somewhere, Santa is already wondering whether there are enough wooden horses.</p>
+      <p>Pip knows the workshop. Nia knows the sleighs. Ask them the same question and you may get two very different answers.</p>
+      <p>It begins with timber and a good idea. In Pip's hands, pieces become toys worth waiting for. By the time a parcel is wrapped, the next part of its journey is already taking shape.</p>
+      <p>Agnes keeps the business moving. Tomas brings another pair of eyes. Together, they find a clearer way to follow the work from one end of the village to the other.</p>
+      <p>It starts with the little things: a reliable list, a promise kept, a decision made in time for the people who depend on it.</p>
+      <p>There will be busy days, unlikely surprises and the occasional horse without a head. Luckily, this team knows how to roll up its sleeves.</p>
+      <p>Come inside and follow the people, the plans and the year that leads to one unforgettable night.</p>
+    </details>
+  </div>
+</section>
+
 <ul class="stats" id="home-stats" aria-label="The story at a glance"></ul>
 
 <section class="sec"><div class="wrap" id="home-world"></div></section>
@@ -102,5 +120,229 @@
   </div>
 </section>
 </main>
+<style>
+.eh{position:absolute;z-index:6;padding:0;border:0;background:transparent;overflow:hidden;cursor:pointer;pointer-events:auto;-webkit-tap-highlight-color:transparent;border-radius:12px}
+.eh svg{position:absolute;display:block;width:44px;height:58px;overflow:visible;transform-origin:50% 90%;transition:transform .4s cubic-bezier(.34,1.56,.64,1);animation:ehNudge 9s ease-in-out var(--d,0s) infinite}
+.eh:hover svg,.eh:focus-visible svg,.eh.tease svg{transform:translate(var(--tx,0),var(--ty,0)) rotate(var(--r2,0deg))}
+.eh:focus-visible{outline:3px solid #ffd45e;outline-offset:-3px}
+.eh.found{overflow:visible;cursor:default}
+.eh.found svg,.eh.found:hover svg{transform:translate(var(--fx,0),var(--fy,0)) rotate(var(--r2,0deg));animation:none;filter:drop-shadow(0 0 8px rgba(255,212,94,.75))}
+.eh.pop svg{animation:ehPop .8s cubic-bezier(.34,1.56,.64,1)}
+.eh.wig svg{animation:ehWig .5s ease-in-out}
+@keyframes ehNudge{0%,86%,100%{rotate:0deg}89%{rotate:-8deg}92%{rotate:7deg}95%{rotate:-4deg}98%{rotate:0deg}}
+@keyframes ehPop{0%{transform:translate(var(--tx,0),var(--ty,0)) scale(1)}35%{transform:translate(var(--fx,0),var(--fy,0)) scale(1.45) rotate(-14deg)}65%{transform:translate(var(--fx,0),var(--fy,0)) scale(.92) rotate(10deg)}100%{transform:translate(var(--fx,0),var(--fy,0)) scale(1) rotate(var(--r2,0deg))}}
+@keyframes ehWig{0%,100%{rotate:0deg}25%{rotate:-12deg}50%{rotate:10deg}75%{rotate:-6deg}}
+.eh-hit{background:transparent}
+.eh-back{overflow:visible;pointer-events:none;cursor:default;z-index:0}
+.eh-star{position:absolute;z-index:7;width:14px;height:14px;pointer-events:none;background:#ffd45e;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.eh-count{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:8px;padding:6px 14px 6px 8px;border:3px solid #1d2547;border-radius:999px;background:#fff6e2;color:#1d2547;font:800 .92rem/1.2 var(--ui,system-ui,sans-serif);box-shadow:4px 4px 0 #1d2547;text-decoration:none;opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .3s,transform .45s cubic-bezier(.34,1.56,.64,1)}
+.eh-count.on{opacity:1;transform:none;pointer-events:auto}
+.eh-count svg{width:20px;height:26px;flex:none}
+.eh-count.bump{animation:ehBump .5s cubic-bezier(.34,1.56,.64,1)}
+button.eh-count{cursor:pointer}
+button.eh-count:hover,button.eh-count:focus-visible{background:#ffd45e;outline:3px solid #1c63c9;outline-offset:2px}
+@keyframes ehBump{0%{transform:scale(1)}40%{transform:scale(1.18) rotate(-3deg)}100%{transform:none}}
+.eh-moon{position:absolute;z-index:4;padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer}
+.moon.eh-glow .moon-disc{box-shadow:inset -10px -8px 20px rgba(200,160,70,.35),0 0 28px 6px rgba(255,235,170,.75)}
+.eh-moon:focus-visible{outline:3px solid #ffd45e;outline-offset:4px}
+.eh-fly{position:fixed;left:0;top:0;z-index:80;width:40px;height:52px;pointer-events:none}
+.eh-fly svg{width:100%;height:100%;overflow:visible}
+.eh-film{position:fixed;inset:0;z-index:1000;background:#000}
+.eh-film video{display:block;width:100%;height:100%;object-fit:contain}
+.eh-film button{position:absolute;top:14px;right:16px;width:48px;height:48px;border:3px solid #1d2547;border-radius:50%;background:#fff6e2;color:#1d2547;font:800 1.7rem/1 var(--ui,system-ui,sans-serif);cursor:pointer}
+.eh-film button:focus-visible{outline:3px solid #ffd45e;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.eh svg,.eh-count{transition:none!important;animation:none!important}.eh.pop svg,.eh.wig svg,.eh-count.bump{animation:none!important}}
+</style>
+<script>
+(function(){
+  var KEY='sci-egg-hunt-v1',TOTAL=5,INK='#1d2547',EGG='M52 6C82 6 98 52 98 84C98 114 78 132 52 132C26 132 6 114 6 84C6 52 22 6 52 6Z';
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var found=[],uid=0;
+  try{var s=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(s))found=s}catch(e){}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(found))}catch(e){}}
+  function deco(k,a,b){
+    if(k==='zig'){var z='M0 70'+'l10 -14 l10 14'.repeat(6);return '<path d="'+z+'" fill="none" stroke="'+a+'" stroke-width="7" stroke-linejoin="round"/><path d="'+z.replace('M0 70','M0 92')+'" fill="none" stroke="'+b+'" stroke-width="6" stroke-linejoin="round"/>'}
+    if(k==='dots')return [[30,60,7,a],[56,48,6,b],[76,70,8,a],[40,88,8,b],[66,100,7,a],[28,110,5,b],[52,72,5,a]].map(function(d){return '<circle cx="'+d[0]+'" cy="'+d[1]+'" r="'+d[2]+'" fill="'+d[3]+'"/>'}).join('');
+    if(k==='bands')return '<rect y="46" width="110" height="13" fill="'+a+'"/><rect y="72" width="110" height="20" fill="'+b+'"/><rect y="104" width="110" height="9" fill="'+a+'"/>';
+    if(k==='flower')return [[0,-1],[.95,-.31],[.59,.81],[-.59,.81],[-.95,-.31]].map(function(p){return '<circle cx="'+(52+15*p[0])+'" cy="'+(80+15*p[1])+'" r="9" fill="'+a+'"/>'}).join('')+'<circle cx="52" cy="80" r="7" fill="'+b+'" stroke="'+INK+'" stroke-width="2"/>';
+    var row='';for(var i=0,x=-4;x<112;x+=18,i++)row+='<path d="M'+x+' 70l9 -11 9 11 -9 11z" fill="'+(i%2?a:b)+'"/>';
+    return '<rect y="56" width="110" height="28" fill="#1c63c9"/>'+row;
+  }
+  function svg(fill,kind,a,b){
+    var id='eh'+(++uid);
+    return '<svg viewBox="0 0 108 142" aria-hidden="true" focusable="false"><path d="'+EGG+'" transform="translate(6 7)" fill="'+INK+'"/><clipPath id="'+id+'"><path d="'+EGG+'"/></clipPath><path d="'+EGG+'" fill="'+fill+'"/><g clip-path="url(#'+id+')">'+deco(kind,a,b)+'</g><path d="M26 44C30 28 38 18 48 14" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="5" stroke-linecap="round"/><path d="M'+EGG.slice(1)+'" fill="none" stroke="'+INK+'" stroke-width="5"/></svg>';
+  }
+  function q(s,r){return (r||document).querySelector(s)}
+  function rel(el,host){var a=el.getBoundingClientRect(),h=host.getBoundingClientRect();return {x:a.left-h.left,y:a.top-h.top,r:a.right-h.left,b:a.bottom-h.top,w:a.width,h:a.height}}
+
+  var specs=[
+    {id:'santa',label:'a painted egg peeking out from behind Santa',paint:['#8fe06a','dots','#fff','#ffd45e'],
+      host:function(){return q('.santa-stage')},
+      back:true,
+      place:function(h){var w=h.clientWidth,ht=h.clientHeight,sw=Math.max(60,w*.16),sh=sw*58/44;return {x:w*.215,y:ht*.86+58-sh,bw:34,bh:sh,sw:sw,sh:sh,hx:sw*.055,sx:0,sy:0,r2:'-8deg',tx:-6,ty:-4,fx:-sw*.62,fy:0}}},
+    {id:'card',label:'a painted egg peeking out from behind a card',paint:['#ff7eb6','flower','#fff','#ffd45e'],
+      host:function(){return q('#home-world .lines')},
+      anchor:function(h){var c=h.querySelectorAll('.line-card');if(!c.length)return null;var m;[].forEach.call(c,function(e){if(/Project Christmas/.test(e.textContent))m=e});return m||c[c.length-1]},
+      hover:function(h,a){return a},
+      place:function(h,a){var c=rel(a,h);return {x:c.r,y:c.y+c.h*.55,bw:34,bh:58,sx:-10,sy:0,r2:'8deg',tx:10,ty:0,fx:8,fy:0}}},
+    {id:'crew',label:'a painted egg hiding at the feet of the crew',paint:['#9b84ff','bands','#fff','#ffd45e'],
+      host:function(){return q('.crew-stage')},
+      anchor:function(h){return h.querySelectorAll('.fig')[1]||null},
+      place:function(h,a){var c=rel(a,h),g=q('.fig-ground',a),gr=g?rel(g,h):c;return {x:c.x-14,y:gr.y-34,bw:44,bh:40,sx:0,sy:0,r2:'-6deg',tx:0,ty:-6,fx:0,fy:-20}}},
+    {id:'title',label:'a painted egg peeking out from behind a headline letter',paint:['#ffd45e','diamonds','#fff','#1c63c9'],
+      host:function(){var h=q('#theme h2');return h&&h.parentNode},
+      place:function(h){var t=q('h2',h),n=t.lastChild;while(n&&n.nodeType!==3)n=n.lastChild;if(!n)return null;var rg=document.createRange();rg.setStart(n,n.length-1);rg.setEnd(n,n.length);var b=rg.getBoundingClientRect(),hb=h.getBoundingClientRect();var r=b.right-hb.left,top=b.top-hb.top;
+        if(r+44<h.clientWidth)return {x:r-1,y:top-8,bw:34,bh:58,sx:-10,sy:0,r2:'8deg',tx:6,ty:-2,fx:8,fy:-4};
+        return {x:r-30,y:top-30,bw:44,bh:36,sx:0,sy:0,r2:'6deg',tx:0,ty:-6,fx:0,fy:-20}}},
+    {id:'footer',label:'a painted egg tucked under the footer',paint:['#ff9a4d','zig','#fff','#1c63c9'],
+      host:function(){return q('.site-footer')},
+      place:function(h){return {x:h.clientWidth*.8,y:h.offsetHeight-36,bw:44,bh:36,sx:0,sy:0,r2:'-6deg',tx:0,ty:-6,fx:0,fy:-24}}}
+  ];
+
+  var on=found.length>0;
+  try{on=on||localStorage.getItem(KEY+'-moon')==='1'}catch(e){}
+  var count,film;
+  function uiCount(){
+    if(!count){count=document.createElement('div');count.className='eh-count';count.setAttribute('role','status');document.body.appendChild(count)}
+    return count;
+  }
+  function renderCount(bump){
+    var n=found.length;if(!on)return;
+    var c=uiCount(),icon=svg('#ffd45e','zig','#fff','#ff7eb6');
+    if(n>=TOTAL&&c.tagName!=='BUTTON'){var b=document.createElement('button');b.type='button';b.className='eh-count';b.addEventListener('click',playFilm);c.parentNode.replaceChild(b,c);count=c=b}
+    c.innerHTML=icon+'<span>'+(n>=TOTAL?'Play the Easter film':n+' of '+TOTAL+' eggs')+'</span>';
+    c.classList.add('on');
+    if(bump&&!reduce){c.classList.remove('bump');void c.offsetWidth;c.classList.add('bump')}
+  }
+  /* Runs straight from a click, which is what lets the browser go full screen and play with sound. */
+  function playFilm(){
+    if(film)return;
+    var path=['ea','ster'].join('')+'/',name=path+path.slice(0,-1)+'-bunny.mp4',back=document.activeElement;
+    var box=document.createElement('div');box.className='eh-film';box.setAttribute('role','dialog');box.setAttribute('aria-label','Easter film');
+    box.innerHTML='<video controls autoplay playsinline></video><button type="button" aria-label="Close the film">&times;</button>';
+    var v=q('video',box),x=q('button',box);
+    v.addEventListener('error',function(){v.src='../'+name;v.play().catch(function(){})},{once:true});
+    v.src=name;
+    function close(){
+      if(!film)return;film=null;
+      document.removeEventListener('keydown',key);document.removeEventListener('fullscreenchange',left);
+      if(document.fullscreenElement===box)document.exitFullscreen().catch(function(){});
+      v.pause();box.remove();document.documentElement.style.overflow='';
+      if(back&&back.isConnected)back.focus({preventScroll:true});
+    }
+    function key(e){if(e.key==='Escape')close()}
+    function left(){if(!document.fullscreenElement)close()}
+    x.addEventListener('click',close);v.addEventListener('ended',close);
+    document.addEventListener('keydown',key);
+    film=box;document.body.appendChild(box);document.documentElement.style.overflow='hidden';
+    if(box.requestFullscreen)box.requestFullscreen().then(function(){document.addEventListener('fullscreenchange',left)}).catch(function(){});
+    var started=v.play();if(started)started.catch(function(){});
+    x.focus({preventScroll:true});
+  }
+  function sparkle(btn){
+    if(reduce||!btn.animate)return;
+    var host=btn.parentNode,x=btn.offsetLeft+btn.offsetWidth/2,y=btn.offsetTop+btn.offsetHeight/2;
+    for(var i=0;i<8;i++){
+      var s=document.createElement('i');s.className='eh-star';s.style.left=(x-7)+'px';s.style.top=(y-7)+'px';s.style.background=['#ffd45e','#fff','#ff7eb6','#6cc3ff'][i%4];
+      host.appendChild(s);var ang=i/8*Math.PI*2,d=34+Math.random()*22;
+      s.animate([{transform:'translate(0,0) scale(.3)',opacity:1},{transform:'translate('+Math.cos(ang)*d+'px,'+Math.sin(ang)*d+'px) scale(1.2) rotate(90deg)',opacity:0}],{duration:800,easing:'ease-out'}).onfinish=(function(el){return function(){el.remove()}})(s);
+    }
+  }
+  function both(sp,btn,fn){fn(btn);if(sp.decor)fn(sp.decor)}
+  function setFound(sp,btn,instant){
+    both(sp,btn,function(e){e.classList.add('found')});btn.setAttribute('aria-label','Egg found, '+sp.label.replace(/^a painted egg /,''));btn.setAttribute('aria-disabled','true');
+    if(!instant){both(sp,btn,function(e){e.classList.add('pop')});setTimeout(function(){both(sp,btn,function(e){e.classList.remove('pop')})},850)}
+  }
+  function onClick(sp,btn){
+    if(found.indexOf(sp.id)>-1){if(!reduce){both(sp,btn,function(e){e.classList.remove('wig')});void btn.offsetWidth;both(sp,btn,function(e){e.classList.add('wig')});setTimeout(function(){both(sp,btn,function(e){e.classList.remove('wig')})},550)}return}
+    found.push(sp.id);save();setFound(sp,btn);sparkle(btn);renderCount(true);
+    if(found.length>=TOTAL)playFilm();
+  }
+  function build(sp){
+    var host=sp.host();if(!host)return false;
+    var anchor=sp.anchor?sp.anchor(host):true;if(!anchor)return false;
+    if(getComputedStyle(host).position==='static')host.style.position='relative';
+    var btn=document.createElement('button');btn.type='button';btn.className='eh';btn.setAttribute('aria-label','Painted egg, '+sp.label.replace(/^a painted egg /,''));
+    btn.style.setProperty('--d',(-Math.random()*8).toFixed(1)+'s');
+    host.appendChild(btn);
+    if(sp.back){
+      btn.classList.add('eh-hit');
+      var dc=document.createElement('div');dc.className='eh eh-back';dc.setAttribute('aria-hidden','true');dc.innerHTML=svg.apply(null,sp.paint);
+      host.insertBefore(dc,host.firstChild);sp.decor=dc;
+      ['mouseenter','focus'].forEach(function(n){btn.addEventListener(n,function(){dc.classList.add('tease')})});
+      ['mouseleave','blur'].forEach(function(n){btn.addEventListener(n,function(){dc.classList.remove('tease')})});
+    }else btn.innerHTML=svg.apply(null,sp.paint);
+    btn.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();onClick(sp,btn)});
+    if(sp.hover){var a=sp.hover(host,anchor);a.addEventListener('mouseenter',function(){btn.classList.add('tease')});a.addEventListener('mouseleave',function(){btn.classList.remove('tease')})}
+    if(found.indexOf(sp.id)>-1)setFound(sp,btn,true);
+    sp.btn=btn;return true;
+  }
+  function place(sp){
+    if(!sp.btn)return;
+    var host=sp.host();if(!host||sp.btn.parentNode!==host)return;
+    var a=sp.anchor?sp.anchor(host):true;if(!a)return;
+    var p=sp.place(host,a);if(!p)return;
+    var st=sp.btn.style;
+    st.left=Math.round(p.x)+'px';st.top=Math.round(p.y)+'px';st.width=p.bw+'px';st.height=p.bh+'px';
+    st.setProperty('--sx',p.sx+'px');st.setProperty('--sy',p.sy+'px');
+    st.setProperty('--r2',p.r2);st.setProperty('--tx',p.tx+'px');st.setProperty('--ty',p.ty+'px');st.setProperty('--fx',p.fx+'px');st.setProperty('--fy',p.fy+'px');
+    var d=sp.decor,sv=(d||sp.btn).firstChild;
+    sv.style.left=p.sx+'px';sv.style.top=p.sy+'px';
+    if(d){
+      var ds=d.style;ds.left=Math.round(p.x-p.hx)+'px';ds.top=st.top;ds.width=p.sw+'px';ds.height=p.sh+'px';
+      sv.style.width=p.sw+'px';sv.style.height=p.sh+'px';
+      ['--r2','--tx','--ty','--fx','--fy'].forEach(function(k){ds.setProperty(k,st.getPropertyValue(k))});
+    }
+  }
+  var raf=0;
+  function hide(){specs.forEach(function(sp){if(sp.btn&&!sp.btn.isConnected)sp.btn=null;if(!sp.btn)build(sp);place(sp)})}
+  function tick(){
+    if(!on)return;
+    cancelAnimationFrame(raf);raf=requestAnimationFrame(hide);
+  }
+  /* The moon lets the eggs out: each one flies to its hiding place. */
+  function moonClick(moon){
+    var disc=q('.moon-disc',moon)||moon;
+    if(!reduce&&disc.animate)disc.animate([{rotate:'0deg',scale:1},{rotate:'-14deg',scale:1.18},{rotate:'10deg',scale:.95},{rotate:'0deg',scale:1}],{duration:700,easing:'ease-in-out'});
+    if(on)return;
+    on=true;try{localStorage.setItem(KEY+'-moon','1')}catch(e){}
+    hide();renderCount(true);
+    if(reduce||!disc.animate)return;
+    var m=disc.getBoundingClientRect(),x0=m.left+m.width/2-20,y0=m.top+m.height/2-26;
+    specs.forEach(function(sp,i){
+      var egg=sp.decor||sp.btn;if(!egg||!egg.firstChild)return;
+      var r=egg.firstChild.getBoundingClientRect(),x1=r.left+r.width/2-20,y1=r.top+r.height/2-26;
+      var fly=document.createElement('div');fly.className='eh-fly';fly.innerHTML=svg.apply(null,sp.paint);
+      egg.style.visibility='hidden';document.body.appendChild(fly);
+      fly.animate([{transform:'translate('+x0+'px,'+y0+'px) rotate(0deg) scale(.2)',opacity:0},
+        {transform:'translate('+((x0+x1)/2+(i-2)*90)+'px,'+(Math.min(y0,y1)-70)+'px) rotate('+(200+i*40)+'deg) scale(1.5)',opacity:1,offset:.45},
+        {transform:'translate('+x1+'px,'+y1+'px) rotate(720deg) scale(1)',opacity:1}],{duration:1300,delay:i*160,easing:'ease-in-out',fill:'both'})
+        .onfinish=function(){fly.remove();egg.style.visibility='';tick()};
+    });
+  }
+  function start(){
+    /* The moon is part of the background art, so a button on top of it takes the click. */
+    var moon=q('.moon'),hero=q('.hero');
+    if(moon&&hero){
+      var hit=document.createElement('button');hit.type='button';hit.className='eh-moon';hit.setAttribute('aria-label','The moon');hero.appendChild(hit);
+      var seat=function(){var r=rel(moon,hero);hit.style.left=r.x+'px';hit.style.top=r.y+'px';hit.style.width=r.w+'px';hit.style.height=r.h+'px'};
+      seat();window.addEventListener('resize',seat);window.addEventListener('load',seat);
+      hit.addEventListener('pointerenter',function(){seat();moon.classList.add('eh-glow')});
+      hit.addEventListener('pointerleave',function(){moon.classList.remove('eh-glow')});
+      hit.addEventListener('focus',function(){seat();moon.classList.add('eh-glow')});
+      hit.addEventListener('blur',function(){moon.classList.remove('eh-glow')});
+      hit.addEventListener('click',function(){moonClick(moon)});
+    }
+    tick();
+    window.addEventListener('resize',tick);window.addEventListener('load',tick);window.addEventListener('scroll',tick,{passive:true});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(tick);
+    var m=document.getElementById('main');
+    if(window.MutationObserver&&m)new MutationObserver(tick).observe(m,{childList:true,subtree:true});
+    var n=0,iv=setInterval(function(){tick();if(++n>40)clearInterval(iv)},500);
+    renderCount();
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
 </body>
 </html>
