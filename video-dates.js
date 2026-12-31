@@ -66,6 +66,8 @@ window.SCI_VIDEO_DATES = {
  "videos/ch17-e4-playbook.mp4": "2026-12-28T13:13:48Z",
  "videos/n02-executive-cockpit.mp4": "2026-12-30T18:31:33Z",
  "videos/n06-agnes-day.mp4": "2026-12-30T14:41:59Z",
+ "videos/santa-theatrical-premiere-cta.mp4": "2026-12-31T07:28:25Z",
+ "videos/santa-theatrical-premiere.mp4": "2026-12-31T07:17:32Z",
  "videos/series-finale-erx.mp4": "2026-12-28T16:06:37Z",
  "videos/series-trailer-20261230.mp4": "2026-12-30T12:07:21Z"
 };
